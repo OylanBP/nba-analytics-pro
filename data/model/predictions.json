@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T15:56:20.778983+00:00",
+  "generated_utc": "2026-11-29T16:58:31.768431+00:00",
   "model_trained_utc": "2026-11-23T19:17:17.299129+00:00",
   "source": "approved model and archived ESPN games",
   "predictions": [
@@ -8,8 +8,8 @@
       "date": "2026-11-29T20:30Z",
       "home": "5",
       "away": "14",
-      "home_win_probability": 0.3397,
-      "away_win_probability": 0.6603,
+      "home_win_probability": 0.3634,
+      "away_win_probability": 0.6366,
       "baseline_home_probability": 0.4202,
       "injuries": {
         "home": {
@@ -20,7 +20,7 @@
               "matchup": "MIA@CLE",
               "team_id": "5",
               "name": "Austin, Zack",
-              "status": "Out",
+              "status": "Questionable",
               "reason": "G League - Two-Way"
             },
             {
@@ -28,8 +28,8 @@
               "matchup": "MIA@CLE",
               "team_id": "5",
               "name": "Diop, Khalifa",
-              "status": "Out",
-              "reason": "G League - On Assignment"
+              "status": "Available",
+              "reason": "-"
             },
             {
               "game_date": "2026-11-29",
@@ -42,6 +42,19 @@
                 "games": 10,
                 "minutes": 31.6,
                 "points": 16.5
+              }
+            },
+            {
+              "game_date": "2026-11-29",
+              "matchup": "MIA@CLE",
+              "team_id": "5",
+              "name": "Omier, Norchad",
+              "status": "Questionable",
+              "reason": "G League - Two-Way",
+              "role": {
+                "games": 7,
+                "minutes": 12.1,
+                "points": 3.3
               }
             },
             {
@@ -61,8 +74,8 @@
               "reason": "G League - Two-Way"
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -128,8 +141,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -141,8 +154,8 @@
       "date": "2026-11-29T21:00Z",
       "home": "29",
       "away": "13",
-      "home_win_probability": 0.3636,
-      "away_win_probability": 0.6364,
+      "home_win_probability": 0.3673,
+      "away_win_probability": 0.6327,
       "baseline_home_probability": 0.5508,
       "injuries": {
         "home": {
@@ -166,7 +179,7 @@
               "matchup": "LAL@MEM",
               "team_id": "29",
               "name": "Edey, Zach",
-              "status": "Doubtful",
+              "status": "Out",
               "reason": "Injury/Illness - Left Ankle Soreness",
               "role": {
                 "games": 10,
@@ -248,8 +261,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -281,8 +294,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -331,8 +344,8 @@
               "reason": "Injury/Illness - Right Knee Surgery"
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -375,8 +388,8 @@
               "reason": "G League - Two-Way"
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -472,8 +485,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -487,8 +500,8 @@
               "reason": "Injury/Illness - Left Shoulder Surgery"
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -576,14 +589,14 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -668,8 +681,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -746,8 +759,8 @@
               "reason": "G League - Two-Way"
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -793,7 +806,7 @@
               "team_id": "28",
               "name": "Leonard, Kawhi",
               "status": "Out",
-              "reason": "Injury/Illness - Left Knee Injury"
+              "reason": ""
             },
             {
               "game_date": "2026-11-29",
@@ -843,8 +856,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -884,8 +897,8 @@
               "reason": "G League - Two-Way"
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -965,7 +978,7 @@
               "team_id": "22",
               "name": "Youngblood, Chris",
               "status": "Out",
-              "reason": "",
+              "reason": "Injury/Illness - Right Heel Contusion /",
               "role": {
                 "games": 6,
                 "minutes": 13.5,
@@ -973,8 +986,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -1040,8 +1053,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -1111,8 +1124,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -1173,8 +1186,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -1244,8 +1257,8 @@
               "reason": ""
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "verified",
@@ -1332,8 +1345,8 @@
               "reason": "G League - Two-Way"
             }
           ],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -1352,14 +1365,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1378,14 +1391,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1404,14 +1417,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1430,14 +1443,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1456,14 +1469,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1482,14 +1495,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1508,14 +1521,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-29T08:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00AM.pdf"
+          "observed_utc": "2026-11-29T16:45:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf"
         }
       },
       "injuries_in_model": false,
