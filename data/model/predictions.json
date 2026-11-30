@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-11-30T19:48:49.429551+00:00",
-  "model_trained_utc": "2026-11-23T19:17:17.299129+00:00",
+  "generated_utc": "2026-11-30T20:17:46.720701+00:00",
+  "model_trained_utc": "2026-11-30T20:17:46.498593+00:00",
   "source": "approved model and archived ESPN games",
   "predictions": [
     {
@@ -8,9 +8,9 @@
       "date": "2026-12-01T00:00Z",
       "home": "30",
       "away": "27",
-      "home_win_probability": 0.5673,
-      "away_win_probability": 0.4327,
-      "baseline_home_probability": 0.5673,
+      "home_win_probability": 0.5604,
+      "away_win_probability": 0.4396,
+      "baseline_home_probability": 0.5604,
       "injuries": {
         "home": {
           "status": "verified",
@@ -61,8 +61,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "verified",
@@ -118,8 +118,8 @@
               "reason": ""
             }
           ],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -131,24 +131,185 @@
       "date": "2026-12-01T00:00Z",
       "home": "8",
       "away": "7",
-      "home_win_probability": 0.6104,
-      "away_win_probability": 0.3896,
-      "baseline_home_probability": 0.6104,
+      "home_win_probability": 0.5116,
+      "away_win_probability": 0.4884,
+      "baseline_home_probability": 0.6085,
       "injuries": {
         "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "8",
+              "name": "Cunningham, Cade",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 35.1,
+                "points": 25.0
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "8",
+              "name": "Duren, Jalen",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "8",
+              "name": "Huerter, Kevin",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Left Calf Contusion",
+              "role": {
+                "games": 10,
+                "minutes": 31.6,
+                "points": 11.6
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "8",
+              "name": "Okorie, Ebuka",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Oblique Strain",
+              "role": {
+                "games": 5,
+                "minutes": 4.2,
+                "points": 2.2
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "8",
+              "name": "Onyenso, Ugonna",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "8",
+              "name": "Prince, Taurean",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 3,
+                "minutes": 7.0,
+                "points": 2.0
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "8",
+              "name": "Reed, Paul",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Right Wrist Sprain",
+              "role": {
+                "games": 10,
+                "minutes": 25.4,
+                "points": 11.6
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "8",
+              "name": "Robinson, Duncan",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Left Quadriceps Strain",
+              "role": {
+                "games": 10,
+                "minutes": 31.1,
+                "points": 17.1
+              }
+            }
+          ],
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "7",
+              "name": "Braun, Christian",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Illness",
+              "role": {
+                "games": 10,
+                "minutes": 32.6,
+                "points": 14.4
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "7",
+              "name": "DeRozan, DeMar",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Low Back Spasms",
+              "role": {
+                "games": 10,
+                "minutes": 20.2,
+                "points": 8.8
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "7",
+              "name": "Gordon, Aaron",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 29.2,
+                "points": 10.5
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "7",
+              "name": "Jones, Spencer",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Thumb Sprain",
+              "role": {
+                "games": 10,
+                "minutes": 17.4,
+                "points": 2.5
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "DEN@DET",
+              "team_id": "7",
+              "name": "Murray, Jamal",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 36.8,
+                "points": 27.3
+              }
+            }
+          ],
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -157,9 +318,9 @@
       "date": "2026-12-01T00:30Z",
       "home": "17",
       "away": "25",
-      "home_win_probability": 0.4975,
-      "away_win_probability": 0.5025,
-      "baseline_home_probability": 0.3586,
+      "home_win_probability": 0.4992,
+      "away_win_probability": 0.5008,
+      "baseline_home_probability": 0.3602,
       "injuries": {
         "home": {
           "status": "verified",
@@ -191,8 +352,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "verified",
@@ -284,8 +445,8 @@
               }
             }
           ],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": true,
@@ -297,9 +458,9 @@
       "date": "2026-12-01T00:30Z",
       "home": "10",
       "away": "13",
-      "home_win_probability": 0.5987,
-      "away_win_probability": 0.4013,
-      "baseline_home_probability": 0.5987,
+      "home_win_probability": 0.5423,
+      "away_win_probability": 0.4577,
+      "baseline_home_probability": 0.5982,
       "injuries": {
         "home": {
           "status": "verified",
@@ -309,7 +470,7 @@
               "matchup": "LAL@HOU",
               "team_id": "10",
               "name": "Adams, Steven",
-              "status": "Out",
+              "status": "Available",
               "reason": "",
               "role": {
                 "games": 6,
@@ -329,22 +490,62 @@
               "game_date": "2026-11-30",
               "matchup": "LAL@HOU",
               "team_id": "10",
+              "name": "Crawford, Isaiah",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 6.6,
+                "points": 2.8
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "LAL@HOU",
+              "team_id": "10",
               "name": "Phillips, Julian",
               "status": "Out",
               "reason": "G League - Two-Way"
             }
           ],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-11-30",
+              "matchup": "LAL@HOU",
+              "team_id": "13",
+              "name": "Grimes, Quentin",
+              "status": "Available",
+              "reason": "Injury/Illness - Right Finger Splint",
+              "role": {
+                "games": 10,
+                "minutes": 30.6,
+                "points": 14.7
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "LAL@HOU",
+              "team_id": "13",
+              "name": "James, Bronny",
+              "status": "Out",
+              "reason": "G League - On Assignment",
+              "role": {
+                "games": 7,
+                "minutes": 2.6,
+                "points": 1.1
+              }
+            }
+          ],
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -353,9 +554,9 @@
       "date": "2026-12-01T01:00Z",
       "home": "6",
       "away": "2",
-      "home_win_probability": 0.5116,
-      "away_win_probability": 0.4884,
-      "baseline_home_probability": 0.5116,
+      "home_win_probability": 0.4518,
+      "away_win_probability": 0.5482,
+      "baseline_home_probability": 0.5129,
       "injuries": {
         "home": {
           "status": "verified",
@@ -386,7 +587,7 @@
               "matchup": "BOS@DAL",
               "team_id": "6",
               "name": "Gafford, Daniel",
-              "status": "Questionable",
+              "status": "Probable",
               "reason": "Injury/Illness - Right Shoulder Stinger",
               "role": {
                 "games": 10,
@@ -429,17 +630,60 @@
               }
             }
           ],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-11-30",
+              "matchup": "BOS@DAL",
+              "team_id": "2",
+              "name": "Carter, Devin",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "BOS@DAL",
+              "team_id": "2",
+              "name": "George, Paul",
+              "status": "Out",
+              "reason": "Rest",
+              "role": {
+                "games": 10,
+                "minutes": 28.9,
+                "points": 17.7
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "BOS@DAL",
+              "team_id": "2",
+              "name": "Mitchell, Dillon",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "BOS@DAL",
+              "team_id": "2",
+              "name": "Robinson, Mitchell",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Illness",
+              "role": {
+                "games": 10,
+                "minutes": 16.4,
+                "points": 5.0
+              }
+            }
+          ],
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -448,9 +692,9 @@
       "date": "2026-12-01T01:00Z",
       "home": "15",
       "away": "24",
-      "home_win_probability": 0.1723,
-      "away_win_probability": 0.8277,
-      "baseline_home_probability": 0.1723,
+      "home_win_probability": 0.1574,
+      "away_win_probability": 0.8426,
+      "baseline_home_probability": 0.1731,
       "injuries": {
         "home": {
           "status": "verified",
@@ -459,9 +703,64 @@
               "game_date": "2026-11-30",
               "matchup": "SAS@MIL",
               "team_id": "15",
+              "name": "Jakucionis, Kasparas",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 14.7,
+                "points": 8.8
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "15",
+              "name": "Jaquez Jr., Jaime",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 27.8,
+                "points": 13.7
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "15",
+              "name": "Jones, Kam",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "15",
+              "name": "Markovic, Bogoljub",
+              "status": "Out",
+              "reason": "G League - On Assignment",
+              "role": {
+                "games": 3,
+                "minutes": 4.3,
+                "points": 0.7
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "15",
+              "name": "Ryan, Cormac",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "15",
               "name": "Turner, Myles",
               "status": "Out",
-              "reason": "Injury/Illness - Right Knee Sprain",
+              "reason": "Injury/Illness - Right MCL Sprain",
               "role": {
                 "games": 10,
                 "minutes": 25.0,
@@ -469,17 +768,73 @@
               }
             }
           ],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "24",
+              "name": "Harper, Dylan",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 29.9,
+                "points": 18.3
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "24",
+              "name": "Harris, Tobias",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "24",
+              "name": "Johnson, Keldon",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Left Knee Soreness",
+              "role": {
+                "games": 10,
+                "minutes": 24.6,
+                "points": 9.0
+              }
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "24",
+              "name": "Quaintance, Jayden",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "game_date": "2026-11-30",
+              "matchup": "SAS@MIL",
+              "team_id": "24",
+              "name": "Wembanyama, Victor",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 31.3,
+                "points": 32.6
+              }
+            }
+          ],
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -488,21 +843,21 @@
       "date": "2026-12-01T03:00Z",
       "home": "23",
       "away": "3",
-      "home_win_probability": 0.4626,
-      "away_win_probability": 0.5374,
-      "baseline_home_probability": 0.4626,
+      "home_win_probability": 0.4604,
+      "away_win_probability": 0.5396,
+      "baseline_home_probability": 0.4604,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -514,21 +869,21 @@
       "date": "2026-12-02T00:00Z",
       "home": "5",
       "away": "11",
-      "home_win_probability": 0.6763,
-      "away_win_probability": 0.3237,
-      "baseline_home_probability": 0.6763,
+      "home_win_probability": 0.6703,
+      "away_win_probability": 0.3297,
+      "baseline_home_probability": 0.6703,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -540,21 +895,21 @@
       "date": "2026-12-02T00:00Z",
       "home": "20",
       "away": "29",
-      "home_win_probability": 0.5184,
-      "away_win_probability": 0.4816,
-      "baseline_home_probability": 0.5184,
+      "home_win_probability": 0.5107,
+      "away_win_probability": 0.4893,
+      "baseline_home_probability": 0.5107,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -566,21 +921,21 @@
       "date": "2026-12-02T00:30Z",
       "home": "14",
       "away": "1",
-      "home_win_probability": 0.5766,
-      "away_win_probability": 0.4234,
-      "baseline_home_probability": 0.5766,
+      "home_win_probability": 0.5743,
+      "away_win_probability": 0.4257,
+      "baseline_home_probability": 0.5743,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -592,21 +947,21 @@
       "date": "2026-12-02T01:00Z",
       "home": "4",
       "away": "18",
-      "home_win_probability": 0.4822,
-      "away_win_probability": 0.5178,
-      "baseline_home_probability": 0.4822,
+      "home_win_probability": 0.4823,
+      "away_win_probability": 0.5177,
+      "baseline_home_probability": 0.4823,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -618,21 +973,21 @@
       "date": "2026-12-02T01:30Z",
       "home": "10",
       "away": "28",
-      "home_win_probability": 0.7828,
-      "away_win_probability": 0.2172,
-      "baseline_home_probability": 0.7828,
+      "home_win_probability": 0.7813,
+      "away_win_probability": 0.2187,
+      "baseline_home_probability": 0.7813,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -644,21 +999,21 @@
       "date": "2026-12-02T02:00Z",
       "home": "21",
       "away": "12",
-      "home_win_probability": 0.7581,
-      "away_win_probability": 0.2419,
-      "baseline_home_probability": 0.7581,
+      "home_win_probability": 0.7571,
+      "away_win_probability": 0.2429,
+      "baseline_home_probability": 0.7571,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -670,21 +1025,21 @@
       "date": "2026-12-02T03:00Z",
       "home": "9",
       "away": "26",
-      "home_win_probability": 0.6482,
-      "away_win_probability": 0.3518,
-      "baseline_home_probability": 0.6482,
+      "home_win_probability": 0.642,
+      "away_win_probability": 0.358,
+      "baseline_home_probability": 0.642,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -696,21 +1051,21 @@
       "date": "2026-12-02T04:00Z",
       "home": "22",
       "away": "16",
-      "home_win_probability": 0.5523,
-      "away_win_probability": 0.4477,
-      "baseline_home_probability": 0.5523,
+      "home_win_probability": 0.5504,
+      "away_win_probability": 0.4496,
+      "baseline_home_probability": 0.5504,
       "injuries": {
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T15:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_00AM.pdf"
+          "observed_utc": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -722,9 +1077,9 @@
       "date": "2026-12-03T00:00Z",
       "home": "8",
       "away": "29",
-      "home_win_probability": 0.5383,
-      "away_win_probability": 0.4617,
-      "baseline_home_probability": 0.5383,
+      "home_win_probability": 0.5294,
+      "away_win_probability": 0.4706,
+      "baseline_home_probability": 0.5294,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -746,9 +1101,9 @@
       "date": "2026-12-03T00:00Z",
       "home": "20",
       "away": "7",
-      "home_win_probability": 0.6006,
-      "away_win_probability": 0.3994,
-      "baseline_home_probability": 0.6006,
+      "home_win_probability": 0.5956,
+      "away_win_probability": 0.4044,
+      "baseline_home_probability": 0.5956,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -770,9 +1125,9 @@
       "date": "2026-12-03T00:30Z",
       "home": "2",
       "away": "30",
-      "home_win_probability": 0.7807,
-      "away_win_probability": 0.2193,
-      "baseline_home_probability": 0.7807,
+      "home_win_probability": 0.777,
+      "away_win_probability": 0.223,
+      "baseline_home_probability": 0.777,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -794,9 +1149,9 @@
       "date": "2026-12-03T01:00Z",
       "home": "6",
       "away": "19",
-      "home_win_probability": 0.5581,
-      "away_win_probability": 0.4419,
-      "baseline_home_probability": 0.5581,
+      "home_win_probability": 0.5524,
+      "away_win_probability": 0.4476,
+      "baseline_home_probability": 0.5524,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -818,9 +1173,9 @@
       "date": "2026-12-03T01:00Z",
       "home": "15",
       "away": "18",
-      "home_win_probability": 0.3098,
-      "away_win_probability": 0.6902,
-      "baseline_home_probability": 0.3098,
+      "home_win_probability": 0.3074,
+      "away_win_probability": 0.6926,
+      "baseline_home_probability": 0.3074,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -842,9 +1197,9 @@
       "date": "2026-12-03T01:00Z",
       "home": "3",
       "away": "13",
-      "home_win_probability": 0.222,
-      "away_win_probability": 0.778,
-      "baseline_home_probability": 0.222,
+      "home_win_probability": 0.2191,
+      "away_win_probability": 0.7809,
+      "baseline_home_probability": 0.2191,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -866,9 +1221,9 @@
       "date": "2026-12-03T01:00Z",
       "home": "25",
       "away": "17",
-      "home_win_probability": 0.7368,
-      "away_win_probability": 0.2632,
-      "baseline_home_probability": 0.7368,
+      "home_win_probability": 0.7283,
+      "away_win_probability": 0.2717,
+      "baseline_home_probability": 0.7283,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -890,9 +1245,9 @@
       "date": "2026-12-03T01:00Z",
       "home": "1",
       "away": "11",
-      "home_win_probability": 0.8132,
-      "away_win_probability": 0.1868,
-      "baseline_home_probability": 0.8132,
+      "home_win_probability": 0.8085,
+      "away_win_probability": 0.1915,
+      "baseline_home_probability": 0.8085,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -914,9 +1269,9 @@
       "date": "2026-12-03T01:00Z",
       "home": "24",
       "away": "28",
-      "home_win_probability": 0.8151,
-      "away_win_probability": 0.1849,
-      "baseline_home_probability": 0.8151,
+      "home_win_probability": 0.8122,
+      "away_win_probability": 0.1878,
+      "baseline_home_probability": 0.8122,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -938,9 +1293,9 @@
       "date": "2026-12-03T02:00Z",
       "home": "21",
       "away": "23",
-      "home_win_probability": 0.8247,
-      "away_win_probability": 0.1753,
-      "baseline_home_probability": 0.8247,
+      "home_win_probability": 0.8219,
+      "away_win_probability": 0.1781,
+      "baseline_home_probability": 0.8219,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -962,9 +1317,9 @@
       "date": "2026-12-03T03:30Z",
       "home": "12",
       "away": "16",
-      "home_win_probability": 0.2364,
-      "away_win_probability": 0.7636,
-      "baseline_home_probability": 0.2364,
+      "home_win_probability": 0.2335,
+      "away_win_probability": 0.7665,
+      "baseline_home_probability": 0.2335,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -986,9 +1341,9 @@
       "date": "2026-12-04T00:30Z",
       "home": "14",
       "away": "27",
-      "home_win_probability": 0.8371,
-      "away_win_probability": 0.1629,
-      "baseline_home_probability": 0.8371,
+      "home_win_probability": 0.8323,
+      "away_win_probability": 0.1677,
+      "baseline_home_probability": 0.8323,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1010,9 +1365,9 @@
       "date": "2026-12-04T01:00Z",
       "home": "4",
       "away": "5",
-      "home_win_probability": 0.579,
-      "away_win_probability": 0.421,
-      "baseline_home_probability": 0.579,
+      "home_win_probability": 0.5763,
+      "away_win_probability": 0.4237,
+      "baseline_home_probability": 0.5763,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1034,9 +1389,9 @@
       "date": "2026-12-04T03:00Z",
       "home": "22",
       "away": "26",
-      "home_win_probability": 0.8246,
-      "away_win_probability": 0.1754,
-      "baseline_home_probability": 0.8246,
+      "home_win_probability": 0.8192,
+      "away_win_probability": 0.1808,
+      "baseline_home_probability": 0.8192,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1058,9 +1413,9 @@
       "date": "2026-12-05T00:00Z",
       "home": "1",
       "away": "20",
-      "home_win_probability": 0.6305,
-      "away_win_probability": 0.3695,
-      "baseline_home_probability": 0.6305,
+      "home_win_probability": 0.6233,
+      "away_win_probability": 0.3767,
+      "baseline_home_probability": 0.6233,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1082,9 +1437,9 @@
       "date": "2026-12-05T02:30Z",
       "home": "6",
       "away": "24",
-      "home_win_probability": 0.3676,
-      "away_win_probability": 0.6324,
-      "baseline_home_probability": 0.3676,
+      "home_win_probability": 0.3626,
+      "away_win_probability": 0.6374,
+      "baseline_home_probability": 0.3626,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1106,9 +1461,9 @@
       "date": "2026-12-06T00:30Z",
       "home": "8",
       "away": "2",
-      "home_win_probability": 0.5944,
-      "away_win_probability": 0.4056,
-      "baseline_home_probability": 0.5944,
+      "home_win_probability": 0.5871,
+      "away_win_probability": 0.4129,
+      "baseline_home_probability": 0.5871,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1130,9 +1485,9 @@
       "date": "2026-12-06T03:00Z",
       "home": "22",
       "away": "29",
-      "home_win_probability": 0.5917,
-      "away_win_probability": 0.4083,
-      "baseline_home_probability": 0.5917,
+      "home_win_probability": 0.58,
+      "away_win_probability": 0.42,
+      "baseline_home_probability": 0.58,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1154,9 +1509,9 @@
       "date": "2026-12-06T20:30Z",
       "home": "10",
       "away": "21",
-      "home_win_probability": 0.7241,
-      "away_win_probability": 0.2759,
-      "baseline_home_probability": 0.7241,
+      "home_win_probability": 0.7163,
+      "away_win_probability": 0.2837,
+      "baseline_home_probability": 0.7163,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1178,9 +1533,9 @@
       "date": "2026-12-06T22:00Z",
       "home": "26",
       "away": "15",
-      "home_win_probability": 0.5896,
-      "away_win_probability": 0.4104,
-      "baseline_home_probability": 0.5896,
+      "home_win_probability": 0.5815,
+      "away_win_probability": 0.4185,
+      "baseline_home_probability": 0.5815,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1202,9 +1557,9 @@
       "date": "2026-12-06T23:00Z",
       "home": "5",
       "away": "19",
-      "home_win_probability": 0.4946,
-      "away_win_probability": 0.5054,
-      "baseline_home_probability": 0.4946,
+      "home_win_probability": 0.483,
+      "away_win_probability": 0.517,
+      "baseline_home_probability": 0.483,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1226,9 +1581,9 @@
       "date": "2026-12-06T23:00Z",
       "home": "18",
       "away": "27",
-      "home_win_probability": 0.7846,
-      "away_win_probability": 0.2154,
-      "baseline_home_probability": 0.7846,
+      "home_win_probability": 0.7751,
+      "away_win_probability": 0.2249,
+      "baseline_home_probability": 0.7751,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1250,9 +1605,9 @@
       "date": "2026-12-07T00:00Z",
       "home": "16",
       "away": "12",
-      "home_win_probability": 0.8451,
-      "away_win_probability": 0.1549,
-      "baseline_home_probability": 0.8451,
+      "home_win_probability": 0.8407,
+      "away_win_probability": 0.1593,
+      "baseline_home_probability": 0.8407,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1274,9 +1629,9 @@
       "date": "2026-12-07T00:00Z",
       "home": "25",
       "away": "13",
-      "home_win_probability": 0.3847,
-      "away_win_probability": 0.6153,
-      "baseline_home_probability": 0.3847,
+      "home_win_probability": 0.373,
+      "away_win_probability": 0.627,
+      "baseline_home_probability": 0.373,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1298,9 +1653,9 @@
       "date": "2026-12-07T02:00Z",
       "home": "7",
       "away": "23",
-      "home_win_probability": 0.8394,
-      "away_win_probability": 0.1606,
-      "baseline_home_probability": 0.8394,
+      "home_win_probability": 0.832,
+      "away_win_probability": 0.168,
+      "baseline_home_probability": 0.832,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1322,9 +1677,9 @@
       "date": "2026-12-08T00:00Z",
       "home": "11",
       "away": "14",
-      "home_win_probability": 0.2846,
-      "away_win_probability": 0.7154,
-      "baseline_home_probability": 0.2846,
+      "home_win_probability": 0.2748,
+      "away_win_probability": 0.7252,
+      "baseline_home_probability": 0.2748,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1346,9 +1701,9 @@
       "date": "2026-12-08T00:30Z",
       "home": "28",
       "away": "30",
-      "home_win_probability": 0.6834,
-      "away_win_probability": 0.3166,
-      "baseline_home_probability": 0.6834,
+      "home_win_probability": 0.6729,
+      "away_win_probability": 0.3271,
+      "baseline_home_probability": 0.6729,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1370,9 +1725,9 @@
       "date": "2026-12-08T01:00Z",
       "home": "4",
       "away": "17",
-      "home_win_probability": 0.7566,
-      "away_win_probability": 0.2434,
-      "baseline_home_probability": 0.7566,
+      "home_win_probability": 0.7467,
+      "away_win_probability": 0.2533,
+      "baseline_home_probability": 0.7467,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1394,9 +1749,9 @@
       "date": "2026-12-08T01:00Z",
       "home": "3",
       "away": "9",
-      "home_win_probability": 0.4408,
-      "away_win_probability": 0.5592,
-      "baseline_home_probability": 0.4408,
+      "home_win_probability": 0.4293,
+      "away_win_probability": 0.5707,
+      "baseline_home_probability": 0.4293,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1418,9 +1773,9 @@
       "date": "2026-12-11T00:00Z",
       "home": "30",
       "away": "18",
-      "home_win_probability": 0.3574,
-      "away_win_probability": 0.6426,
-      "baseline_home_probability": 0.3574,
+      "home_win_probability": 0.3414,
+      "away_win_probability": 0.6586,
+      "baseline_home_probability": 0.3414,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1442,9 +1797,9 @@
       "date": "2026-12-11T00:00Z",
       "home": "19",
       "away": "4",
-      "home_win_probability": 0.6502,
-      "away_win_probability": 0.3498,
-      "baseline_home_probability": 0.6502,
+      "home_win_probability": 0.6325,
+      "away_win_probability": 0.3675,
+      "baseline_home_probability": 0.6325,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1466,9 +1821,9 @@
       "date": "2026-12-11T00:00Z",
       "home": "27",
       "away": "11",
-      "home_win_probability": 0.5584,
-      "away_win_probability": 0.4416,
-      "baseline_home_probability": 0.5584,
+      "home_win_probability": 0.5396,
+      "away_win_probability": 0.4604,
+      "baseline_home_probability": 0.5396,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1490,9 +1845,9 @@
       "date": "2026-12-11T00:30Z",
       "home": "17",
       "away": "3",
-      "home_win_probability": 0.5665,
-      "away_win_probability": 0.4335,
-      "baseline_home_probability": 0.5665,
+      "home_win_probability": 0.5487,
+      "away_win_probability": 0.4513,
+      "baseline_home_probability": 0.5487,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1514,9 +1869,9 @@
       "date": "2026-12-11T00:30Z",
       "home": "14",
       "away": "5",
-      "home_win_probability": 0.751,
-      "away_win_probability": 0.249,
-      "baseline_home_probability": 0.751,
+      "home_win_probability": 0.7398,
+      "away_win_probability": 0.2602,
+      "baseline_home_probability": 0.7398,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1538,9 +1893,9 @@
       "date": "2026-12-11T01:00Z",
       "home": "15",
       "away": "28",
-      "home_win_probability": 0.4374,
-      "away_win_probability": 0.5626,
-      "baseline_home_probability": 0.4374,
+      "home_win_probability": 0.4228,
+      "away_win_probability": 0.5772,
+      "baseline_home_probability": 0.4228,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1562,9 +1917,9 @@
       "date": "2026-12-11T02:00Z",
       "home": "21",
       "away": "25",
-      "home_win_probability": 0.6503,
-      "away_win_probability": 0.3497,
-      "baseline_home_probability": 0.6503,
+      "home_win_probability": 0.6394,
+      "away_win_probability": 0.3606,
+      "baseline_home_probability": 0.6394,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1586,9 +1941,9 @@
       "date": "2026-12-11T03:00Z",
       "home": "9",
       "away": "7",
-      "home_win_probability": 0.4616,
-      "away_win_probability": 0.5384,
-      "baseline_home_probability": 0.4616,
+      "home_win_probability": 0.4458,
+      "away_win_probability": 0.5542,
+      "baseline_home_probability": 0.4458,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1610,9 +1965,9 @@
       "date": "2026-12-11T03:00Z",
       "home": "13",
       "away": "26",
-      "home_win_probability": 0.8499,
-      "away_win_probability": 0.1501,
-      "baseline_home_probability": 0.8499,
+      "home_win_probability": 0.839,
+      "away_win_probability": 0.161,
+      "baseline_home_probability": 0.839,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1634,9 +1989,9 @@
       "date": "2026-12-11T03:00Z",
       "home": "23",
       "away": "16",
-      "home_win_probability": 0.1865,
-      "away_win_probability": 0.8135,
-      "baseline_home_probability": 0.1865,
+      "home_win_probability": 0.1777,
+      "away_win_probability": 0.8223,
+      "baseline_home_probability": 0.1777,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1658,9 +2013,9 @@
       "date": "2026-12-11T03:30Z",
       "home": "12",
       "away": "10",
-      "home_win_probability": 0.2271,
-      "away_win_probability": 0.7729,
-      "baseline_home_probability": 0.2271,
+      "home_win_probability": 0.2156,
+      "away_win_probability": 0.7844,
+      "baseline_home_probability": 0.2156,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1682,9 +2037,9 @@
       "date": "2026-12-12T22:00Z",
       "home": "29",
       "away": "15",
-      "home_win_probability": 0.8477,
-      "away_win_probability": 0.1523,
-      "baseline_home_probability": 0.8477,
+      "home_win_probability": 0.839,
+      "away_win_probability": 0.161,
+      "baseline_home_probability": 0.839,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1706,9 +2061,9 @@
       "date": "2026-12-13T00:00Z",
       "home": "27",
       "away": "30",
-      "home_win_probability": 0.5749,
-      "away_win_probability": 0.4251,
-      "baseline_home_probability": 0.5749,
+      "home_win_probability": 0.5561,
+      "away_win_probability": 0.4439,
+      "baseline_home_probability": 0.5561,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1730,9 +2085,9 @@
       "date": "2026-12-13T00:30Z",
       "home": "20",
       "away": "19",
-      "home_win_probability": 0.6382,
-      "away_win_probability": 0.3618,
-      "baseline_home_probability": 0.6382,
+      "home_win_probability": 0.6172,
+      "away_win_probability": 0.3828,
+      "baseline_home_probability": 0.6172,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1754,9 +2109,9 @@
       "date": "2026-12-13T01:00Z",
       "home": "5",
       "away": "9",
-      "home_win_probability": 0.6312,
-      "away_win_probability": 0.3688,
-      "baseline_home_probability": 0.6312,
+      "home_win_probability": 0.6123,
+      "away_win_probability": 0.3877,
+      "baseline_home_probability": 0.6123,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1778,9 +2133,9 @@
       "date": "2026-12-13T01:30Z",
       "home": "14",
       "away": "18",
-      "home_win_probability": 0.6827,
-      "away_win_probability": 0.3173,
-      "baseline_home_probability": 0.6827,
+      "home_win_probability": 0.667,
+      "away_win_probability": 0.333,
+      "baseline_home_probability": 0.667,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1802,9 +2157,9 @@
       "date": "2026-12-13T02:00Z",
       "home": "21",
       "away": "16",
-      "home_win_probability": 0.4782,
-      "away_win_probability": 0.5218,
-      "baseline_home_probability": 0.4782,
+      "home_win_probability": 0.4609,
+      "away_win_probability": 0.5391,
+      "baseline_home_probability": 0.4609,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1826,9 +2181,9 @@
       "date": "2026-12-13T02:30Z",
       "home": "26",
       "away": "7",
-      "home_win_probability": 0.3708,
-      "away_win_probability": 0.6292,
-      "baseline_home_probability": 0.3708,
+      "home_win_probability": 0.3559,
+      "away_win_probability": 0.6441,
+      "baseline_home_probability": 0.3559,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1850,9 +2205,9 @@
       "date": "2026-12-13T03:00Z",
       "home": "22",
       "away": "1",
-      "home_win_probability": 0.6078,
-      "away_win_probability": 0.3922,
-      "baseline_home_probability": 0.6078,
+      "home_win_probability": 0.589,
+      "away_win_probability": 0.411,
+      "baseline_home_probability": 0.589,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1874,9 +2229,9 @@
       "date": "2026-12-13T20:00Z",
       "home": "17",
       "away": "2",
-      "home_win_probability": 0.2973,
-      "away_win_probability": 0.7027,
-      "baseline_home_probability": 0.2973,
+      "home_win_probability": 0.2832,
+      "away_win_probability": 0.7168,
+      "baseline_home_probability": 0.2832,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1898,9 +2253,9 @@
       "date": "2026-12-13T20:30Z",
       "home": "25",
       "away": "28",
-      "home_win_probability": 0.617,
-      "away_win_probability": 0.383,
-      "baseline_home_probability": 0.617,
+      "home_win_probability": 0.5965,
+      "away_win_probability": 0.4035,
+      "baseline_home_probability": 0.5965,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1922,9 +2277,9 @@
       "date": "2026-12-13T22:00Z",
       "home": "11",
       "away": "8",
-      "home_win_probability": 0.3352,
-      "away_win_probability": 0.6648,
-      "baseline_home_probability": 0.3352,
+      "home_win_probability": 0.3208,
+      "away_win_probability": 0.6792,
+      "baseline_home_probability": 0.3208,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1946,9 +2301,9 @@
       "date": "2026-12-13T23:00Z",
       "home": "4",
       "away": "10",
-      "home_win_probability": 0.3811,
-      "away_win_probability": 0.6189,
-      "baseline_home_probability": 0.3811,
+      "home_win_probability": 0.3655,
+      "away_win_probability": 0.6345,
+      "baseline_home_probability": 0.3655,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1970,9 +2325,9 @@
       "date": "2026-12-14T00:00Z",
       "home": "24",
       "away": "12",
-      "home_win_probability": 0.8959,
-      "away_win_probability": 0.1041,
-      "baseline_home_probability": 0.8959,
+      "home_win_probability": 0.8879,
+      "away_win_probability": 0.1121,
+      "baseline_home_probability": 0.8879,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1994,9 +2349,9 @@
       "date": "2026-12-14T02:00Z",
       "home": "23",
       "away": "3",
-      "home_win_probability": 0.5047,
-      "away_win_probability": 0.4953,
-      "baseline_home_probability": 0.5047,
+      "home_win_probability": 0.4831,
+      "away_win_probability": 0.5169,
+      "baseline_home_probability": 0.4831,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2018,9 +2373,9 @@
       "date": "2026-12-15T00:00Z",
       "home": "30",
       "away": "28",
-      "home_win_probability": 0.472,
-      "away_win_probability": 0.528,
-      "baseline_home_probability": 0.472,
+      "home_win_probability": 0.4505,
+      "away_win_probability": 0.5495,
+      "baseline_home_probability": 0.4505,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2042,9 +2397,9 @@
       "date": "2026-12-15T00:00Z",
       "home": "8",
       "away": "17",
-      "home_win_probability": 0.8471,
-      "away_win_probability": 0.1529,
-      "baseline_home_probability": 0.8471,
+      "home_win_probability": 0.8336,
+      "away_win_probability": 0.1664,
+      "baseline_home_probability": 0.8336,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2066,9 +2421,9 @@
       "date": "2026-12-15T00:00Z",
       "home": "19",
       "away": "20",
-      "home_win_probability": 0.5633,
-      "away_win_probability": 0.4367,
-      "baseline_home_probability": 0.5633,
+      "home_win_probability": 0.5433,
+      "away_win_probability": 0.4567,
+      "baseline_home_probability": 0.5433,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2090,9 +2445,9 @@
       "date": "2026-12-15T00:30Z",
       "home": "2",
       "away": "27",
-      "home_win_probability": 0.8153,
-      "away_win_probability": 0.1847,
-      "baseline_home_probability": 0.8153,
+      "home_win_probability": 0.8,
+      "away_win_probability": 0.2,
+      "baseline_home_probability": 0.8,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2114,9 +2469,9 @@
       "date": "2026-12-15T01:00Z",
       "home": "4",
       "away": "14",
-      "home_win_probability": 0.4345,
-      "away_win_probability": 0.5655,
-      "baseline_home_probability": 0.4345,
+      "home_win_probability": 0.4149,
+      "away_win_probability": 0.5851,
+      "baseline_home_probability": 0.4149,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2138,9 +2493,9 @@
       "date": "2026-12-15T01:00Z",
       "home": "6",
       "away": "15",
-      "home_win_probability": 0.7889,
-      "away_win_probability": 0.2111,
-      "baseline_home_probability": 0.7889,
+      "home_win_probability": 0.7739,
+      "away_win_probability": 0.2261,
+      "baseline_home_probability": 0.7739,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2162,9 +2517,9 @@
       "date": "2026-12-15T01:00Z",
       "home": "29",
       "away": "9",
-      "home_win_probability": 0.7792,
-      "away_win_probability": 0.2208,
-      "baseline_home_probability": 0.7792,
+      "home_win_probability": 0.7667,
+      "away_win_probability": 0.2333,
+      "baseline_home_probability": 0.7667,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2186,9 +2541,9 @@
       "date": "2026-12-15T01:30Z",
       "home": "10",
       "away": "18",
-      "home_win_probability": 0.7295,
-      "away_win_probability": 0.2705,
-      "baseline_home_probability": 0.7295,
+      "home_win_probability": 0.7136,
+      "away_win_probability": 0.2864,
+      "baseline_home_probability": 0.7136,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2210,9 +2565,9 @@
       "date": "2026-12-15T02:00Z",
       "home": "21",
       "away": "1",
-      "home_win_probability": 0.5029,
-      "away_win_probability": 0.4971,
-      "baseline_home_probability": 0.5029,
+      "home_win_probability": 0.4827,
+      "away_win_probability": 0.5173,
+      "baseline_home_probability": 0.4827,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2234,9 +2589,9 @@
       "date": "2026-12-15T02:00Z",
       "home": "26",
       "away": "16",
-      "home_win_probability": 0.2802,
-      "away_win_probability": 0.7198,
-      "baseline_home_probability": 0.2802,
+      "home_win_probability": 0.2657,
+      "away_win_probability": 0.7343,
+      "baseline_home_probability": 0.2657,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2258,9 +2613,9 @@
       "date": "2026-12-15T03:00Z",
       "home": "13",
       "away": "3",
-      "home_win_probability": 0.8714,
-      "away_win_probability": 0.1286,
-      "baseline_home_probability": 0.8714,
+      "home_win_probability": 0.8606,
+      "away_win_probability": 0.1394,
+      "baseline_home_probability": 0.8606,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2282,9 +2637,9 @@
       "date": "2026-12-16T01:00Z",
       "home": "5",
       "away": "24",
-      "home_win_probability": 0.3275,
-      "away_win_probability": 0.6725,
-      "baseline_home_probability": 0.3275,
+      "home_win_probability": 0.3099,
+      "away_win_probability": 0.6901,
+      "baseline_home_probability": 0.3099,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2306,9 +2661,9 @@
       "date": "2026-12-16T04:00Z",
       "home": "22",
       "away": "7",
-      "home_win_probability": 0.6891,
-      "away_win_probability": 0.3109,
-      "baseline_home_probability": 0.6891,
+      "home_win_probability": 0.6718,
+      "away_win_probability": 0.3282,
+      "baseline_home_probability": 0.6718,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2330,9 +2685,9 @@
       "date": "2026-12-17T00:00Z",
       "home": "2",
       "away": "27",
-      "home_win_probability": 0.8153,
-      "away_win_probability": 0.1847,
-      "baseline_home_probability": 0.8153,
+      "home_win_probability": 0.8,
+      "away_win_probability": 0.2,
+      "baseline_home_probability": 0.8,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2354,9 +2709,9 @@
       "date": "2026-12-17T00:00Z",
       "home": "30",
       "away": "12",
-      "home_win_probability": 0.6028,
-      "away_win_probability": 0.3972,
-      "baseline_home_probability": 0.6028,
+      "home_win_probability": 0.5813,
+      "away_win_probability": 0.4187,
+      "baseline_home_probability": 0.5813,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2378,9 +2733,9 @@
       "date": "2026-12-17T00:00Z",
       "home": "8",
       "away": "21",
-      "home_win_probability": 0.6601,
-      "away_win_probability": 0.3399,
-      "baseline_home_probability": 0.6601,
+      "home_win_probability": 0.6389,
+      "away_win_probability": 0.3611,
+      "baseline_home_probability": 0.6389,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2402,9 +2757,9 @@
       "date": "2026-12-17T00:00Z",
       "home": "11",
       "away": "9",
-      "home_win_probability": 0.5087,
-      "away_win_probability": 0.4913,
-      "baseline_home_probability": 0.5087,
+      "home_win_probability": 0.489,
+      "away_win_probability": 0.511,
+      "baseline_home_probability": 0.489,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2426,9 +2781,9 @@
       "date": "2026-12-17T00:00Z",
       "home": "19",
       "away": "5",
-      "home_win_probability": 0.6705,
-      "away_win_probability": 0.3295,
-      "baseline_home_probability": 0.6705,
+      "home_win_probability": 0.6529,
+      "away_win_probability": 0.3471,
+      "baseline_home_probability": 0.6529,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2450,9 +2805,9 @@
       "date": "2026-12-17T00:30Z",
       "home": "17",
       "away": "6",
-      "home_win_probability": 0.3452,
-      "away_win_probability": 0.6548,
-      "baseline_home_probability": 0.3452,
+      "home_win_probability": 0.3248,
+      "away_win_probability": 0.6752,
+      "baseline_home_probability": 0.3248,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2474,9 +2829,9 @@
       "date": "2026-12-17T00:30Z",
       "home": "28",
       "away": "24",
-      "home_win_probability": 0.3086,
-      "away_win_probability": 0.6914,
-      "baseline_home_probability": 0.3086,
+      "home_win_probability": 0.2925,
+      "away_win_probability": 0.7075,
+      "baseline_home_probability": 0.2925,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2498,9 +2853,9 @@
       "date": "2026-12-17T01:00Z",
       "home": "4",
       "away": "26",
-      "home_win_probability": 0.7303,
-      "away_win_probability": 0.2697,
-      "baseline_home_probability": 0.7303,
+      "home_win_probability": 0.7129,
+      "away_win_probability": 0.2871,
+      "baseline_home_probability": 0.7129,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2522,9 +2877,9 @@
       "date": "2026-12-17T01:00Z",
       "home": "29",
       "away": "14",
-      "home_win_probability": 0.5945,
-      "away_win_probability": 0.4055,
-      "baseline_home_probability": 0.5945,
+      "home_win_probability": 0.5758,
+      "away_win_probability": 0.4242,
+      "baseline_home_probability": 0.5758,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2546,9 +2901,9 @@
       "date": "2026-12-17T01:00Z",
       "home": "3",
       "away": "18",
-      "home_win_probability": 0.3344,
-      "away_win_probability": 0.6656,
-      "baseline_home_probability": 0.3344,
+      "home_win_probability": 0.3165,
+      "away_win_probability": 0.6835,
+      "baseline_home_probability": 0.3165,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2570,9 +2925,9 @@
       "date": "2026-12-17T01:00Z",
       "home": "25",
       "away": "23",
-      "home_win_probability": 0.8041,
-      "away_win_probability": 0.1959,
-      "baseline_home_probability": 0.8041,
+      "home_win_probability": 0.7875,
+      "away_win_probability": 0.2125,
+      "baseline_home_probability": 0.7875,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2594,9 +2949,9 @@
       "date": "2026-12-17T01:30Z",
       "home": "10",
       "away": "15",
-      "home_win_probability": 0.8813,
-      "away_win_probability": 0.1187,
-      "baseline_home_probability": 0.8813,
+      "home_win_probability": 0.8716,
+      "away_win_probability": 0.1284,
+      "baseline_home_probability": 0.8716,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2618,9 +2973,9 @@
       "date": "2026-12-17T02:30Z",
       "home": "16",
       "away": "13",
-      "home_win_probability": 0.5993,
-      "away_win_probability": 0.4007,
-      "baseline_home_probability": 0.5993,
+      "home_win_probability": 0.5803,
+      "away_win_probability": 0.4197,
+      "baseline_home_probability": 0.5803,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2642,9 +2997,9 @@
       "date": "2026-12-18T00:00Z",
       "home": "11",
       "away": "22",
-      "home_win_probability": 0.3023,
-      "away_win_probability": 0.6977,
-      "baseline_home_probability": 0.3023,
+      "home_win_probability": 0.2865,
+      "away_win_probability": 0.7135,
+      "baseline_home_probability": 0.2865,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2666,9 +3021,9 @@
       "date": "2026-12-18T00:00Z",
       "home": "20",
       "away": "6",
-      "home_win_probability": 0.654,
-      "away_win_probability": 0.346,
-      "baseline_home_probability": 0.654,
+      "home_win_probability": 0.6311,
+      "away_win_probability": 0.3689,
+      "baseline_home_probability": 0.6311,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2690,9 +3045,9 @@
       "date": "2026-12-18T02:00Z",
       "home": "7",
       "away": "1",
-      "home_win_probability": 0.5162,
-      "away_win_probability": 0.4838,
-      "baseline_home_probability": 0.5162,
+      "home_win_probability": 0.4933,
+      "away_win_probability": 0.5067,
+      "baseline_home_probability": 0.4933,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2714,9 +3069,9 @@
       "date": "2026-12-19T00:00Z",
       "home": "30",
       "away": "25",
-      "home_win_probability": 0.4441,
-      "away_win_probability": 0.5559,
-      "baseline_home_probability": 0.4441,
+      "home_win_probability": 0.4258,
+      "away_win_probability": 0.5742,
+      "baseline_home_probability": 0.4258,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2738,9 +3093,9 @@
       "date": "2026-12-19T00:00Z",
       "home": "14",
       "away": "12",
-      "home_win_probability": 0.8525,
-      "away_win_probability": 0.1475,
-      "baseline_home_probability": 0.8525,
+      "home_win_probability": 0.842,
+      "away_win_probability": 0.158,
+      "baseline_home_probability": 0.842,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2762,9 +3117,9 @@
       "date": "2026-12-19T00:00Z",
       "home": "27",
       "away": "18",
-      "home_win_probability": 0.3528,
-      "away_win_probability": 0.6472,
-      "baseline_home_probability": 0.3528,
+      "home_win_probability": 0.3352,
+      "away_win_probability": 0.6648,
+      "baseline_home_probability": 0.3352,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2786,9 +3141,9 @@
       "date": "2026-12-19T00:30Z",
       "home": "2",
       "away": "26",
-      "home_win_probability": 0.8042,
-      "away_win_probability": 0.1958,
-      "baseline_home_probability": 0.8042,
+      "home_win_probability": 0.7878,
+      "away_win_probability": 0.2122,
+      "baseline_home_probability": 0.7878,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2810,9 +3165,9 @@
       "date": "2026-12-19T00:30Z",
       "home": "17",
       "away": "19",
-      "home_win_probability": 0.3327,
-      "away_win_probability": 0.6673,
-      "baseline_home_probability": 0.3327,
+      "home_win_probability": 0.3134,
+      "away_win_probability": 0.6866,
+      "baseline_home_probability": 0.3134,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2834,9 +3189,9 @@
       "date": "2026-12-19T00:30Z",
       "home": "8",
       "away": "5",
-      "home_win_probability": 0.7214,
-      "away_win_probability": 0.2786,
-      "baseline_home_probability": 0.7214,
+      "home_win_probability": 0.7039,
+      "away_win_probability": 0.2961,
+      "baseline_home_probability": 0.7039,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2858,9 +3213,9 @@
       "date": "2026-12-19T00:30Z",
       "home": "28",
       "away": "9",
-      "home_win_probability": 0.6145,
-      "away_win_probability": 0.3855,
-      "baseline_home_probability": 0.6145,
+      "home_win_probability": 0.5941,
+      "away_win_probability": 0.4059,
+      "baseline_home_probability": 0.5941,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2882,9 +3237,9 @@
       "date": "2026-12-19T01:00Z",
       "home": "29",
       "away": "10",
-      "home_win_probability": 0.5434,
-      "away_win_probability": 0.4566,
-      "baseline_home_probability": 0.5434,
+      "home_win_probability": 0.5262,
+      "away_win_probability": 0.4738,
+      "baseline_home_probability": 0.5262,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2906,9 +3261,9 @@
       "date": "2026-12-19T01:00Z",
       "home": "15",
       "away": "21",
-      "home_win_probability": 0.3585,
-      "away_win_probability": 0.6415,
-      "baseline_home_probability": 0.3585,
+      "home_win_probability": 0.3394,
+      "away_win_probability": 0.6606,
+      "baseline_home_probability": 0.3394,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2930,9 +3285,9 @@
       "date": "2026-12-19T01:00Z",
       "home": "16",
       "away": "13",
-      "home_win_probability": 0.5993,
-      "away_win_probability": 0.4007,
-      "baseline_home_probability": 0.5993,
+      "home_win_probability": 0.5803,
+      "away_win_probability": 0.4197,
+      "baseline_home_probability": 0.5803,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2954,9 +3309,9 @@
       "date": "2026-12-19T01:00Z",
       "home": "3",
       "away": "23",
-      "home_win_probability": 0.6636,
-      "away_win_probability": 0.3364,
-      "baseline_home_probability": 0.6636,
+      "home_win_probability": 0.6426,
+      "away_win_probability": 0.3574,
+      "baseline_home_probability": 0.6426,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2978,9 +3333,9 @@
       "date": "2026-12-19T01:00Z",
       "home": "24",
       "away": "4",
-      "home_win_probability": 0.8165,
-      "away_win_probability": 0.1835,
-      "baseline_home_probability": 0.8165,
+      "home_win_probability": 0.8012,
+      "away_win_probability": 0.1988,
+      "baseline_home_probability": 0.8012,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3002,9 +3357,9 @@
       "date": "2026-12-19T23:00Z",
       "home": "30",
       "away": "22",
-      "home_win_probability": 0.2895,
-      "away_win_probability": 0.7105,
-      "baseline_home_probability": 0.2895,
+      "home_win_probability": 0.2719,
+      "away_win_probability": 0.7281,
+      "baseline_home_probability": 0.2719,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3026,9 +3381,9 @@
       "date": "2026-12-20T00:00Z",
       "home": "1",
       "away": "19",
-      "home_win_probability": 0.6907,
-      "away_win_probability": 0.3093,
-      "baseline_home_probability": 0.6907,
+      "home_win_probability": 0.6709,
+      "away_win_probability": 0.3291,
+      "baseline_home_probability": 0.6709,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3050,9 +3405,9 @@
       "date": "2026-12-20T01:00Z",
       "home": "6",
       "away": "4",
-      "home_win_probability": 0.6498,
-      "away_win_probability": 0.3502,
-      "baseline_home_probability": 0.6498,
+      "home_win_probability": 0.6284,
+      "away_win_probability": 0.3716,
+      "baseline_home_probability": 0.6284,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3074,9 +3429,9 @@
       "date": "2026-12-20T02:00Z",
       "home": "7",
       "away": "13",
-      "home_win_probability": 0.489,
-      "away_win_probability": 0.511,
-      "baseline_home_probability": 0.489,
+      "home_win_probability": 0.467,
+      "away_win_probability": 0.533,
+      "baseline_home_probability": 0.467,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3098,9 +3453,9 @@
       "date": "2026-12-20T20:00Z",
       "home": "17",
       "away": "27",
-      "home_win_probability": 0.5568,
-      "away_win_probability": 0.4432,
-      "baseline_home_probability": 0.5568,
+      "home_win_probability": 0.5337,
+      "away_win_probability": 0.4663,
+      "baseline_home_probability": 0.5337,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3122,9 +3477,9 @@
       "date": "2026-12-20T20:30Z",
       "home": "28",
       "away": "10",
-      "home_win_probability": 0.3496,
-      "away_win_probability": 0.6504,
-      "baseline_home_probability": 0.3496,
+      "home_win_probability": 0.3309,
+      "away_win_probability": 0.6691,
+      "baseline_home_probability": 0.3309,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3146,9 +3501,9 @@
       "date": "2026-12-20T21:00Z",
       "home": "29",
       "away": "21",
-      "home_win_probability": 0.6914,
-      "away_win_probability": 0.3086,
-      "baseline_home_probability": 0.6914,
+      "home_win_probability": 0.6753,
+      "away_win_probability": 0.3247,
+      "baseline_home_probability": 0.6753,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3170,9 +3525,9 @@
       "date": "2026-12-20T23:00Z",
       "home": "5",
       "away": "26",
-      "home_win_probability": 0.718,
-      "away_win_probability": 0.282,
-      "baseline_home_probability": 0.718,
+      "home_win_probability": 0.6969,
+      "away_win_probability": 0.3031,
+      "baseline_home_probability": 0.6969,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3194,9 +3549,9 @@
       "date": "2026-12-20T23:00Z",
       "home": "14",
       "away": "23",
-      "home_win_probability": 0.8954,
-      "away_win_probability": 0.1046,
-      "baseline_home_probability": 0.8954,
+      "home_win_probability": 0.8868,
+      "away_win_probability": 0.1132,
+      "baseline_home_probability": 0.8868,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3218,9 +3573,9 @@
       "date": "2026-12-21T00:00Z",
       "home": "1",
       "away": "25",
-      "home_win_probability": 0.7458,
-      "away_win_probability": 0.2542,
-      "baseline_home_probability": 0.7458,
+      "home_win_probability": 0.7321,
+      "away_win_probability": 0.2679,
+      "baseline_home_probability": 0.7321,
       "injuries": {
         "home": {
           "status": "unknown",

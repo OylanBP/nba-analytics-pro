@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-23T19:16:09.924175+00:00",
+  "generated_utc": "2026-11-30T20:16:46.671468+00:00",
   "method": "expanding-window out-of-sample, baseline logistic regression",
   "folds": [
     {
@@ -74,18 +74,18 @@
     },
     {
       "train_games": 1440,
-      "test_games": 38,
+      "test_games": 86,
       "test_start": "2026-11-19",
-      "test_end": "2026-11-23",
-      "brier": 0.214313,
-      "log_loss": 0.620609,
-      "accuracy": 0.710526,
-      "n": 38
+      "test_end": "2026-11-30",
+      "brier": 0.219002,
+      "log_loss": 0.628234,
+      "accuracy": 0.627907,
+      "n": 86
     }
   ],
-  "evaluated_games": 878,
-  "brier": 0.218843,
-  "accuracy": 0.690205,
+  "evaluated_games": 926,
+  "brier": 0.219043,
+  "accuracy": 0.683585,
   "calibration": [
     {
       "probability_bin": "10-20%",
@@ -95,39 +95,39 @@
     },
     {
       "probability_bin": "20-30%",
-      "games": 10,
-      "mean_prediction": 0.2806,
-      "actual_win_rate": 0.2
+      "games": 11,
+      "mean_prediction": 0.2804,
+      "actual_win_rate": 0.1818
     },
     {
       "probability_bin": "30-40%",
-      "games": 42,
-      "mean_prediction": 0.3682,
-      "actual_win_rate": 0.1667
+      "games": 47,
+      "mean_prediction": 0.3676,
+      "actual_win_rate": 0.1702
     },
     {
       "probability_bin": "40-50%",
-      "games": 197,
-      "mean_prediction": 0.4607,
-      "actual_win_rate": 0.2741
+      "games": 207,
+      "mean_prediction": 0.4604,
+      "actual_win_rate": 0.285
     },
     {
       "probability_bin": "50-60%",
-      "games": 362,
-      "mean_prediction": 0.5518,
-      "actual_win_rate": 0.5801
+      "games": 378,
+      "mean_prediction": 0.5516,
+      "actual_win_rate": 0.5661
     },
     {
       "probability_bin": "60-70%",
-      "games": 214,
-      "mean_prediction": 0.641,
-      "actual_win_rate": 0.7991
+      "games": 224,
+      "mean_prediction": 0.6409,
+      "actual_win_rate": 0.7946
     },
     {
       "probability_bin": "70-80%",
-      "games": 40,
-      "mean_prediction": 0.7384,
-      "actual_win_rate": 0.725
+      "games": 46,
+      "mean_prediction": 0.7387,
+      "actual_win_rate": 0.7609
     },
     {
       "probability_bin": "80-90%",
