@@ -1,892 +1,125 @@
 {
-  "generated_utc": "2026-11-30T20:17:46.720701+00:00",
+  "generated_utc": "2026-12-01T05:46:44.424916+00:00",
   "model_trained_utc": "2026-11-30T20:17:46.498593+00:00",
   "source": "approved model and archived ESPN games",
   "predictions": [
-    {
-      "id": "401910061",
-      "date": "2026-12-01T00:00Z",
-      "home": "30",
-      "away": "27",
-      "home_win_probability": 0.5604,
-      "away_win_probability": 0.4396,
-      "baseline_home_probability": 0.5604,
-      "injuries": {
-        "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "30",
-              "name": "Ajayi, Michael",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "30",
-              "name": "Boswell, Kylan",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "30",
-              "name": "Hall, PJ",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "30",
-              "name": "Knueppel, Kon",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Hamstring Strain"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "30",
-              "name": "Schroder, Dennis",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Hamstring Strain",
-              "role": {
-                "games": 9,
-                "minutes": 30.0,
-                "points": 10.2
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        },
-        "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "27",
-              "name": "Beekman, Reece",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "27",
-              "name": "Champagnie, Justin",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Foot Surgery",
-              "role": {
-                "games": 4,
-                "minutes": 18.5,
-                "points": 7.2
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "27",
-              "name": "Okpara, Felix",
-              "status": "Out",
-              "reason": "G League - Two-Way",
-              "role": {
-                "games": 3,
-                "minutes": 2.0,
-                "points": 1.0
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "27",
-              "name": "Vukcevic, Tristan",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Hip Impingement"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "WAS@CHA",
-              "team_id": "27",
-              "name": "Watkins, Jamir",
-              "status": "Out",
-              "reason": ""
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        }
-      },
-      "injuries_in_model": true,
-      "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
-    },
-    {
-      "id": "401910062",
-      "date": "2026-12-01T00:00Z",
-      "home": "8",
-      "away": "7",
-      "home_win_probability": 0.5116,
-      "away_win_probability": 0.4884,
-      "baseline_home_probability": 0.6085,
-      "injuries": {
-        "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "8",
-              "name": "Cunningham, Cade",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 35.1,
-                "points": 25.0
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "8",
-              "name": "Duren, Jalen",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Hamstring Strain"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "8",
-              "name": "Huerter, Kevin",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Left Calf Contusion",
-              "role": {
-                "games": 10,
-                "minutes": 31.6,
-                "points": 11.6
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "8",
-              "name": "Okorie, Ebuka",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Oblique Strain",
-              "role": {
-                "games": 5,
-                "minutes": 4.2,
-                "points": 2.2
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "8",
-              "name": "Onyenso, Ugonna",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "8",
-              "name": "Prince, Taurean",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 3,
-                "minutes": 7.0,
-                "points": 2.0
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "8",
-              "name": "Reed, Paul",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Right Wrist Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 25.4,
-                "points": 11.6
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "8",
-              "name": "Robinson, Duncan",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Left Quadriceps Strain",
-              "role": {
-                "games": 10,
-                "minutes": 31.1,
-                "points": 17.1
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        },
-        "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "7",
-              "name": "Braun, Christian",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Illness",
-              "role": {
-                "games": 10,
-                "minutes": 32.6,
-                "points": 14.4
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "7",
-              "name": "DeRozan, DeMar",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Low Back Spasms",
-              "role": {
-                "games": 10,
-                "minutes": 20.2,
-                "points": 8.8
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "7",
-              "name": "Gordon, Aaron",
-              "status": "Questionable",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 29.2,
-                "points": 10.5
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "7",
-              "name": "Jones, Spencer",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Thumb Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 17.4,
-                "points": 2.5
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "DEN@DET",
-              "team_id": "7",
-              "name": "Murray, Jamal",
-              "status": "Questionable",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 36.8,
-                "points": 27.3
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        }
-      },
-      "injuries_in_model": true,
-      "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
-    },
-    {
-      "id": "401910063",
-      "date": "2026-12-01T00:30Z",
-      "home": "17",
-      "away": "25",
-      "home_win_probability": 0.4992,
-      "away_win_probability": 0.5008,
-      "baseline_home_probability": 0.3602,
-      "injuries": {
-        "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "17",
-              "name": "Traore, Nolan",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Hamstring Strain",
-              "role": {
-                "games": 10,
-                "minutes": 24.2,
-                "points": 14.2
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "17",
-              "name": "Wagner, Moritz",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 15.9,
-                "points": 8.4
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        },
-        "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "25",
-              "name": "Holmgren, Chet",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 3,
-                "minutes": 30.0,
-                "points": 12.0
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "25",
-              "name": "Mara, Aday",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Shin Contusion",
-              "role": {
-                "games": 10,
-                "minutes": 25.1,
-                "points": 12.5
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "25",
-              "name": "Sorber, Thomas",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Knee Surgery"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "25",
-              "name": "Topic, Nikola",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Hip Strain",
-              "role": {
-                "games": 3,
-                "minutes": 11.3,
-                "points": 2.7
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "25",
-              "name": "Wallace, Cason",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Shoulder Surgery",
-              "role": {
-                "games": 3,
-                "minutes": 16.3,
-                "points": 6.3
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "25",
-              "name": "Williams, Jalen",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Ankle Surgery",
-              "role": {
-                "games": 3,
-                "minutes": 31.7,
-                "points": 13.7
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "OKC@BKN",
-              "team_id": "25",
-              "name": "Williams, Jaylin",
-              "status": "Out",
-              "reason": "Injury/Illness - Low Back Spasms",
-              "role": {
-                "games": 9,
-                "minutes": 17.1,
-                "points": 2.9
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        }
-      },
-      "injuries_in_model": true,
-      "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
-    },
-    {
-      "id": "401910064",
-      "date": "2026-12-01T00:30Z",
-      "home": "10",
-      "away": "13",
-      "home_win_probability": 0.5423,
-      "away_win_probability": 0.4577,
-      "baseline_home_probability": 0.5982,
-      "injuries": {
-        "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "LAL@HOU",
-              "team_id": "10",
-              "name": "Adams, Steven",
-              "status": "Available",
-              "reason": "",
-              "role": {
-                "games": 6,
-                "minutes": 13.3,
-                "points": 4.3
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "LAL@HOU",
-              "team_id": "10",
-              "name": "Copeland, Quadir",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "LAL@HOU",
-              "team_id": "10",
-              "name": "Crawford, Isaiah",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 6.6,
-                "points": 2.8
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "LAL@HOU",
-              "team_id": "10",
-              "name": "Phillips, Julian",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        },
-        "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "LAL@HOU",
-              "team_id": "13",
-              "name": "Grimes, Quentin",
-              "status": "Available",
-              "reason": "Injury/Illness - Right Finger Splint",
-              "role": {
-                "games": 10,
-                "minutes": 30.6,
-                "points": 14.7
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "LAL@HOU",
-              "team_id": "13",
-              "name": "James, Bronny",
-              "status": "Out",
-              "reason": "G League - On Assignment",
-              "role": {
-                "games": 7,
-                "minutes": 2.6,
-                "points": 1.1
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        }
-      },
-      "injuries_in_model": true,
-      "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
-    },
-    {
-      "id": "401910065",
-      "date": "2026-12-01T01:00Z",
-      "home": "6",
-      "away": "2",
-      "home_win_probability": 0.4518,
-      "away_win_probability": 0.5482,
-      "baseline_home_probability": 0.5129,
-      "injuries": {
-        "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "6",
-              "name": "Biberovic, Tarik",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Heel Bursitis"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "6",
-              "name": "de Larrea, Sergio",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Knee Sprain",
-              "role": {
-                "games": 4,
-                "minutes": 11.8,
-                "points": 5.2
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "6",
-              "name": "Gafford, Daniel",
-              "status": "Probable",
-              "reason": "Injury/Illness - Right Shoulder Stinger",
-              "role": {
-                "games": 10,
-                "minutes": 22.2,
-                "points": 8.9
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "6",
-              "name": "Lawal, Tobi",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Groin Strain",
-              "role": {
-                "games": 8,
-                "minutes": 4.6,
-                "points": 1.4
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "6",
-              "name": "Lively II, Dereck",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Foot Surgery"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "6",
-              "name": "Martin, Caleb",
-              "status": "Doubtful",
-              "reason": "Injury/Illness - Left Ankle Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 23.9,
-                "points": 7.5
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        },
-        "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "2",
-              "name": "Carter, Devin",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "2",
-              "name": "George, Paul",
-              "status": "Out",
-              "reason": "Rest",
-              "role": {
-                "games": 10,
-                "minutes": 28.9,
-                "points": 17.7
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "2",
-              "name": "Mitchell, Dillon",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "BOS@DAL",
-              "team_id": "2",
-              "name": "Robinson, Mitchell",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Illness",
-              "role": {
-                "games": 10,
-                "minutes": 16.4,
-                "points": 5.0
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        }
-      },
-      "injuries_in_model": true,
-      "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
-    },
-    {
-      "id": "401910066",
-      "date": "2026-12-01T01:00Z",
-      "home": "15",
-      "away": "24",
-      "home_win_probability": 0.1574,
-      "away_win_probability": 0.8426,
-      "baseline_home_probability": 0.1731,
-      "injuries": {
-        "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "15",
-              "name": "Jakucionis, Kasparas",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 14.7,
-                "points": 8.8
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "15",
-              "name": "Jaquez Jr., Jaime",
-              "status": "Questionable",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 27.8,
-                "points": 13.7
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "15",
-              "name": "Jones, Kam",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "15",
-              "name": "Markovic, Bogoljub",
-              "status": "Out",
-              "reason": "G League - On Assignment",
-              "role": {
-                "games": 3,
-                "minutes": 4.3,
-                "points": 0.7
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "15",
-              "name": "Ryan, Cormac",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "15",
-              "name": "Turner, Myles",
-              "status": "Out",
-              "reason": "Injury/Illness - Right MCL Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 25.0,
-                "points": 8.2
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        },
-        "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "24",
-              "name": "Harper, Dylan",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 29.9,
-                "points": 18.3
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "24",
-              "name": "Harris, Tobias",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Calf Strain"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "24",
-              "name": "Johnson, Keldon",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Left Knee Soreness",
-              "role": {
-                "games": 10,
-                "minutes": 24.6,
-                "points": 9.0
-              }
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "24",
-              "name": "Quaintance, Jayden",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Knee Surgery"
-            },
-            {
-              "game_date": "2026-11-30",
-              "matchup": "SAS@MIL",
-              "team_id": "24",
-              "name": "Wembanyama, Victor",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 31.3,
-                "points": 32.6
-              }
-            }
-          ],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        }
-      },
-      "injuries_in_model": true,
-      "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
-    },
-    {
-      "id": "401910067",
-      "date": "2026-12-01T03:00Z",
-      "home": "23",
-      "away": "3",
-      "home_win_probability": 0.4604,
-      "away_win_probability": 0.5396,
-      "baseline_home_probability": 0.4604,
-      "injuries": {
-        "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        },
-        "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
-        }
-      },
-      "injuries_in_model": false,
-      "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
-    },
     {
       "id": "401910068",
       "date": "2026-12-02T00:00Z",
       "home": "5",
       "away": "11",
-      "home_win_probability": 0.6703,
-      "away_win_probability": 0.3297,
+      "home_win_probability": 0.6206,
+      "away_win_probability": 0.3794,
       "baseline_home_probability": 0.6703,
       "injuries": {
         "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "5",
+              "name": "Austin, Zack",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "5",
+              "name": "Mobley, Evan",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Great Toe Sprain",
+              "role": {
+                "games": 10,
+                "minutes": 31.6,
+                "points": 16.5
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "5",
+              "name": "Omier, Norchad",
+              "status": "Out",
+              "reason": "G League - Two-Way",
+              "role": {
+                "games": 7,
+                "minutes": 12.1,
+                "points": 3.3
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "5",
+              "name": "Tomlin, Nae'Qwan",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "5",
+              "name": "Udeh Jr., Ernest",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "11",
+              "name": "Furphy, Johnny",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "11",
+              "name": "Haliburton, Tyrese",
+              "status": "Probable",
+              "reason": "Injury/Illness - Left Hamstring Strain",
+              "role": {
+                "games": 4,
+                "minutes": 33.0,
+                "points": 21.8
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "11",
+              "name": "McConnell, T.J.",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 8,
+                "minutes": 13.5,
+                "points": 7.1
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "IND@CLE",
+              "team_id": "11",
+              "name": "Sheppard, Ben",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Meniscus Tear"
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -895,24 +128,185 @@
       "date": "2026-12-02T00:00Z",
       "home": "20",
       "away": "29",
-      "home_win_probability": 0.5107,
-      "away_win_probability": 0.4893,
+      "home_win_probability": 0.5951,
+      "away_win_probability": 0.4049,
       "baseline_home_probability": 0.5107,
       "injuries": {
         "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "20",
+              "name": "Barlow, Dominick",
+              "status": "Probable",
+              "reason": "",
+              "role": {
+                "games": 4,
+                "minutes": 15.2,
+                "points": 9.8
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "20",
+              "name": "Brown, Jaylen",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 31.2,
+                "points": 22.3
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "20",
+              "name": "Edwards, Justin",
+              "status": "Out",
+              "reason": "G League - On Assignment",
+              "role": {
+                "games": 10,
+                "minutes": 5.1,
+                "points": 1.8
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "20",
+              "name": "Hukporti, Ariel",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "20",
+              "name": "Wade, Dean",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 26.2,
+                "points": 5.2
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "29",
+              "name": "Boozer, Cameron",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 30.6,
+                "points": 16.1
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "29",
+              "name": "Edey, Zach",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 19.7,
+                "points": 9.7
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "29",
+              "name": "Grant, Jerami",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Calf Strain",
+              "role": {
+                "games": 10,
+                "minutes": 20.9,
+                "points": 11.8
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "29",
+              "name": "Jackson, GG",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 14.6,
+                "points": 6.6
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "29",
+              "name": "Lopez, Karim",
+              "status": "Out",
+              "reason": "G League - On Assignment",
+              "role": {
+                "games": 7,
+                "minutes": 3.1,
+                "points": 1.3
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "29",
+              "name": "Pippen Jr., Scotty",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 5,
+                "minutes": 16.2,
+                "points": 6.4
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "29",
+              "name": "Saunders, Richie",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MEM@PHI",
+              "team_id": "29",
+              "name": "Stewart, Isaiah",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 18.4,
+                "points": 9.9
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -921,24 +315,170 @@
       "date": "2026-12-02T00:30Z",
       "home": "14",
       "away": "1",
-      "home_win_probability": 0.5743,
-      "away_win_probability": 0.4257,
+      "home_win_probability": 0.6852,
+      "away_win_probability": 0.3148,
       "baseline_home_probability": 0.5743,
       "injuries": {
         "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "14",
+              "name": "Antetokounmpo, Giannis",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 31.9,
+                "points": 28.7
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "14",
+              "name": "Donaldson, Tre",
+              "status": "Out",
+              "reason": "G League - Two-Way",
+              "role": {
+                "games": 3,
+                "minutes": 1.7,
+                "points": 0.7
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "14",
+              "name": "Fontecchio, Simone",
+              "status": "Available",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 9.6,
+                "points": 4.0
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "14",
+              "name": "Goldin, Vladislav",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "14",
+              "name": "Larsson, Pelle",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Left Hip Inflammation",
+              "role": {
+                "games": 10,
+                "minutes": 28.0,
+                "points": 11.0
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "14",
+              "name": "Wiggins, Andrew",
+              "status": "Available",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 25.8,
+                "points": 9.4
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "1",
+              "name": "Castro, Rafael",
+              "status": "Doubtful",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "1",
+              "name": "Gueye, Mouhamed",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Foot Fracture"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "1",
+              "name": "Landale, Jock",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Great Toe Sprain",
+              "role": {
+                "games": 9,
+                "minutes": 15.4,
+                "points": 6.8
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "1",
+              "name": "McCollum, CJ",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Calf Strain",
+              "role": {
+                "games": 10,
+                "minutes": 26.2,
+                "points": 13.4
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "1",
+              "name": "Newell, Asa",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Great Toe Surgery",
+              "role": {
+                "games": 5,
+                "minutes": 11.0,
+                "points": 3.6
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "1",
+              "name": "Veesaar, Henri",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "ATL@MIA",
+              "team_id": "1",
+              "name": "Wilson, Jalen",
+              "status": "Doubtful",
+              "reason": "G League - Two-Way"
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -947,24 +487,143 @@
       "date": "2026-12-02T01:00Z",
       "home": "4",
       "away": "18",
-      "home_win_probability": 0.4823,
-      "away_win_probability": 0.5177,
+      "home_win_probability": 0.3979,
+      "away_win_probability": 0.6021,
       "baseline_home_probability": 0.4823,
       "injuries": {
         "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "4",
+              "name": "Awaka, Tobe",
+              "status": "Out",
+              "reason": "G League - Two-Way",
+              "role": {
+                "games": 4,
+                "minutes": 10.0,
+                "points": 2.0
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "4",
+              "name": "Giddey, Josh",
+              "status": "Probable",
+              "reason": "Injury/Illness - Right Ankle Soreness",
+              "role": {
+                "games": 10,
+                "minutes": 29.6,
+                "points": 11.4
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "4",
+              "name": "Miller, Leonard",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 11.8,
+                "points": 4.2
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "4",
+              "name": "Powell, Norman",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Hamstring Strain",
+              "role": {
+                "games": 10,
+                "minutes": 29.6,
+                "points": 21.3
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "4",
+              "name": "Sellers, Jaylin",
+              "status": "Out",
+              "reason": "G League - Two-Way",
+              "role": {
+                "games": 7,
+                "minutes": 9.9,
+                "points": 5.0
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "4",
+              "name": "Wilson, Caleb",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 30.7,
+                "points": 18.9
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "18",
+              "name": "Clarkson, Jordan",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Right Plantar Fasciitis",
+              "role": {
+                "games": 10,
+                "minutes": 10.9,
+                "points": 6.0
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "18",
+              "name": "Drummond, Andre",
+              "status": "Out",
+              "reason": "Injury/Illness - Concussion",
+              "role": {
+                "games": 10,
+                "minutes": 14.2,
+                "points": 2.2
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "NYK@CHI",
+              "team_id": "18",
+              "name": "Hart, Josh",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Left Calf Tightness",
+              "role": {
+                "games": 10,
+                "minutes": 30.3,
+                "points": 6.1
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -980,14 +639,49 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "TOR@HOU",
+              "team_id": "28",
+              "name": "Barrett, RJ",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Hamstring Strain",
+              "role": {
+                "games": 10,
+                "minutes": 35.3,
+                "points": 20.4
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "TOR@HOU",
+              "team_id": "28",
+              "name": "Graves, Allen",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Left Hip Pointer",
+              "role": {
+                "games": 10,
+                "minutes": 22.4,
+                "points": 7.3
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "TOR@HOU",
+              "team_id": "28",
+              "name": "Leonard, Kawhi",
+              "status": "Out",
+              "reason": ""
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -999,24 +693,89 @@
       "date": "2026-12-02T02:00Z",
       "home": "21",
       "away": "12",
-      "home_win_probability": 0.7571,
-      "away_win_probability": 0.2429,
+      "home_win_probability": 0.8238,
+      "away_win_probability": 0.1762,
       "baseline_home_probability": 0.7571,
       "injuries": {
         "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "LAC@PHX",
+              "team_id": "21",
+              "name": "Williams, Mark",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Shoulder Surgery"
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "LAC@PHX",
+              "team_id": "12",
+              "name": "Beal, Bradley",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "LAC@PHX",
+              "team_id": "12",
+              "name": "Christie, Cam",
+              "status": "Out",
+              "reason": "G League - Two-Way",
+              "role": {
+                "games": 9,
+                "minutes": 4.7,
+                "points": 1.4
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "LAC@PHX",
+              "team_id": "12",
+              "name": "Martinelli, Nick",
+              "status": "Out",
+              "reason": "G League - Two-Way",
+              "role": {
+                "games": 6,
+                "minutes": 4.2,
+                "points": 2.8
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "LAC@PHX",
+              "team_id": "12",
+              "name": "Miller, Jordan",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "LAC@PHX",
+              "team_id": "12",
+              "name": "Niederhauser, Yanic Konan",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Right Toe Soreness",
+              "role": {
+                "games": 5,
+                "minutes": 12.6,
+                "points": 3.2
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -1025,24 +784,165 @@
       "date": "2026-12-02T03:00Z",
       "home": "9",
       "away": "26",
-      "home_win_probability": 0.642,
-      "away_win_probability": 0.358,
+      "home_win_probability": 0.6515,
+      "away_win_probability": 0.3485,
       "baseline_home_probability": 0.642,
       "injuries": {
         "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "9",
+              "name": "Butler III, Jimmy",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "9",
+              "name": "Curry, Stephen",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Oblique Tear",
+              "role": {
+                "games": 10,
+                "minutes": 26.5,
+                "points": 27.8
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "9",
+              "name": "Melton, De'Anthony",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Right Ankle Soreness",
+              "role": {
+                "games": 10,
+                "minutes": 24.5,
+                "points": 9.8
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "9",
+              "name": "Moody, Moses",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "9",
+              "name": "Podziemski, Brandin",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 31.5,
+                "points": 16.6
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "9",
+              "name": "Porzingis, Kristaps",
+              "status": "Out",
+              "reason": "Not With Team"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "9",
+              "name": "Santos, Gui",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Left Knee Soreness",
+              "role": {
+                "games": 10,
+                "minutes": 18.5,
+                "points": 8.0
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "26",
+              "name": "Aidoo, Jonas",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "26",
+              "name": "Bufkin, Kobe",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "26",
+              "name": "Ingram, Harrison",
+              "status": "Out",
+              "reason": "G League - Two-Way"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "26",
+              "name": "Jackson Jr., Jaren",
+              "status": "Out",
+              "reason": "Injury/Illness - Right MCL Tear",
+              "role": {
+                "games": 4,
+                "minutes": 26.0,
+                "points": 16.2
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "26",
+              "name": "Markkanen, Lauri",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Hand Fracture",
+              "role": {
+                "games": 8,
+                "minutes": 30.9,
+                "points": 18.0
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "UTA@GSW",
+              "team_id": "26",
+              "name": "Mykhailiuk, Svi",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Calf Strain",
+              "role": {
+                "games": 10,
+                "minutes": 24.9,
+                "points": 11.1
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -1051,24 +951,167 @@
       "date": "2026-12-02T04:00Z",
       "home": "22",
       "away": "16",
-      "home_win_probability": 0.5504,
-      "away_win_probability": 0.4496,
+      "home_win_probability": 0.5038,
+      "away_win_probability": 0.4962,
       "baseline_home_probability": 0.5504,
       "injuries": {
         "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "22",
+              "name": "Avdija, Deni",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 31.2,
+                "points": 24.5
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "22",
+              "name": "Krejci, Vit",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Ankle Fracture",
+              "role": {
+                "games": 7,
+                "minutes": 10.3,
+                "points": 2.7
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "22",
+              "name": "Lillard, Damian",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 10,
+                "minutes": 29.5,
+                "points": 21.3
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "22",
+              "name": "Sharpe, Shaedon",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "22",
+              "name": "Williams III, Robert",
+              "status": "Questionable",
+              "reason": "Injury/Illness - Gastrointestinal Illness",
+              "role": {
+                "games": 10,
+                "minutes": 16.6,
+                "points": 6.1
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "22",
+              "name": "Yang, Hansen",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "22",
+              "name": "Youngblood, Chris",
+              "status": "Questionable",
+              "reason": "",
+              "role": {
+                "games": 6,
+                "minutes": 13.5,
+                "points": 6.0
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": "2026-11-30T20:00:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf"
+          "status": "verified",
+          "players": [
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "16",
+              "name": "Ball, LaMelo",
+              "status": "Out",
+              "reason": "Injury/Illness - Left Ankle Sprain",
+              "role": {
+                "games": 10,
+                "minutes": 30.1,
+                "points": 17.4
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "16",
+              "name": "Beringer, Joan",
+              "status": "Available",
+              "reason": "Injury/Illness - Face Mask",
+              "role": {
+                "games": 10,
+                "minutes": 17.6,
+                "points": 3.3
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "16",
+              "name": "Clark, Jaylen",
+              "status": "Out",
+              "reason": "Injury/Illness - Right Hamstring Strain",
+              "role": {
+                "games": 10,
+                "minutes": 15.7,
+                "points": 5.3
+              }
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "16",
+              "name": "DiVincenzo, Donte",
+              "status": "Out",
+              "reason": ""
+            },
+            {
+              "game_date": "2026-12-01",
+              "matchup": "MIN@POR",
+              "team_id": "16",
+              "name": "Edwards, Anthony",
+              "status": "Out",
+              "reason": "",
+              "role": {
+                "games": 4,
+                "minutes": 33.8,
+                "points": 33.2
+              }
+            }
+          ],
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
-      "injuries_in_model": false,
+      "injuries_in_model": true,
       "player_roles_in_model": false,
       "model_name": "elo_recent_form"
     },
@@ -1084,12 +1127,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1108,12 +1153,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1132,12 +1179,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1156,12 +1205,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1180,12 +1231,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1204,12 +1257,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1228,12 +1283,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1252,12 +1309,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1276,12 +1335,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1300,12 +1361,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -1324,12 +1387,14 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": null
+          "observed_utc": "2026-12-01T05:30:00+00:00",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_30AM.pdf"
         }
       },
       "injuries_in_model": false,
@@ -3576,6 +3641,174 @@
       "home_win_probability": 0.7321,
       "away_win_probability": 0.2679,
       "baseline_home_probability": 0.7321,
+      "injuries": {
+        "home": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        },
+        "away": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        }
+      },
+      "injuries_in_model": false,
+      "player_roles_in_model": false,
+      "model_name": "elo_recent_form"
+    },
+    {
+      "id": "401910155",
+      "date": "2026-12-21T00:00Z",
+      "home": "3",
+      "away": "24",
+      "home_win_probability": 0.1813,
+      "away_win_probability": 0.8187,
+      "baseline_home_probability": 0.1813,
+      "injuries": {
+        "home": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        },
+        "away": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        }
+      },
+      "injuries_in_model": false,
+      "player_roles_in_model": false,
+      "model_name": "elo_recent_form"
+    },
+    {
+      "id": "401910156",
+      "date": "2026-12-21T01:00Z",
+      "home": "2",
+      "away": "8",
+      "home_win_probability": 0.5607,
+      "away_win_probability": 0.4393,
+      "baseline_home_probability": 0.5607,
+      "injuries": {
+        "home": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        },
+        "away": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        }
+      },
+      "injuries_in_model": false,
+      "player_roles_in_model": false,
+      "model_name": "elo_recent_form"
+    },
+    {
+      "id": "401910157",
+      "date": "2026-12-21T01:00Z",
+      "home": "15",
+      "away": "9",
+      "home_win_probability": 0.4482,
+      "away_win_probability": 0.5518,
+      "baseline_home_probability": 0.4482,
+      "injuries": {
+        "home": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        },
+        "away": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        }
+      },
+      "injuries_in_model": false,
+      "player_roles_in_model": false,
+      "model_name": "elo_recent_form"
+    },
+    {
+      "id": "401910158",
+      "date": "2026-12-21T03:00Z",
+      "home": "12",
+      "away": "11",
+      "home_win_probability": 0.5379,
+      "away_win_probability": 0.4621,
+      "baseline_home_probability": 0.5379,
+      "injuries": {
+        "home": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        },
+        "away": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        }
+      },
+      "injuries_in_model": false,
+      "player_roles_in_model": false,
+      "model_name": "elo_recent_form"
+    },
+    {
+      "id": "401910159",
+      "date": "2026-12-22T00:00Z",
+      "home": "30",
+      "away": "20",
+      "home_win_probability": 0.3236,
+      "away_win_probability": 0.6764,
+      "baseline_home_probability": 0.3236,
+      "injuries": {
+        "home": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        },
+        "away": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        }
+      },
+      "injuries_in_model": false,
+      "player_roles_in_model": false,
+      "model_name": "elo_recent_form"
+    },
+    {
+      "id": "401910160",
+      "date": "2026-12-22T00:00Z",
+      "home": "5",
+      "away": "18",
+      "home_win_probability": 0.4842,
+      "away_win_probability": 0.5158,
+      "baseline_home_probability": 0.4842,
+      "injuries": {
+        "home": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        },
+        "away": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        }
+      },
+      "injuries_in_model": false,
+      "player_roles_in_model": false,
+      "model_name": "elo_recent_form"
+    },
+    {
+      "id": "401910161",
+      "date": "2026-12-22T00:00Z",
+      "home": "19",
+      "away": "23",
+      "home_win_probability": 0.8354,
+      "away_win_probability": 0.1646,
+      "baseline_home_probability": 0.8354,
       "injuries": {
         "home": {
           "status": "unknown",
