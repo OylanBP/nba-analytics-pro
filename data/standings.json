@@ -1,16 +1,16 @@
 {
   "source": "ESPN public standings endpoint (unofficial)",
   "source_url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?region=us&lang=en&contentorigin=espn",
-  "updated_at_utc": "2026-11-30T19:48:15+00:00",
+  "updated_at_utc": "2026-12-02T03:45:47+00:00",
   "teams": [
     {
       "id": "20",
       "name": "Philadelphia 76ers",
       "abbreviation": "PHI",
       "conference": "East",
-      "wins": 16,
+      "wins": 17,
       "losses": 5,
-      "win_pct": 0.7619,
+      "win_pct": 0.7727,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
     },
     {
@@ -19,8 +19,8 @@
       "abbreviation": "ATL",
       "conference": "East",
       "wins": 13,
-      "losses": 6,
-      "win_pct": 0.6842,
+      "losses": 7,
+      "win_pct": 0.65,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
     },
     {
@@ -28,9 +28,9 @@
       "name": "Detroit Pistons",
       "abbreviation": "DET",
       "conference": "East",
-      "wins": 12,
+      "wins": 13,
       "losses": 7,
-      "win_pct": 0.6316,
+      "win_pct": 0.65,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
     },
     {
@@ -38,9 +38,9 @@
       "name": "Miami Heat",
       "abbreviation": "MIA",
       "conference": "East",
-      "wins": 12,
+      "wins": 13,
       "losses": 7,
-      "win_pct": 0.6316,
+      "win_pct": 0.65,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
     },
     {
@@ -48,9 +48,9 @@
       "name": "Boston Celtics",
       "abbreviation": "BOS",
       "conference": "East",
-      "wins": 12,
+      "wins": 13,
       "losses": 8,
-      "win_pct": 0.6,
+      "win_pct": 0.619,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
     },
     {
@@ -59,8 +59,8 @@
       "abbreviation": "NY",
       "conference": "East",
       "wins": 12,
-      "losses": 8,
-      "win_pct": 0.6,
+      "losses": 9,
+      "win_pct": 0.5714,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
     },
     {
@@ -79,8 +79,8 @@
       "abbreviation": "CLE",
       "conference": "East",
       "wins": 9,
-      "losses": 11,
-      "win_pct": 0.45,
+      "losses": 12,
+      "win_pct": 0.4286,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
     },
     {
@@ -98,10 +98,20 @@
       "name": "Chicago Bulls",
       "abbreviation": "CHI",
       "conference": "East",
-      "wins": 7,
+      "wins": 8,
       "losses": 12,
-      "win_pct": 0.3684,
+      "win_pct": 0.4,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
+    },
+    {
+      "id": "11",
+      "name": "Indiana Pacers",
+      "abbreviation": "IND",
+      "conference": "East",
+      "wins": 7,
+      "losses": 14,
+      "win_pct": 0.3333,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
     },
     {
       "id": "27",
@@ -109,19 +119,19 @@
       "abbreviation": "WSH",
       "conference": "East",
       "wins": 7,
-      "losses": 13,
-      "win_pct": 0.35,
+      "losses": 14,
+      "win_pct": 0.3333,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
     },
     {
-      "id": "11",
-      "name": "Indiana Pacers",
-      "abbreviation": "IND",
+      "id": "30",
+      "name": "Charlotte Hornets",
+      "abbreviation": "CHA",
       "conference": "East",
-      "wins": 6,
+      "wins": 5,
       "losses": 14,
-      "win_pct": 0.3,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+      "win_pct": 0.2632,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
     },
     {
       "id": "17",
@@ -129,28 +139,18 @@
       "abbreviation": "BKN",
       "conference": "East",
       "wins": 5,
-      "losses": 14,
-      "win_pct": 0.2632,
+      "losses": 15,
+      "win_pct": 0.25,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
-    },
-    {
-      "id": "30",
-      "name": "Charlotte Hornets",
-      "abbreviation": "CHA",
-      "conference": "East",
-      "wins": 4,
-      "losses": 14,
-      "win_pct": 0.2222,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
     },
     {
       "id": "15",
       "name": "Milwaukee Bucks",
       "abbreviation": "MIL",
       "conference": "East",
-      "wins": 3,
+      "wins": 4,
       "losses": 18,
-      "win_pct": 0.1429,
+      "win_pct": 0.1818,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
     },
     {
@@ -159,9 +159,19 @@
       "abbreviation": "SA",
       "conference": "West",
       "wins": 17,
-      "losses": 4,
-      "win_pct": 0.8095,
+      "losses": 5,
+      "win_pct": 0.7727,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
+    },
+    {
+      "id": "10",
+      "name": "Houston Rockets",
+      "abbreviation": "HOU",
+      "conference": "West",
+      "wins": 16,
+      "losses": 5,
+      "win_pct": 0.7619,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
     },
     {
       "id": "13",
@@ -169,29 +179,9 @@
       "abbreviation": "LAL",
       "conference": "West",
       "wins": 16,
-      "losses": 4,
-      "win_pct": 0.8,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
-    },
-    {
-      "id": "10",
-      "name": "Houston Rockets",
-      "abbreviation": "HOU",
-      "conference": "West",
-      "wins": 15,
       "losses": 5,
-      "win_pct": 0.75,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
-    },
-    {
-      "id": "29",
-      "name": "Memphis Grizzlies",
-      "abbreviation": "MEM",
-      "conference": "West",
-      "wins": 15,
-      "losses": 6,
-      "win_pct": 0.7143,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+      "win_pct": 0.7619,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
     },
     {
       "id": "16",
@@ -214,13 +204,23 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
     },
     {
+      "id": "29",
+      "name": "Memphis Grizzlies",
+      "abbreviation": "MEM",
+      "conference": "West",
+      "wins": 15,
+      "losses": 7,
+      "win_pct": 0.6818,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+    },
+    {
       "id": "6",
       "name": "Dallas Mavericks",
       "abbreviation": "DAL",
       "conference": "West",
       "wins": 12,
-      "losses": 7,
-      "win_pct": 0.6316,
+      "losses": 8,
+      "win_pct": 0.6,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
     },
     {
@@ -229,8 +229,8 @@
       "abbreviation": "DEN",
       "conference": "West",
       "wins": 11,
-      "losses": 7,
-      "win_pct": 0.6111,
+      "losses": 8,
+      "win_pct": 0.5789,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
     },
     {
@@ -248,9 +248,9 @@
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
       "conference": "West",
-      "wins": 10,
+      "wins": 11,
       "losses": 10,
-      "win_pct": 0.5,
+      "win_pct": 0.5238,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
     },
     {
@@ -268,9 +268,9 @@
       "name": "New Orleans Pelicans",
       "abbreviation": "NO",
       "conference": "West",
-      "wins": 6,
+      "wins": 7,
       "losses": 15,
-      "win_pct": 0.2857,
+      "win_pct": 0.3182,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
     },
     {
@@ -299,8 +299,8 @@
       "abbreviation": "SAC",
       "conference": "West",
       "wins": 2,
-      "losses": 17,
-      "win_pct": 0.1053,
+      "losses": 18,
+      "win_pct": 0.1,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
     }
   ]
