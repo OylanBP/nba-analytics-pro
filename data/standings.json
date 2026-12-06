@@ -1,7 +1,7 @@
 {
   "source": "ESPN public standings endpoint (unofficial)",
   "source_url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?region=us&lang=en&contentorigin=espn",
-  "updated_at_utc": "2026-12-05T15:59:09+00:00",
+  "updated_at_utc": "2026-12-06T16:01:04+00:00",
   "teams": [
     {
       "id": "20",
@@ -14,16 +14,6 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
     },
     {
-      "id": "8",
-      "name": "Detroit Pistons",
-      "abbreviation": "DET",
-      "conference": "East",
-      "wins": 14,
-      "losses": 7,
-      "win_pct": 0.6667,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
-    },
-    {
       "id": "14",
       "name": "Miami Heat",
       "abbreviation": "MIA",
@@ -32,6 +22,16 @@
       "losses": 7,
       "win_pct": 0.6667,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+    },
+    {
+      "id": "2",
+      "name": "Boston Celtics",
+      "abbreviation": "BOS",
+      "conference": "East",
+      "wins": 15,
+      "losses": 8,
+      "win_pct": 0.6522,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
     },
     {
       "id": "1",
@@ -44,14 +44,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
     },
     {
-      "id": "2",
-      "name": "Boston Celtics",
-      "abbreviation": "BOS",
+      "id": "8",
+      "name": "Detroit Pistons",
+      "abbreviation": "DET",
       "conference": "East",
       "wins": 14,
       "losses": 8,
       "win_pct": 0.6364,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
     },
     {
       "id": "18",
@@ -194,24 +194,24 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
     },
     {
+      "id": "29",
+      "name": "Memphis Grizzlies",
+      "abbreviation": "MEM",
+      "conference": "West",
+      "wins": 16,
+      "losses": 8,
+      "win_pct": 0.6667,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+    },
+    {
       "id": "22",
       "name": "Portland Trail Blazers",
       "abbreviation": "POR",
       "conference": "West",
       "wins": 15,
-      "losses": 7,
-      "win_pct": 0.6818,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
-    },
-    {
-      "id": "29",
-      "name": "Memphis Grizzlies",
-      "abbreviation": "MEM",
-      "conference": "West",
-      "wins": 15,
       "losses": 8,
       "win_pct": 0.6522,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
     },
     {
       "id": "7",
