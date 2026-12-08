@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T15:52:10.698796+00:00",
+  "generated_utc": "2026-12-08T19:12:13.443222+00:00",
   "model_trained_utc": "2026-12-07T20:49:38.653328+00:00",
   "source": "approved model and archived ESPN games",
   "predictions": [
@@ -233,9 +233,9 @@
       "date": "2026-12-11T00:00Z",
       "home": "30",
       "away": "18",
-      "home_win_probability": 0.4429,
-      "away_win_probability": 0.5571,
-      "baseline_home_probability": 0.4429,
+      "home_win_probability": 0.4037,
+      "away_win_probability": 0.5963,
+      "baseline_home_probability": 0.4037,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -257,9 +257,9 @@
       "date": "2026-12-11T00:00Z",
       "home": "19",
       "away": "4",
-      "home_win_probability": 0.6391,
-      "away_win_probability": 0.3609,
-      "baseline_home_probability": 0.6391,
+      "home_win_probability": 0.6852,
+      "away_win_probability": 0.3148,
+      "baseline_home_probability": 0.6852,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -281,9 +281,9 @@
       "date": "2026-12-11T00:00Z",
       "home": "27",
       "away": "11",
-      "home_win_probability": 0.4998,
-      "away_win_probability": 0.5002,
-      "baseline_home_probability": 0.4998,
+      "home_win_probability": 0.4675,
+      "away_win_probability": 0.5325,
+      "baseline_home_probability": 0.4675,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -329,9 +329,9 @@
       "date": "2026-12-11T00:30Z",
       "home": "17",
       "away": "3",
-      "home_win_probability": 0.4707,
-      "away_win_probability": 0.5293,
-      "baseline_home_probability": 0.4707,
+      "home_win_probability": 0.5273,
+      "away_win_probability": 0.4727,
+      "baseline_home_probability": 0.5273,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -353,9 +353,9 @@
       "date": "2026-12-11T00:30Z",
       "home": "14",
       "away": "5",
-      "home_win_probability": 0.7473,
-      "away_win_probability": 0.2527,
-      "baseline_home_probability": 0.7473,
+      "home_win_probability": 0.6951,
+      "away_win_probability": 0.3049,
+      "baseline_home_probability": 0.6951,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -377,9 +377,9 @@
       "date": "2026-12-11T01:00Z",
       "home": "15",
       "away": "28",
-      "home_win_probability": 0.4631,
-      "away_win_probability": 0.5369,
-      "baseline_home_probability": 0.4631,
+      "home_win_probability": 0.435,
+      "away_win_probability": 0.565,
+      "baseline_home_probability": 0.435,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -449,9 +449,9 @@
       "date": "2026-12-11T03:00Z",
       "home": "9",
       "away": "7",
-      "home_win_probability": 0.4031,
-      "away_win_probability": 0.5969,
-      "baseline_home_probability": 0.4031,
+      "home_win_probability": 0.4161,
+      "away_win_probability": 0.5839,
+      "baseline_home_probability": 0.4161,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -569,9 +569,9 @@
       "date": "2026-12-13T00:00Z",
       "home": "27",
       "away": "30",
-      "home_win_probability": 0.4995,
-      "away_win_probability": 0.5005,
-      "baseline_home_probability": 0.4995,
+      "home_win_probability": 0.5293,
+      "away_win_probability": 0.4707,
+      "baseline_home_probability": 0.5293,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -617,9 +617,9 @@
       "date": "2026-12-13T01:00Z",
       "home": "5",
       "away": "9",
-      "home_win_probability": 0.6476,
-      "away_win_probability": 0.3524,
-      "baseline_home_probability": 0.6476,
+      "home_win_probability": 0.6287,
+      "away_win_probability": 0.3713,
+      "baseline_home_probability": 0.6287,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -641,9 +641,9 @@
       "date": "2026-12-13T01:30Z",
       "home": "14",
       "away": "18",
-      "home_win_probability": 0.7096,
-      "away_win_probability": 0.2904,
-      "baseline_home_probability": 0.7096,
+      "home_win_probability": 0.6532,
+      "away_win_probability": 0.3468,
+      "baseline_home_probability": 0.6532,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -737,9 +737,9 @@
       "date": "2026-12-13T20:00Z",
       "home": "17",
       "away": "2",
-      "home_win_probability": 0.2827,
-      "away_win_probability": 0.7173,
-      "baseline_home_probability": 0.2827,
+      "home_win_probability": 0.3299,
+      "away_win_probability": 0.6701,
+      "baseline_home_probability": 0.3299,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -761,9 +761,9 @@
       "date": "2026-12-13T20:30Z",
       "home": "25",
       "away": "28",
-      "home_win_probability": 0.6005,
-      "away_win_probability": 0.3995,
-      "baseline_home_probability": 0.6005,
+      "home_win_probability": 0.5729,
+      "away_win_probability": 0.4271,
+      "baseline_home_probability": 0.5729,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -785,9 +785,9 @@
       "date": "2026-12-13T22:00Z",
       "home": "11",
       "away": "8",
-      "home_win_probability": 0.3475,
-      "away_win_probability": 0.6525,
-      "baseline_home_probability": 0.3475,
+      "home_win_probability": 0.3723,
+      "away_win_probability": 0.6277,
+      "baseline_home_probability": 0.3723,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -809,9 +809,9 @@
       "date": "2026-12-13T23:00Z",
       "home": "4",
       "away": "10",
-      "home_win_probability": 0.3464,
-      "away_win_probability": 0.6536,
-      "baseline_home_probability": 0.3464,
+      "home_win_probability": 0.2929,
+      "away_win_probability": 0.7071,
+      "baseline_home_probability": 0.2929,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -857,9 +857,9 @@
       "date": "2026-12-14T02:00Z",
       "home": "23",
       "away": "3",
-      "home_win_probability": 0.3727,
-      "away_win_probability": 0.6273,
-      "baseline_home_probability": 0.3727,
+      "home_win_probability": 0.3737,
+      "away_win_probability": 0.6263,
+      "baseline_home_probability": 0.3737,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -881,9 +881,9 @@
       "date": "2026-12-15T00:00Z",
       "home": "30",
       "away": "28",
-      "home_win_probability": 0.5094,
-      "away_win_probability": 0.4906,
-      "baseline_home_probability": 0.5094,
+      "home_win_probability": 0.4412,
+      "away_win_probability": 0.5588,
+      "baseline_home_probability": 0.4412,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -905,9 +905,9 @@
       "date": "2026-12-15T00:00Z",
       "home": "8",
       "away": "17",
-      "home_win_probability": 0.8235,
-      "away_win_probability": 0.1765,
-      "baseline_home_probability": 0.8235,
+      "home_win_probability": 0.787,
+      "away_win_probability": 0.213,
+      "baseline_home_probability": 0.787,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -977,9 +977,9 @@
       "date": "2026-12-15T01:00Z",
       "home": "4",
       "away": "14",
-      "home_win_probability": 0.3977,
-      "away_win_probability": 0.6023,
-      "baseline_home_probability": 0.3977,
+      "home_win_probability": 0.391,
+      "away_win_probability": 0.609,
+      "baseline_home_probability": 0.391,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1025,9 +1025,9 @@
       "date": "2026-12-15T01:00Z",
       "home": "29",
       "away": "9",
-      "home_win_probability": 0.7446,
-      "away_win_probability": 0.2554,
-      "baseline_home_probability": 0.7446,
+      "home_win_probability": 0.7287,
+      "away_win_probability": 0.2713,
+      "baseline_home_probability": 0.7287,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1121,9 +1121,9 @@
       "date": "2026-12-15T03:00Z",
       "home": "13",
       "away": "3",
-      "home_win_probability": 0.791,
-      "away_win_probability": 0.209,
-      "baseline_home_probability": 0.791,
+      "home_win_probability": 0.7917,
+      "away_win_probability": 0.2083,
+      "baseline_home_probability": 0.7917,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1217,9 +1217,9 @@
       "date": "2026-12-17T00:00Z",
       "home": "30",
       "away": "12",
-      "home_win_probability": 0.6217,
-      "away_win_probability": 0.3783,
-      "baseline_home_probability": 0.6217,
+      "home_win_probability": 0.5833,
+      "away_win_probability": 0.4167,
+      "baseline_home_probability": 0.5833,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1265,9 +1265,9 @@
       "date": "2026-12-17T00:00Z",
       "home": "11",
       "away": "9",
-      "home_win_probability": 0.5978,
-      "away_win_probability": 0.4022,
-      "baseline_home_probability": 0.5978,
+      "home_win_probability": 0.604,
+      "away_win_probability": 0.396,
+      "baseline_home_probability": 0.604,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1313,9 +1313,9 @@
       "date": "2026-12-17T00:30Z",
       "home": "17",
       "away": "6",
-      "home_win_probability": 0.3988,
-      "away_win_probability": 0.6012,
-      "baseline_home_probability": 0.3988,
+      "home_win_probability": 0.4531,
+      "away_win_probability": 0.5469,
+      "baseline_home_probability": 0.4531,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1337,9 +1337,9 @@
       "date": "2026-12-17T00:30Z",
       "home": "28",
       "away": "24",
-      "home_win_probability": 0.3297,
-      "away_win_probability": 0.6703,
-      "baseline_home_probability": 0.3297,
+      "home_win_probability": 0.351,
+      "away_win_probability": 0.649,
+      "baseline_home_probability": 0.351,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1361,9 +1361,9 @@
       "date": "2026-12-17T01:00Z",
       "home": "4",
       "away": "26",
-      "home_win_probability": 0.6294,
-      "away_win_probability": 0.3706,
-      "baseline_home_probability": 0.6294,
+      "home_win_probability": 0.5703,
+      "away_win_probability": 0.4297,
+      "baseline_home_probability": 0.5703,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1385,9 +1385,9 @@
       "date": "2026-12-17T01:00Z",
       "home": "29",
       "away": "14",
-      "home_win_probability": 0.4785,
-      "away_win_probability": 0.5215,
-      "baseline_home_probability": 0.4785,
+      "home_win_probability": 0.5331,
+      "away_win_probability": 0.4669,
+      "baseline_home_probability": 0.5331,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1409,9 +1409,9 @@
       "date": "2026-12-17T01:00Z",
       "home": "3",
       "away": "18",
-      "home_win_probability": 0.4321,
-      "away_win_probability": 0.5679,
-      "baseline_home_probability": 0.4321,
+      "home_win_probability": 0.4238,
+      "away_win_probability": 0.5762,
+      "baseline_home_probability": 0.4238,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1505,9 +1505,9 @@
       "date": "2026-12-18T00:00Z",
       "home": "11",
       "away": "22",
-      "home_win_probability": 0.3736,
-      "away_win_probability": 0.6264,
-      "baseline_home_probability": 0.3736,
+      "home_win_probability": 0.3991,
+      "away_win_probability": 0.6009,
+      "baseline_home_probability": 0.3991,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1577,9 +1577,9 @@
       "date": "2026-12-19T00:00Z",
       "home": "30",
       "away": "25",
-      "home_win_probability": 0.4679,
-      "away_win_probability": 0.5321,
-      "baseline_home_probability": 0.4679,
+      "home_win_probability": 0.43,
+      "away_win_probability": 0.57,
+      "baseline_home_probability": 0.43,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1601,9 +1601,9 @@
       "date": "2026-12-19T00:00Z",
       "home": "14",
       "away": "12",
-      "home_win_probability": 0.8348,
-      "away_win_probability": 0.1652,
-      "baseline_home_probability": 0.8348,
+      "home_win_probability": 0.7957,
+      "away_win_probability": 0.2043,
+      "baseline_home_probability": 0.7957,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1673,9 +1673,9 @@
       "date": "2026-12-19T00:30Z",
       "home": "17",
       "away": "19",
-      "home_win_probability": 0.3064,
-      "away_win_probability": 0.6936,
-      "baseline_home_probability": 0.3064,
+      "home_win_probability": 0.3572,
+      "away_win_probability": 0.6428,
+      "baseline_home_probability": 0.3572,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1721,9 +1721,9 @@
       "date": "2026-12-19T00:30Z",
       "home": "28",
       "away": "9",
-      "home_win_probability": 0.6488,
-      "away_win_probability": 0.3512,
-      "baseline_home_probability": 0.6488,
+      "home_win_probability": 0.653,
+      "away_win_probability": 0.347,
+      "baseline_home_probability": 0.653,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1817,9 +1817,9 @@
       "date": "2026-12-19T01:00Z",
       "home": "3",
       "away": "23",
-      "home_win_probability": 0.718,
-      "away_win_probability": 0.282,
-      "baseline_home_probability": 0.718,
+      "home_win_probability": 0.7124,
+      "away_win_probability": 0.2876,
+      "baseline_home_probability": 0.7124,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1841,9 +1841,9 @@
       "date": "2026-12-19T01:00Z",
       "home": "24",
       "away": "4",
-      "home_win_probability": 0.7639,
-      "away_win_probability": 0.2361,
-      "baseline_home_probability": 0.7639,
+      "home_win_probability": 0.7991,
+      "away_win_probability": 0.2009,
+      "baseline_home_probability": 0.7991,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1865,9 +1865,9 @@
       "date": "2026-12-19T23:00Z",
       "home": "30",
       "away": "22",
-      "home_win_probability": 0.3724,
-      "away_win_probability": 0.6276,
-      "baseline_home_probability": 0.3724,
+      "home_win_probability": 0.3373,
+      "away_win_probability": 0.6627,
+      "baseline_home_probability": 0.3373,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1913,9 +1913,9 @@
       "date": "2026-12-20T01:00Z",
       "home": "6",
       "away": "4",
-      "home_win_probability": 0.5496,
-      "away_win_probability": 0.4504,
-      "baseline_home_probability": 0.5496,
+      "home_win_probability": 0.5997,
+      "away_win_probability": 0.4003,
+      "baseline_home_probability": 0.5997,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1961,9 +1961,9 @@
       "date": "2026-12-20T20:00Z",
       "home": "17",
       "away": "27",
-      "home_win_probability": 0.5119,
-      "away_win_probability": 0.4881,
-      "baseline_home_probability": 0.5119,
+      "home_win_probability": 0.5705,
+      "away_win_probability": 0.4295,
+      "baseline_home_probability": 0.5705,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -1985,9 +1985,9 @@
       "date": "2026-12-20T20:30Z",
       "home": "28",
       "away": "10",
-      "home_win_probability": 0.3177,
-      "away_win_probability": 0.6823,
-      "baseline_home_probability": 0.3177,
+      "home_win_probability": 0.3417,
+      "away_win_probability": 0.6583,
+      "baseline_home_probability": 0.3417,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2057,9 +2057,9 @@
       "date": "2026-12-20T23:00Z",
       "home": "14",
       "away": "23",
-      "home_win_probability": 0.8939,
-      "away_win_probability": 0.1061,
-      "baseline_home_probability": 0.8939,
+      "home_win_probability": 0.8674,
+      "away_win_probability": 0.1326,
+      "baseline_home_probability": 0.8674,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2105,9 +2105,9 @@
       "date": "2026-12-21T00:00Z",
       "home": "3",
       "away": "24",
-      "home_win_probability": 0.2689,
-      "away_win_probability": 0.7311,
-      "baseline_home_probability": 0.2689,
+      "home_win_probability": 0.2663,
+      "away_win_probability": 0.7337,
+      "baseline_home_probability": 0.2663,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2153,9 +2153,9 @@
       "date": "2026-12-21T01:00Z",
       "home": "15",
       "away": "9",
-      "home_win_probability": 0.5644,
-      "away_win_probability": 0.4356,
-      "baseline_home_probability": 0.5644,
+      "home_win_probability": 0.5433,
+      "away_win_probability": 0.4567,
+      "baseline_home_probability": 0.5433,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2177,9 +2177,9 @@
       "date": "2026-12-21T03:00Z",
       "home": "12",
       "away": "11",
-      "home_win_probability": 0.4976,
-      "away_win_probability": 0.5024,
-      "baseline_home_probability": 0.4976,
+      "home_win_probability": 0.4646,
+      "away_win_probability": 0.5354,
+      "baseline_home_probability": 0.4646,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2201,9 +2201,9 @@
       "date": "2026-12-22T00:00Z",
       "home": "30",
       "away": "20",
-      "home_win_probability": 0.3675,
-      "away_win_probability": 0.6325,
-      "baseline_home_probability": 0.3675,
+      "home_win_probability": 0.3373,
+      "away_win_probability": 0.6627,
+      "baseline_home_probability": 0.3373,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2273,9 +2273,9 @@
       "date": "2026-12-22T00:30Z",
       "home": "17",
       "away": "22",
-      "home_win_probability": 0.2816,
-      "away_win_probability": 0.7184,
-      "baseline_home_probability": 0.2816,
+      "home_win_probability": 0.3348,
+      "away_win_probability": 0.6652,
+      "baseline_home_probability": 0.3348,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2297,9 +2297,9 @@
       "date": "2026-12-22T00:30Z",
       "home": "14",
       "away": "4",
-      "home_win_probability": 0.7376,
-      "away_win_probability": 0.2624,
-      "baseline_home_probability": 0.7376,
+      "home_win_probability": 0.7306,
+      "away_win_probability": 0.2694,
+      "baseline_home_probability": 0.7306,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2345,9 +2345,9 @@
       "date": "2026-12-22T01:00Z",
       "home": "3",
       "away": "29",
-      "home_win_probability": 0.3851,
-      "away_win_probability": 0.6149,
-      "baseline_home_probability": 0.3851,
+      "home_win_probability": 0.3837,
+      "away_win_probability": 0.6163,
+      "baseline_home_probability": 0.3837,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2393,9 +2393,9 @@
       "date": "2026-12-22T03:00Z",
       "home": "13",
       "away": "11",
-      "home_win_probability": 0.7865,
-      "away_win_probability": 0.2135,
-      "baseline_home_probability": 0.7865,
+      "home_win_probability": 0.7633,
+      "away_win_probability": 0.2367,
+      "baseline_home_probability": 0.7633,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2441,9 +2441,9 @@
       "date": "2026-12-23T00:00Z",
       "home": "27",
       "away": "28",
-      "home_win_probability": 0.4636,
-      "away_win_probability": 0.5364,
-      "baseline_home_probability": 0.4636,
+      "home_win_probability": 0.4344,
+      "away_win_probability": 0.5656,
+      "baseline_home_probability": 0.4344,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2489,9 +2489,9 @@
       "date": "2026-12-23T03:30Z",
       "home": "9",
       "away": "6",
-      "home_win_probability": 0.466,
-      "away_win_probability": 0.534,
-      "baseline_home_probability": 0.466,
+      "home_win_probability": 0.4899,
+      "away_win_probability": 0.5101,
+      "baseline_home_probability": 0.4899,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2537,9 +2537,9 @@
       "date": "2026-12-24T00:00Z",
       "home": "19",
       "away": "30",
-      "home_win_probability": 0.7251,
-      "away_win_probability": 0.2749,
-      "baseline_home_probability": 0.7251,
+      "home_win_probability": 0.7474,
+      "away_win_probability": 0.2526,
+      "baseline_home_probability": 0.7474,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2609,9 +2609,9 @@
       "date": "2026-12-24T00:30Z",
       "home": "17",
       "away": "24",
-      "home_win_probability": 0.2086,
-      "away_win_probability": 0.7914,
-      "baseline_home_probability": 0.2086,
+      "home_win_probability": 0.2543,
+      "away_win_probability": 0.7457,
+      "baseline_home_probability": 0.2543,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2633,9 +2633,9 @@
       "date": "2026-12-24T00:30Z",
       "home": "14",
       "away": "4",
-      "home_win_probability": 0.7376,
-      "away_win_probability": 0.2624,
-      "baseline_home_probability": 0.7376,
+      "home_win_probability": 0.7318,
+      "away_win_probability": 0.2682,
+      "baseline_home_probability": 0.7318,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2705,9 +2705,9 @@
       "date": "2026-12-24T01:00Z",
       "home": "29",
       "away": "28",
-      "home_win_probability": 0.6828,
-      "away_win_probability": 0.3172,
-      "baseline_home_probability": 0.6828,
+      "home_win_probability": 0.6568,
+      "away_win_probability": 0.3432,
+      "baseline_home_probability": 0.6568,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2753,9 +2753,9 @@
       "date": "2026-12-24T01:00Z",
       "home": "3",
       "away": "25",
-      "home_win_probability": 0.4473,
-      "away_win_probability": 0.5527,
-      "baseline_home_probability": 0.4473,
+      "home_win_probability": 0.4475,
+      "away_win_probability": 0.5525,
+      "baseline_home_probability": 0.4475,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2777,9 +2777,9 @@
       "date": "2026-12-24T02:00Z",
       "home": "21",
       "away": "11",
-      "home_win_probability": 0.6735,
-      "away_win_probability": 0.3265,
-      "baseline_home_probability": 0.6735,
+      "home_win_probability": 0.6434,
+      "away_win_probability": 0.3566,
+      "baseline_home_probability": 0.6434,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2849,9 +2849,9 @@
       "date": "2026-12-24T03:30Z",
       "home": "12",
       "away": "9",
-      "home_win_probability": 0.5328,
-      "away_win_probability": 0.4672,
-      "baseline_home_probability": 0.5328,
+      "home_win_probability": 0.5111,
+      "away_win_probability": 0.4889,
+      "baseline_home_probability": 0.5111,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2897,9 +2897,9 @@
       "date": "2026-12-25T19:30Z",
       "home": "2",
       "away": "14",
-      "home_win_probability": 0.5065,
-      "away_win_probability": 0.4935,
-      "baseline_home_probability": 0.5065,
+      "home_win_probability": 0.56,
+      "away_win_probability": 0.44,
+      "baseline_home_probability": 0.56,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -2969,9 +2969,9 @@
       "date": "2026-12-26T03:30Z",
       "home": "9",
       "away": "7",
-      "home_win_probability": 0.4108,
-      "away_win_probability": 0.5892,
-      "baseline_home_probability": 0.4108,
+      "home_win_probability": 0.4343,
+      "away_win_probability": 0.5657,
+      "baseline_home_probability": 0.4343,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3017,9 +3017,9 @@
       "date": "2026-12-26T20:30Z",
       "home": "1",
       "away": "30",
-      "home_win_probability": 0.7653,
-      "away_win_probability": 0.2347,
-      "baseline_home_probability": 0.7653,
+      "home_win_probability": 0.7853,
+      "away_win_probability": 0.2147,
+      "baseline_home_probability": 0.7853,
       "injuries": {
         "home": {
           "status": "unknown",
@@ -3041,9 +3041,9 @@
       "date": "2026-12-26T22:00Z",
       "home": "26",
       "away": "11",
-      "home_win_probability": 0.5946,
-      "away_win_probability": 0.4054,
-      "baseline_home_probability": 0.5946,
+      "home_win_probability": 0.562,
+      "away_win_probability": 0.438,
+      "baseline_home_probability": 0.562,
       "injuries": {
         "home": {
           "status": "unknown",
