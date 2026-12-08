@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T04:35:23.280957+00:00",
+  "generated_utc": "2026-12-08T15:31:56.649941+00:00",
   "model_trained_utc": "2026-12-07T20:49:38.653328+00:00",
   "source": "approved model and archived ESPN games",
   "predictions": [
@@ -90,8 +90,8 @@
       "date": "2026-12-09T02:30Z",
       "home": "29",
       "away": "24",
-      "home_win_probability": 0.3184,
-      "away_win_probability": 0.6816,
+      "home_win_probability": 0.2981,
+      "away_win_probability": 0.7019,
       "baseline_home_probability": 0.4296,
       "injuries": {
         "home": {
@@ -3064,42 +3064,42 @@
   "limitations": "Uses rolling-validated Elo and recent form when approved, otherwise baseline. Availability adjustment requires verified reports for both teams and a successful chronological evaluation.",
   "availability_evaluation": {
     "approved": true,
-    "paired": 863,
-    "train": 598,
-    "test": 265,
-    "test_from": "2026-03-26",
+    "paired": 1031,
+    "train": 718,
+    "test": 313,
+    "test_from": "2026-04-12",
     "baseline": {
-      "brier": 0.1874783372338328,
-      "log_loss": 0.558184507785592,
-      "correct": 189
+      "brier": 0.21504241139505864,
+      "log_loss": 0.6200632405849115,
+      "correct": 210
     },
     "adjusted": {
-      "brier": 0.1778452585030077,
-      "log_loss": 0.5323690261726156,
-      "correct": 201
+      "brier": 0.2128601051560639,
+      "log_loss": 0.6174714018298203,
+      "correct": 216
     },
     "player_role": {
       "approved": false,
       "weights": [
-        0.036889095643889445,
-        0.08195651859594329,
-        0.10478212690269224,
-        0.025419717976072963,
-        0.06435836794811696,
-        0.11410726530755322,
-        -0.028893176569332036,
-        0.03187740143683944,
-        0.10640529071078027,
-        0.1119782796809294,
-        -0.09984956566381764,
-        0.014096060834734534
+        0.05491267862727521,
+        0.09795269210098526,
+        0.10032164552771737,
+        -0.009015231914034468,
+        0.06769207552656929,
+        0.13958904382381976,
+        -0.01514542557056067,
+        0.01744053627473369,
+        0.11943474574073035,
+        0.1253427454579103,
+        -0.0883080743452022,
+        0.010395964161127126
       ],
       "metrics": {
-        "brier": 0.17797305804289054,
-        "log_loss": 0.5293213822387158,
-        "correct": 199
+        "brier": 0.21683205768537708,
+        "log_loss": 0.6230502243743241,
+        "correct": 211
       },
-      "covered_test_games": 220
+      "covered_test_games": 266
     }
   }
 }
