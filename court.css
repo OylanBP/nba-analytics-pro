@@ -44,3 +44,14 @@ tbody tr:nth-child(even){background:#f7faff}tbody tr:hover{background:#e7f1ff}
 @media(max-width:380px){.court-art{height:72%;right:-55px;top:10%}.page-heading p{max-width:150px}.season{font-size:9px}}
 
 .shooting-row strong{color:#1652c2}
+#club{margin:18px 0;padding:16px 20px;scroll-margin-top:115px}
+#club summary{cursor:pointer;font-weight:750;color:#1249b8}
+#club .tools{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
+#club button{background:#1654c9;color:white;border:0;font-weight:600;padding:9px 12px;border-radius:10px;font-size:14px}
+#club button:disabled{opacity:.6}
+#club ul{padding:0}
+#club li,#my-games>div{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #e1ebff;flex-wrap:wrap;font-size:14px}
+#club li button,#my-games button,#club #grant{background:#edf3ff;color:#154caa}
+#club label,#club select{max-width:100%;min-width:0}
+#club-alert{padding:14px;background:#d7ff58;border-radius:10px;margin-top:12px;font-weight:700}
+#club-note:empty{display:none}
