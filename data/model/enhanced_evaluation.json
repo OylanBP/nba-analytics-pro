@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T20:49:34.842432+00:00",
+  "generated_utc": "2026-12-15T03:41:44.569708+00:00",
   "features": [
     "home_win_pct_before",
     "away_win_pct_before",
@@ -15,10 +15,10 @@
   "methods": "expanding window, pregame features only",
   "models": {
     "baseline": {
-      "n": 849,
-      "brier": 0.218923,
-      "log_loss": 0.629566,
-      "accuracy": 0.690224,
+      "n": 886,
+      "brier": 0.220572,
+      "log_loss": 0.632977,
+      "accuracy": 0.683973,
       "folds": [
         {
           "start": "2026-01-31",
@@ -64,9 +64,9 @@
         },
         {
           "start": "2026-12-06",
-          "end": "2026-12-07",
+          "end": "2026-12-15",
           "train_games": 1557,
-          "test_games": 9
+          "test_games": 46
         }
       ],
       "calibration": [
@@ -78,33 +78,33 @@
         },
         {
           "range": "30-40%",
-          "n": 45,
-          "predicted": 0.3604,
-          "observed": 0.2
+          "n": 48,
+          "predicted": 0.3597,
+          "observed": 0.2292
         },
         {
           "range": "40-50%",
-          "n": 192,
+          "n": 204,
           "predicted": 0.4588,
-          "observed": 0.2656
+          "observed": 0.2696
         },
         {
           "range": "50-60%",
-          "n": 354,
-          "predicted": 0.551,
-          "observed": 0.5819
+          "n": 366,
+          "predicted": 0.5512,
+          "observed": 0.5792
         },
         {
           "range": "60-70%",
-          "n": 196,
-          "predicted": 0.6399,
-          "observed": 0.7908
+          "n": 203,
+          "predicted": 0.6396,
+          "observed": 0.7783
         },
         {
           "range": "70-80%",
-          "n": 46,
-          "predicted": 0.7367,
-          "observed": 0.7609
+          "n": 49,
+          "predicted": 0.7366,
+          "observed": 0.7551
         },
         {
           "range": "80-90%",
@@ -115,10 +115,10 @@
       ]
     },
     "enhanced": {
-      "n": 849,
-      "brier": 0.201497,
-      "log_loss": 0.589361,
-      "accuracy": 0.698469,
+      "n": 886,
+      "brier": 0.20464,
+      "log_loss": 0.596209,
+      "accuracy": 0.689616,
       "folds": [
         {
           "start": "2026-01-31",
@@ -164,9 +164,9 @@
         },
         {
           "start": "2026-12-06",
-          "end": "2026-12-07",
+          "end": "2026-12-15",
           "train_games": 1557,
-          "test_games": 9
+          "test_games": 46
         }
       ],
       "calibration": [
@@ -178,51 +178,51 @@
         },
         {
           "range": "10-20%",
-          "n": 31,
-          "predicted": 0.1623,
-          "observed": 0.0968
+          "n": 32,
+          "predicted": 0.1622,
+          "observed": 0.125
         },
         {
           "range": "20-30%",
-          "n": 67,
-          "predicted": 0.2549,
-          "observed": 0.1791
+          "n": 68,
+          "predicted": 0.2543,
+          "observed": 0.1765
         },
         {
           "range": "30-40%",
-          "n": 98,
-          "predicted": 0.3509,
-          "observed": 0.3061
+          "n": 103,
+          "predicted": 0.3503,
+          "observed": 0.3204
         },
         {
           "range": "40-50%",
-          "n": 130,
-          "predicted": 0.453,
-          "observed": 0.4077
+          "n": 140,
+          "predicted": 0.4522,
+          "observed": 0.4071
         },
         {
           "range": "50-60%",
-          "n": 180,
-          "predicted": 0.5517,
-          "observed": 0.5833
+          "n": 190,
+          "predicted": 0.5522,
+          "observed": 0.5684
         },
         {
           "range": "60-70%",
-          "n": 140,
-          "predicted": 0.6492,
-          "observed": 0.6786
+          "n": 144,
+          "predicted": 0.6496,
+          "observed": 0.6806
         },
         {
           "range": "70-80%",
-          "n": 110,
-          "predicted": 0.75,
-          "observed": 0.8182
+          "n": 115,
+          "predicted": 0.7496,
+          "observed": 0.8
         },
         {
           "range": "80-90%",
-          "n": 82,
-          "predicted": 0.8452,
-          "observed": 0.7805
+          "n": 83,
+          "predicted": 0.8455,
+          "observed": 0.7831
         },
         {
           "range": "90-100%",
