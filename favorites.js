@@ -83,7 +83,8 @@ async function startClub({getRosters,getStats,teamNamesZh}){
   if(!native)return;
   queue=queue.then(async()=>{
    const plugin=window.clubNotifications;
-   if(!plugin||!doc)return;
+   if(!plugin)throw Error();
+   if(saved.alerts&&!doc){note.textContent='賽程無法讀取，沿用上次通知排程。';return;}
    const {notifications}=await plugin.getPending();
    if(notifications.length)await plugin.cancel({notifications:notifications.map(({id})=>({id}))});
    if(!saved.alerts)return;

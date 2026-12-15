@@ -52,6 +52,9 @@ test('player and team selectors respond to input', async ({ page }) => {
   await expect.poll(async () => page.locator('#pc-player-a option').count(), { timeout: 30000 }).toBeGreaterThan(1);
 });
 
+// Mock only page requests. The offline worker has its own integration test below.
+test.describe('controlled network',()=>{
+ test.use({serviceWorkers:'block'});
 test('open forecast refreshes without duplicate games or notes', async ({page})=>{
   let reads=0;
   await page.clock.install();
@@ -79,11 +82,13 @@ test('v3 labels the role model and shows the player sample behind an adjustment'
         home:{status:'verified',players:[]}}}]
   }}));
   await page.goto(base+'/#forecast',{waitUntil:'domcontentloaded'});
-  await expect(page).toHaveTitle(/v3\.5/);
+  await expect(page).toHaveTitle(/v5\.0/);
   const details=page.locator('#trained-model-rows .injury-detail').first();
   await expect(details).toContainText('近 10 場平均 32 分鐘、21 分');
   await expect(details).toContainText('依球員角色調整');
   await expect(details).toContainText('50.0% → 55.0%');
+});
+
 });
 
 for (const width of [1440,390,320]) {
@@ -102,6 +107,9 @@ for (const width of [1440,390,320]) {
  });
 }
 
+// Mock only page requests. The offline worker has its own integration test below.
+test.describe('controlled network',()=>{
+ test.use({serviceWorkers:'block'});
 test('background failure can retry without hiding existing stats',async({page})=>{
  let fail=true;
  await page.route('**/data/biographies.json',route=>fail?route.fulfill({status:503,body:''}):route.continue());
@@ -113,6 +121,8 @@ test('background failure can retry without hiding existing stats',async({page})=
  fail=false;
  await page.getByRole('button',{name:'重新讀取背景'}).click();
  await expect(page.locator('.player-background')).toContainText('出生日期');
+});
+
 });
 
 test('Curry story links to its checked source',async({page},testInfo)=>{
@@ -148,6 +158,9 @@ test('VJ Edgecombe shows his sourced childhood story and existing stats',async({
  await expect(page.locator('.profile-grid')).toContainText('得分');
 });
 
+// Mock only page requests. The offline worker has its own integration test below.
+test.describe('controlled network',()=>{
+ test.use({serviceWorkers:'block'});
 test('v3.5 scoreboard, offline fallback, injury expiry and ledger',async({page})=>{
  const now=Date.now();
  let offline=false;
@@ -175,4 +188,51 @@ test('v3.5 scoreboard, offline fallback, injury expiry and ledger',async({page})
  offline=true;
  await page.locator('#reload-scores').click();
  await expect(page.locator('#score-time')).toContainText('快照');
+});
+});
+
+test('install, keep both favorites offline and remove one on mobile',async({page,context})=>{
+ await page.setViewportSize({width:320,height:740});
+ await page.goto(base,{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+ await expect(page.locator('#cache-state')).toContainText('離線資料已備妥');
+ await page.locator('a[href="#club"]').click();
+ await page.locator('#club-team').selectOption('2');
+ await page.locator('#star-team').click();
+ await page.locator('#star-player').click();
+ await expect(page.locator('#stars li')).toHaveCount(2);
+ await page.locator('#alert-toggle').click();
+ await expect(page.locator('#alert-toggle')).toHaveText('關閉賽前提醒');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
+ await context.setOffline(true);
+ await page.reload({waitUntil:'domcontentloaded'});
+ await expect(page.locator('#connection')).toBeVisible();
+ await expect(page.locator('#standings-body .team-button').first()).toBeVisible();
+ await expect(page.locator('#stars li')).toHaveCount(2);
+ await expect(page.locator('#alert-toggle')).toHaveText('關閉賽前提醒');
+ await page.locator('#stars button').first().click();
+ await expect(page.locator('#stars li')).toHaveCount(1);
+});
+
+test.describe('upcoming fixture',()=>{
+ test.use({serviceWorkers:'block'});
+ test('team and player follow the same game once and export a 15-minute alarm',async({page})=>{
+  const date=new Date(Date.now()+600000).toISOString();
+  await page.route('**/data/games.json',r=>r.fulfill({json:{games:[{id:'abc',home:'2',away:'1',date,season:2027}]}}));
+  await page.goto(base+'/#club',{waitUntil:'domcontentloaded'});
+  await page.locator('#club-team').selectOption('2');
+  await page.locator('#star-team').click();
+  await page.locator('#star-player').click();
+  await page.locator('#alert-toggle').click();
+  await expect(page.locator('#club-alert')).toContainText('即將開賽');
+  await expect(page.locator('#my-games button')).toHaveCount(1);
+  const event=page.waitForEvent('download');
+  await page.locator('#my-games button').click();
+  const file=await event;
+  const ics=require('node:fs').readFileSync(await file.path(),'utf8');
+  expect(ics).toContain('TRIGGER:-PT15M');
+  expect(ics).toContain('DTSTART:'+date.replace(/[-:]/g,'').split('.')[0]+'Z');
+  await page.locator('#alert-toggle').click();
+  await expect(page.locator('#club-alert')).toBeHidden();
+ });
 });

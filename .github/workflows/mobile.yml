@@ -17,7 +17,7 @@ jobs:
         include:
           - os: ubuntu-latest
             target: android
-          - os: macos-26
+          - os: macos-latest
             target: ios
     runs-on: ${{ matrix.os }}
     defaults:

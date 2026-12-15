@@ -1,5 +1,5 @@
 const prefix='oylan-nba-', version=prefix+'5.0.0';
-const shell=['./','index.html','analytics.js','analytics-ui.js','biographies.js','court.css','courtside.js','install.js','favorites.js','manifest.webmanifest','icons/180.png','icons/192.png','icons/512.png','icons/1024.png'];
+const shell=['./','index.html','analytics.js','analytics-ui.js','biographies.js','court.css','courtside.js','install.js','favorites.js','privacy.html','manifest.webmanifest','icons/180.png','icons/192.png','icons/512.png','icons/1024.png'];
 const files=['games','standings','rosters','player_stats','biographies','player_stories','model/predictions','model/track'].map(k=>'data/'+k+'.json');
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(version);
@@ -13,7 +13,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 self.addEventListener('fetch',e=>{
  const url=new URL(e.request.url), scope=self.registration.scope;
  if(e.request.method!=='GET'||!url.href.startsWith(scope))return;
- url.search='';
+ url.search='';url.hash='';
  const path=url.href.slice(scope.length)||'./';
  if(!files.includes(path)&&!shell.includes(path))return;
  e.respondWith((async()=>{
