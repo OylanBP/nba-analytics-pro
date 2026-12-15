@@ -42,3 +42,5 @@ tbody tr:nth-child(even){background:#f7faff}tbody tr:hover{background:#e7f1ff}
 #standings table{min-width:0}#standings th,#standings td{padding:9px 4px}#standings .team-button{gap:4px;font-size:12px;overflow-wrap:anywhere}
 }
 @media(max-width:380px){.court-art{height:72%;right:-55px;top:10%}.page-heading p{max-width:150px}.season{font-size:9px}}
+
+.shooting-row strong{color:#1652c2}

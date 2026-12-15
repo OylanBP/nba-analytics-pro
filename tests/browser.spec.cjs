@@ -151,6 +151,9 @@ test('VJ Edgecombe shows his sourced childhood story and existing stats',async({
 test('v3.5 scoreboard, offline fallback, injury expiry and ledger',async({page})=>{
  const now=Date.now();
  let offline=false;
+ await page.route('**/nba/injuries',route=>route.fulfill({json:{injuries:[{id:'2',injuries:[
+   {athlete:{displayName:'Test'},details:{returnDate:'2099-01-01'}},
+   {athlete:{displayName:'Old'},details:{returnDate:'2001-01-01'}}]}]}}));
  await page.route('**/nba/scoreboard?*',route=>offline?route.abort():route.fulfill({json:{events:[{
    id:'test',date:new Date(now).toISOString(),competitions:[{status:{type:{state:'in'},period:3,displayClock:'04:12'},
    competitors:[{homeAway:'home',team:{id:'2'},score:'78'},{homeAway:'away',team:{id:'13'},score:'70'}]}]
@@ -166,6 +169,9 @@ test('v3.5 scoreboard, offline fallback, injury expiry and ledger',async({page})
  await expect(page.locator('#trained-model-rows')).toContainText('55.0%');
  await expect(page.locator('#injury-list')).toContainText('已過期');
  await expect(page.locator('#track-summary')).toContainText(/封存|實戰命中/);
+ await page.locator('#injury-team').selectOption('2');
+ await expect(page.locator('#return-dates')).toContainText('2099-01-01');
+ await expect(page.locator('#return-dates')).not.toContainText('2001-01-01');
  offline=true;
  await page.locator('#reload-scores').click();
  await expect(page.locator('#score-time')).toContainText('快照');

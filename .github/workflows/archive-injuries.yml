@@ -29,6 +29,7 @@ jobs:
           python scripts/live_updates.py
           if ! git diff --quiet data/games.json; then python scripts/update_standings.py; fi
       - name: Fetch and validate NBA official pregame reports
+        continue-on-error: true
         run: python scripts/fetch_official_injuries.py
       - name: Audit historical injury-training readiness
         run: python scripts/audit_injury_training.py

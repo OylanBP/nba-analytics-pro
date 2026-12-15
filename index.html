@@ -107,7 +107,7 @@ a{color:#9bbddd}a:hover{color:#e1efff}section[id]{scroll-margin-top:112px}
 
 <section id="trained-model" class="panel" aria-label="訓練模型預測"><h2>v3.5 賽前機率模型</h2><p class="muted" id="trained-model-status">正在檢查模型資料…</p><div class="table-wrap"><table><thead><tr><th>對戰</th><th>比賽時間（台灣）</th><th>主隊勝率</th><th>客隊勝率</th></tr></thead><tbody id="trained-model-rows"></tbody></table></div><p class="muted">使用賽前戰績、休息天數及經驗證的進階模型。傷兵修正依兩隊官方報告啟用。若沒有通過驗證的模型，系統不會提供預測。</p></section></div></div>
 <div class="section-layout"><div class="section-index"><span>06</span> 賽前情報</div><div class="section-content">
-<section class="panel" id="injuries"><h2>傷兵與出賽狀態</h2><div class="tools"><label>球隊 <select id="injury-team"><option value="">全部球隊</option></select></label></div><p id="injury-age" class="muted"></p><div id="injury-list"></div></section>
+<section class="panel" id="injuries"><h2>傷兵與出賽狀態</h2><div class="tools"><label>球隊 <select id="injury-team"><option value="">全部球隊</option></select></label></div><p id="injury-age" class="muted"></p><div id="injury-list"></div><h3>預估復出日</h3><p class="muted">ESPN 提供的美東日期，可能變動。僅供參考，不納入勝率計算。</p><div id="return-dates">讀取中…</div></section>
 <section class="panel" id="moves"><h2>名單異動</h2><div id="changes" class="muted"></div></section>
 <section class="panel" id="tracking"><h2>賽前預測追蹤</h2><p class="muted">開賽前 24 小時內保留最後一次封存的預測，賽後以實際比分核對。改期場次排除。</p><div id="track-summary" class="compare-summary"></div><div id="track-list" class="table-wrap"></div></section>
 </div></div></main><div id="player-modal" class="player-modal" hidden><section class="player-dialog" role="dialog" aria-modal="true" aria-labelledby="profile-title"><div class="player-dialog-head"><h2 id="profile-title">球員詳細資料</h2><button class="action" id="close-profile" type="button">✕ 關閉</button></div><div id="profile-body"></div></section></div><footer>NBA ANALYTICS PRO <span>／</span> 資料來源：ESPN、NBA 官方報告 <span>／</span> 獨立分析專案</footer>
@@ -340,6 +340,9 @@ Courtside.start(teamNamesZh,getRosters);
   const modelNames=[...new Set(games.map(g=>g.model_name||'baseline'))];
   const modelText=modelNames.map(name=>name==='elo_recent_form'?'Elo＋近期戰績進階模型':'基礎模型').join('、');
   status.textContent='目前使用：'+(modelText||'尚無預測')+'｜模型訓練：'+fmtTime(doc.model_trained_utc)+'｜預測更新：'+fmtTime(doc.generated_utc)+'（台灣時間）｜未來 '+games.length+' 場';
+  if(Date.now()-Date.parse(doc.generated_utc)>86400000){
+    status.textContent='⚠ 預測已超過一天未更新。'+status.textContent;
+  }
   const info=document.createElement('div');
   info.className='injury-model-note';
   info.innerHTML='<strong>賽前傷兵觀察</strong><p>傷兵狀態來自 NBA 官方賽前報告。尚未提交或資料不足會顯示「未確認」。報告超過 3 小時會停用修正。雙方報告均可核實且模型通過回測時，依兩隊各出賽狀態的人數差調整勝率。球員角色依同隊、同季最近最多 10 次出賽的場均分鐘與得分估計，至少需 3 次出賽。角色模型通過回測且本場可配對球員時才啟用。</p>';

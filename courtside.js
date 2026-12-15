@@ -68,6 +68,30 @@ const Courtside = (() => {
     select.onchange=draw;
     draw();
   }
+  async function returns(teams){
+    const box=byId('return-dates'),select=byId('injury-team');
+    try{
+      const feed=await read('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries');
+      const groups=feed.injuries.filter(g=>teams.has(String(g.id)));
+      function draw(){
+        box.replaceChildren();
+        const today=new Date().toLocaleDateString('sv-SE',{timeZone:'America/New_York'});
+        for(const group of groups){
+          if(select.value && select.value!==String(group.id))continue;
+          const items=group.injuries.filter(i=>i.athlete?.displayName && /^\d{4}-\d{2}-\d{2}$/.test(i.details?.returnDate) && i.details.returnDate>=today);
+          if(!items.length)continue;
+          const d=node('details','');
+          d.open=!!select.value;
+          d.append(node('summary',teams.get(String(group.id)).zh+' · '+items.length+' 人'));
+          for(const i of items)d.append(node('p',i.athlete.displayName+' · 預估 '+i.details.returnDate+(i.date?' · 消息 '+clock(i.date)+'（台灣時間）':'')));
+          box.append(d);
+        }
+        if(!box.childElementCount)box.textContent='目前沒有可列出的預估復出日。';
+      }
+      select.addEventListener('change',draw);
+      draw();
+    }catch{box.textContent='ESPN 復出資訊暫時無法讀取。';}
+  }
   function fromEvent(event){
     const competition=event.competitions[0], status=competition.status;
     const sides=Object.fromEntries(competition.competitors.map(t=>[t.homeAway,t]));
@@ -166,6 +190,9 @@ const Courtside = (() => {
     const teams=new Map(roster.teams.map(t=>[String(t.id),{...t,zh:zh[t.name]||t.name}]));
     const name=id=>teams.get(String(id))?.zh||id;
     scores(teams);track(name);
+    const select=byId('injury-team');
+    if(select.options.length===1) for(const [id,t] of teams) select.add(new Option(t.zh,id));
+    returns(teams);
     const box=byId('changes');
     box.textContent=roster.updated_at_utc?'名單比對時間 '+clock(roster.updated_at_utc)+' · 異動原因以球隊公告為準。':'名單暫時無法讀取。';
     if(!roster.changes?.length)box.append(node('p','尚無已記錄的名單異動。'));
