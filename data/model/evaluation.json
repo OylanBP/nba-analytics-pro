@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-15T03:40:42.577340+00:00",
+  "generated_utc": "2026-12-15T08:53:45.673199+00:00",
   "source": "real completed games with pregame features",
-  "train_games": 1283,
-  "holdout_games": 320,
+  "train_games": 1288,
+  "holdout_games": 322,
   "challenger": {
-    "brier": 0.227256,
-    "log_loss": 0.64661,
-    "accuracy": 0.6375,
-    "n": 320
+    "brier": 0.224892,
+    "log_loss": 0.641231,
+    "accuracy": 0.645963,
+    "n": 322
   },
   "champion": {
-    "brier": 0.227685,
-    "log_loss": 0.647447,
-    "accuracy": 0.6375,
-    "n": 320
+    "brier": 0.225305,
+    "log_loss": 0.642177,
+    "accuracy": 0.642857,
+    "n": 322
   },
   "challenger_passed_gate": false,
   "note": "Chronological holdout; rolling out-of-sample backtesting required before production predictions."
