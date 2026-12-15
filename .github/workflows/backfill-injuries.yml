@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/injuries/labeled_games.json data/model/availability.json data/model/predictions.json data/model/injury_readiness.json
+          git add data/model/track.json data/injuries/labeled_games.json data/model/availability.json data/model/predictions.json data/model/injury_readiness.json
           if ! git diff --cached --quiet; then
             git commit -m "Backfill official historical NBA injury snapshots"
             git push

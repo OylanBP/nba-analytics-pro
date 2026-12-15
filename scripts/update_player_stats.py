@@ -153,13 +153,14 @@ def main():
                 for p in team.get("players", []) if p.get("id")}
     if len(athletes) < 200:
         raise ValueError("Roster file has too few athletes; refusing to replace stats.")
-    stats, errors = {}, []
+    stats, errors, failed_ids = {}, [], []
     with futures.ThreadPoolExecutor(max_workers=6) as executor:
         for athlete_id, row, error in executor.map(worker, athletes.items()):
             if row:
                 stats[athlete_id] = row
             if error:
                 errors.append(error)
+                failed_ids.append(athlete_id)
     if len(errors) > max(30, len(athletes) // 4):
         raise RuntimeError(f"Too many ESPN failures ({len(errors)}); first: {errors[0]}")
     coverage = len(stats) / len(athletes)
@@ -173,6 +174,7 @@ def main():
         "players": stats,
         "missing_current_season": len(athletes) - len(stats) - len(errors),
         "fetch_errors": len(errors),
+        "failed_ids": sorted(failed_ids),
         "shooting_validation": "per-game makes/attempts parsed; rounded zero attempts shown as unavailable",
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)

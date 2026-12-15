@@ -61,7 +61,7 @@ jobs:
           git add data/model/games_history.json data/model/evaluation.json data/model/rolling_backtest.json data/model/enhanced_history.json data/model/enhanced_evaluation.json
           if test -f data/model/enhanced_champion.json; then git add data/model/enhanced_champion.json; fi
           if test -f data/model/champion.json; then git add data/model/champion.json; fi
-          if test -f data/model/predictions.json; then git add data/model/predictions.json; fi
+          if test -f data/model/predictions.json; then git add data/model/predictions.json data/model/track.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update verified NBA model history and evaluation"
             git push

@@ -38,10 +38,12 @@ def parse(event, season, teams):
     if {home, away} - teams or home == away:
         return None
     status = comp["status"]["type"]
-    if status["name"] not in ("STATUS_FINAL", "STATUS_SCHEDULED"):
+    if status["name"] not in ("STATUS_FINAL", "STATUS_SCHEDULED") and status.get("state") != "in":
         return None
     game = dict(id=str(event["id"]), date=event["date"], season=season, home=home, away=away)
     dt.datetime.fromisoformat(game["date"].replace("Z", "+00:00"))
+    if status.get("state") == "in":
+        game["live"] = True
     if status["name"] == "STATUS_FINAL":
         def points(side):
             score = sides[side]["score"]
