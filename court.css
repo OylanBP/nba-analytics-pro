@@ -1,0 +1,46 @@
+:root,body{color-scheme:light;background:#f1f5fc;color:#122746;font-family:system-ui,"Noto Sans TC",sans-serif}
+.site-header{background:#fff;border-color:#dce5f1;box-shadow:0 3px 16px #12346809}
+.topline,.site-nav,main{max-width:1280px}
+.nba-mark{font-style:italic;background:#1554d1;color:white;border:0;border-radius:6px;padding:5px 9px;transform:skew(-8deg)}
+.identity-name b,.section-index span,.player-more,.player-background a,a,.team-button:hover,.team-button:focus-visible{color:#1652c2}
+.header-meta,.season,.muted,footer,.section-index,.tools label,.pc-label,.pc-note,.player-info,.player-card p,.compare-controls label,.player-compare-controls label,.player-compare-names small,.bio-history span,.bio-facts dt,.profile-stat small,.injury-model-note p{color:#506581}
+.live-dot{background:#13b885}.site-nav{border-color:#e5ebf4}.nav-link{color:#445775;font-size:13px}
+.nav-link.current,.nav-link:hover,a:hover{color:#124ec4;border-color:#175de5}
+.page-heading{position:relative;isolation:isolate;overflow:hidden;margin-top:22px;padding:30px 36px;background:linear-gradient(112deg,#11399b,#1962ec 65%,#258cff);border-radius:20px;color:white;border:0}
+.page-heading p,.page-kicker{color:#e3efff}.page-kicker{font-size:12px}.page-heading h1{letter-spacing:.01em}
+.court-art{position:absolute;right:2%;height:100%;top:0;z-index:-1}
+.section-layout,.section-index,.panel,.table-wrap,th,td,.player-background,footer{border-color:#dce5f2}
+.section-index{font-size:12px;letter-spacing:.04em}.section-index span{font-size:14px}
+.panel,.player-modal .player-dialog{background:white;border-radius:16px;box-shadow:0 5px 22px #1c428108;border-color:#dae4f2}
+.panel h2,.player-card h3,.player-stats strong,.compare-value,.pc-value,.player-profile strong,.injury-model-note,.shooting-row,.leader{color:#142d52}
+.panel h2{font-size:19px}.panel h2:before{background:#ff773f;border-radius:5px;height:17px}
+.muted{font-size:13px}.table-wrap{border-radius:10px}
+th,.shooting-head{background:#eaf1ff;color:#324f77;font-size:12px}
+tbody tr:nth-child(even){background:#f7faff}tbody tr:hover{background:#e7f1ff}
+.tab,.action,.tools select,.tools input,.compare-controls select,.player-compare-controls select,.date-pick button{background:#fff;color:#183f83;border:1px solid #c1d1e6;border-radius:9px;padding:9px 14px;font-size:14px}
+.tab[aria-selected=true],.action:hover,.date-pick button:hover{background:#1557d5;border-color:#1557d5;color:white}
+.player-card,.player-compare-names article,.compare-leaders article,.profile-stat,.bio-facts>div,.shooting-table,.injury-model-note,.injury-detail,.compare-summary,.player-stats>div{background:#f1f6ff;border-color:#d2e1f8;color:#193961;border-radius:10px}
+.injury-detail{border-radius:0}.profile-stat strong,.player-card small,.compare-label,.shooting-row span,.player-stats small{color:#235294}
+.pc-track,.compare-track{background:#d7e5fa}.pc-fill,.compare-fill{background:#2466df}.pc-fill.right,.compare-fill.right{background:#f47736}
+#scores{margin-top:22px}.score-head,.score-row,.date-pick{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.score-head h2{margin:0;font-size:19px}.date-pick button{font-weight:700;padding:6px 13px}
+#score-strip{display:flex;gap:12px;padding:12px 0;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-color:#aabfdf transparent;scrollbar-width:thin}
+.match{background:white;flex:0 0 220px;scroll-snap-align:start;border:1px solid #dae4f2;border-radius:14px;padding:13px 16px;box-shadow:0 4px 12px #213d7506}
+.match small{font-weight:700;color:#536b8d}.match.live{border-color:#ff7845}.match.live small{color:#b43500}
+.score-row{margin-top:8px;font-size:13px}.score-row img{height:26px;width:26px;object-fit:contain}.score-row b{margin-left:auto;font-size:18px;font-variant-numeric:tabular-nums}
+.score-row.won{color:#1355c3;font-weight:750}
+#reload-scores{white-space:nowrap;font-size:12px}
+#injury-list details,#changes p{border-bottom:1px solid #d8e4f4;padding:12px 0;line-height:1.7;margin:0}
+#injury-list summary{cursor:pointer;font-weight:700}#injury-list p{margin:6px 0}
+#track-summary{margin-bottom:12px}#score-time.warn,#injury-age.warn{color:#a23e00}
+@media(max-width:700px){
+.page-heading{margin-top:14px;padding:22px 16px;border-radius:14px}.page-heading p{font-size:11px}.court-art{height:90%;right:-65px;top:3%}
+.page-kicker{font-size:10px}.site-nav{padding:0 14px}.nav-link{margin-right:10px;font-size:12px}
+.score-head h2{font-size:16px}.date-pick{gap:4px}.date-pick button{padding:7px 9px;font-size:13px}
+.match{flex-basis:198px}.score-head .muted{font-size:12px}.panel h2{font-size:17px}
+.tools input,.tools select,.compare-controls select,.player-compare-controls select{font-size:16px;max-width:100%;min-width:0}
+#standings table{min-width:0}#standings th,#standings td{padding:9px 4px}#standings .team-button{gap:4px;font-size:12px;overflow-wrap:anywhere}
+}
+@media(max-width:380px){.court-art{height:72%;right:-55px;top:10%}.page-heading p{max-width:150px}.season{font-size:9px}}
+
+.shooting-row strong{color:#1652c2}

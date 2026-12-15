@@ -79,7 +79,7 @@ test('v3 labels the role model and shows the player sample behind an adjustment'
         home:{status:'verified',players:[]}}}]
   }}));
   await page.goto(base+'/#forecast',{waitUntil:'domcontentloaded'});
-  await expect(page).toHaveTitle(/v3\.0/);
+  await expect(page).toHaveTitle(/v3\.5/);
   const details=page.locator('#trained-model-rows .injury-detail').first();
   await expect(details).toContainText('近 10 場平均 32 分鐘、21 分');
   await expect(details).toContainText('依球員角色調整');
@@ -146,4 +146,33 @@ test('VJ Edgecombe shows his sourced childhood story and existing stats',async({
  await expect(story).toContainText('比米尼島');
  await expect(story.locator('a')).toHaveAttribute('href','https://www.theplayerstribune.com/vj-edgecombe-nba-philadelphia-76ers-basketball');
  await expect(page.locator('.profile-grid')).toContainText('得分');
+});
+
+test('v3.5 scoreboard, offline fallback, injury expiry and ledger',async({page})=>{
+ const now=Date.now();
+ let offline=false;
+ await page.route('**/nba/injuries',route=>route.fulfill({json:{injuries:[{id:'2',injuries:[
+   {athlete:{displayName:'Test'},details:{returnDate:'2099-01-01'}},
+   {athlete:{displayName:'Old'},details:{returnDate:'2001-01-01'}}]}]}}));
+ await page.route('**/nba/scoreboard?*',route=>offline?route.abort():route.fulfill({json:{events:[{
+   id:'test',date:new Date(now).toISOString(),competitions:[{status:{type:{state:'in'},period:3,displayClock:'04:12'},
+   competitors:[{homeAway:'home',team:{id:'2'},score:'78'},{homeAway:'away',team:{id:'13'},score:'70'}]}]
+ }]}}));
+ await page.route('**/data/model/predictions.json?*',route=>route.fulfill({json:{predictions:[{
+   id:'test',home:'2',away:'13',date:new Date(now+3600000).toISOString(),
+   home_win_probability:.65,away_win_probability:.35,baseline_home_probability:.55,injuries_in_model:true,
+   injuries:{home:{status:'verified',observed_utc:new Date(now-14400000).toISOString(),players:[]}}
+ }]}}));
+ await page.goto(base);
+ await expect(page.locator('#score-strip .match')).toHaveCount(1);
+ await expect(page.locator('#score-strip')).toContainText('第 3 節');
+ await expect(page.locator('#trained-model-rows')).toContainText('55.0%');
+ await expect(page.locator('#injury-list')).toContainText('已過期');
+ await expect(page.locator('#track-summary')).toContainText(/封存|實戰命中/);
+ await page.locator('#injury-team').selectOption('2');
+ await expect(page.locator('#return-dates')).toContainText('2099-01-01');
+ await expect(page.locator('#return-dates')).not.toContainText('2001-01-01');
+ offline=true;
+ await page.locator('#reload-scores').click();
+ await expect(page.locator('#score-time')).toContainText('快照');
 });

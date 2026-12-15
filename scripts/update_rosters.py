@@ -114,6 +114,27 @@ def main():
         "teams": result,
     }
 
+    if OUTPUT.exists():
+        previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
+        def roster_map(teams):
+            return {p["id"]: (t["id"], p["name"]) for t in teams for p in t["players"]}
+        before = roster_map(previous["teams"])
+        after = roster_map(result)
+        changes = previous.get("changes", [])
+        if len(after) < 0.9 * len(before):
+            raise ValueError("球員名單異常縮減，保留前次資料")
+        for key in sorted(before.keys() | after.keys()):
+            old = before.get(key, (None, ""))[0]
+            new = after.get(key, (None, ""))[0]
+            if old != new:
+                changes.append(dict(id=key, name=(after.get(key) or before[key])[1],
+                                    old=old, new=new, time=document["updated_at_utc"]))
+        document["changes"] = changes[-300:]
+        stories = json.loads((OUTPUT.parent / "player_stories.json").read_text())
+        document["missing_stories"] = sorted(after.keys() - stories.keys())
+        if document["missing_stories"]:
+            print("::warning::待補背景", [after[k][1] for k in document["missing_stories"]])
+
     temp = OUTPUT.with_suffix(".tmp")
     temp.write_text(
         json.dumps(document, ensure_ascii=False, indent=2)

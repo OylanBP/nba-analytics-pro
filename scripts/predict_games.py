@@ -5,6 +5,7 @@ import json
 import math
 import pathlib
 from zoneinfo import ZoneInfo
+from live_updates import track
 from injury_archive import injury_at, load_snapshots
 from player_roles import role_features, role_history, load_boxes
 from availability import MODEL, game_key, difference, adjust
@@ -36,7 +37,8 @@ def main():
         if candidate.get("features")==list(ENHANCED_FEATURES) and len(candidate.get("weights",[]))==len(ENHANCED_FEATURES)+1:
             enhanced=candidate
             enhanced_rows={str(row["id"]):row for row in build_enhanced(games,include_upcoming=True) if "home_win" not in row}
-    snapshots=[s for s in load_snapshots() if s.get("parser_version")==2]
+    snapshots=[s for s in load_snapshots() if s.get("parser_version")==2
+                 and now-dt.datetime.fromisoformat(s["observed_utc"]) <= dt.timedelta(hours=3)]
     effect=json.loads(MODEL.read_text()) if MODEL.exists() else {}
     history=role_history(games,load_boxes())
     results=[]
@@ -79,6 +81,7 @@ def main():
                             home_win_probability=round(p,4),away_win_probability=round(1-p,4),
                             baseline_home_probability=round(original,4), injuries=reports,
                             injuries_in_model=apply or role_applied,player_roles_in_model=role_applied,model_name=model_name))
+    track(results, games)
     output={"generated_utc":now.isoformat(),"model_trained_utc":(enhanced or model)["trained_utc"],"source":"approved model and archived ESPN games","predictions":results,"limitations":"Uses rolling-validated Elo and recent form when approved, otherwise baseline. Availability adjustment requires verified reports for both teams and a successful chronological evaluation."}
     output["availability_evaluation"]={k:effect[k] for k in ("approved","paired","train","test","test_from","baseline","adjusted","player_role") if k in effect}
     dest=DATA/"model/predictions.json"

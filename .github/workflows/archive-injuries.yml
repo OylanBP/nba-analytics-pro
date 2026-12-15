@@ -24,7 +24,12 @@ jobs:
           python-version: '3.12'
       - name: Install official PDF parser
         run: sudo apt-get install -y poppler-utils
+      - name: 補抓最近三天賽果並同步戰績
+        run: |
+          python scripts/live_updates.py
+          if ! git diff --quiet data/games.json; then python scripts/update_standings.py; fi
       - name: Fetch and validate NBA official pregame reports
+        continue-on-error: true
         run: python scripts/fetch_official_injuries.py
       - name: Audit historical injury-training readiness
         run: python scripts/audit_injury_training.py
@@ -35,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/injuries/snapshots.json data/model/predictions.json data/model/injury_readiness.json
+          git add data/model/track.json data/games.json data/standings.json data/injuries/snapshots.json data/model/predictions.json data/model/injury_readiness.json
           if ! git diff --cached --quiet; then
             git commit -m "Archive timestamped official NBA injury reports"
             git push

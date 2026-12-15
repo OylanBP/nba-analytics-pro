@@ -44,7 +44,7 @@ function startAnalytics({getRosters,getStats,teamNamesZh}) {
       if(rows.length) {
         const high=Math.max(...rows.flatMap(g=>[g.scored,g.allowed])) || 1;
         const ns='http://www.w3.org/2000/svg';
-        for(const [key,color] of [['scored','#69bfff'],['allowed','#ffb077']]) {
+        for(const [key,color] of [['scored','#1768ed'],['allowed','#e66817']]) {
           const line=document.createElementNS(ns,'polyline');
           const points=rows.map((g,i)=>[12+i*576/Math.max(1,rows.length-1),132-120*g[key]/high]);
           for (const [x,y] of points) {const dot=document.createElementNS(ns,'circle');dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.setAttribute('r',2);dot.setAttribute('fill',color);svg.append(dot);}
@@ -57,7 +57,7 @@ function startAnalytics({getRosters,getStats,teamNamesZh}) {
     history();
     const m=Analytics.model(data.games);
     el('model-meta').textContent=m.count?`歷史回測 ${m.hits}／${m.count} 場命中（${percent(m.hits/m.count)}） · 全猜主隊基準 ${percent(m.homeWins/m.count)} · 布里爾分數 ${m.brier.toFixed(3)}（越低越好）`:'歷史樣本不足，尚無可評估場次。';
-    el('game-source').textContent=`來源：ESPN 公開例行賽賽程 · 資料更新於 ${time(data.updated)}（台灣時間）`;
+    el('game-source').textContent=`來源：ESPN 公開例行賽賽程 · 最近同步於 ${time(data.reconciled_utc||data.updated)}（台灣時間）`;
     table('pred-table',['台灣時間','客隊','主隊','客勝機率','主勝機率'],m.picks.slice(0,15).map(g=>[time(g.date),names.get(g.away),names.get(g.home),percent(1-g.p),percent(g.p)]));
   }).catch(()=>{el('hist-meta').textContent=el('model-meta').textContent='比賽快照尚未取得，請稍後重試。';});
 }
