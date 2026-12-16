@@ -1,32 +1,8 @@
 {
-  "generated_utc": "2026-12-16T00:24:53.813058+00:00",
+  "generated_utc": "2026-12-16T02:42:57.865596+00:00",
   "model_trained_utc": "2026-12-15T08:54:51.794037+00:00",
   "source": "approved model and archived ESPN games",
   "predictions": [
-    {
-      "id": "401910115",
-      "date": "2026-12-16T01:00Z",
-      "home": "5",
-      "away": "24",
-      "home_win_probability": 0.2163,
-      "away_win_probability": 0.7837,
-      "baseline_home_probability": 0.2163,
-      "injuries": {
-        "home": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": null
-        },
-        "away": {
-          "status": "unknown",
-          "players": [],
-          "observed_utc": null
-        }
-      },
-      "injuries_in_model": false,
-      "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
-    },
     {
       "id": "401910116",
       "date": "2026-12-16T04:00Z",
@@ -2867,6 +2843,30 @@
       "home_win_probability": 0.4298,
       "away_win_probability": 0.5702,
       "baseline_home_probability": 0.4298,
+      "injuries": {
+        "home": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        },
+        "away": {
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
+        }
+      },
+      "injuries_in_model": false,
+      "player_roles_in_model": false,
+      "model_name": "elo_recent_form"
+    },
+    {
+      "id": "401910230",
+      "date": "2026-12-31T21:00Z",
+      "home": "16",
+      "away": "7",
+      "home_win_probability": 0.7026,
+      "away_win_probability": 0.2974,
+      "baseline_home_probability": 0.7026,
       "injuries": {
         "home": {
           "status": "unknown",
