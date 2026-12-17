@@ -53,7 +53,7 @@ jobs:
           ditto -c -k --keepParent build/Build/Products/Debug-iphonesimulator/App.app dist/App-simulator.zip
       - uses: actions/upload-artifact@v4
         with:
-          name: court-insights-5-${{ matrix.target }}
+          name: court-insights-6-${{ matrix.target }}
           path: app/dist/
           if-no-files-found: error
           retention-days: 30

@@ -123,6 +123,9 @@ const Courtside = (() => {
           row.append(node('span',team?.zh||game[side]),node('b',score??'—'));
           card.append(row);
         }
+        const action=node('button',game.h==null&&!game.live&&Date.parse(game.date)>Date.now()?'賽前分析與估分 ↗':'單場數據與熱區 ↗','room-link');
+        action.onclick=()=>GameRoom.open(game,k=>teams.get(String(k))?.zh||k,read);
+        card.append(action);
         strip.append(card);
       }
       strip.scrollLeft=scroll;
@@ -200,5 +203,5 @@ const Courtside = (() => {
       box.append(node('p',clock(change.time)+'　'+change.name+'　'+(name(change.old)||'新加入')+' → '+(name(change.new)||'離開名單')));
     }
   }
-  return {start,reports,reason,fresh};
+  return {start,reports,reason,fresh,read};
 })();
