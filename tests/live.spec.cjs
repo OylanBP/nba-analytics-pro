@@ -1,5 +1,5 @@
 const {test,expect}=require('@playwright/test');
-test('public game room',async({page})=>{
+test('public game room with snapshots',async({page})=>{
  test.setTimeout(85000);
  page.on('pageerror',e=>console.log('script error',e.message));
  page.on('requestfailed',r=>console.log('failure',r.url(),r.failure()?.errorText));
