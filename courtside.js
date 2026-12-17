@@ -71,7 +71,11 @@ const Courtside = (() => {
   async function returns(teams){
     const box=byId('return-dates'),select=byId('injury-team');
     try{
-      const feed=await read('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries');
+      const feed=await read('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries').catch(async()=>{
+        const item=(await read('data/boxes.json')).returns;
+        if(!item||Date.now()-Date.parse(item.stamp)>86400000)throw Error();
+        return item;
+      });
       const groups=feed.injuries.filter(g=>teams.has(String(g.id)));
       function draw(){
         box.replaceChildren();
@@ -87,6 +91,7 @@ const Courtside = (() => {
           box.append(d);
         }
         if(!box.childElementCount)box.textContent='目前沒有可列出的預估復出日。';
+        if(feed.stamp)box.prepend(node('p','ESPN 快照 · 台灣時間 '+clock(feed.stamp),'muted'));
       }
       select.addEventListener('change',draw);
       draw();
@@ -151,9 +156,16 @@ const Courtside = (() => {
         note.className='muted';note.textContent='ESPN · 台灣時間 '+clock(Date.now())+' 讀取 · 每分鐘刷新';
       }catch{
         if(id!==request)return;
-        paint(fallback);
+        const cached=await read('data/boxes.json').catch(()=>null);
+        if(id!==request)return;
+        paint(fallback.map(g=>{
+          const box=cached?.games[g.id];
+          if(g.h!=null||!box)return g;
+          return {...g,a:box.sides[0].score,h:box.sides[1].score,
+           phase:(box.status.type.completed?'終場':'比賽快照')+' · '+clock(box.stamp)};
+        }));
         note.className='warn';
-        note.textContent=snapshot?'即時連線失敗 · 快照 '+clock(snapshot.reconciled_utc||snapshot.updated):'賽程暫時無法讀取';
+        note.textContent=snapshot?'即時連線失敗 · 賽程快照 '+clock(snapshot.reconciled_utc||snapshot.updated):'賽程暫時無法讀取';
       }
     }
     byId('prev-day').onclick=()=>{offset--;refresh(true);};

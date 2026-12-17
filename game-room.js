@@ -126,13 +126,20 @@ const GameRoom=(()=>{
    if(Date.parse(ctx.game.date)>Date.now()&&!ctx.game.live&&ctx.game.h==null){
     ctx.preview=true;content.replaceChildren();await preview(ctx);return;
    }
-   const data=Matchup.box(await ctx.read('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event='+encodeURIComponent(ctx.game.id)),ctx.game);
+   let data;
+   try{
+    data=Matchup.box(await ctx.read('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event='+encodeURIComponent(ctx.game.id)),ctx.game);
+   }catch(error){
+    const copy=(await ctx.read('data/boxes.json')).games[ctx.game.id];
+    if(!copy||copy.sides[0].key!==String(ctx.game.away)||copy.sides[1].key!==String(ctx.game.home))throw error;
+    data={...copy,shots:copy.shots.map(([team,player,quarter,hit,valid,x,y,zone])=>({team,player,quarter,hit,valid,x,y,zone}))};
+   }
    if(session!==ctx)return;
    ctx.data=data;
    const done=data.status?.type?.completed;
    ctx.done=done;
    const state=done?'終場':data.status?.type?.state==='in'?'進行中':'待更新';
-   note.textContent=state+'　'+data.sides.map(t=>t.score).join(' : ')+'　· ESPN '+time(Date.now())+' 讀取'+(done?'':' · 每分鐘更新');
+   note.textContent=state+'　'+data.sides.map(t=>t.score).join(' : ')+'　· ESPN '+(data.stamp?'快照 '+time(data.stamp):time(Date.now())+' 讀取')+(done?'':' · 每分鐘重試更新');
    if(content.contains(document.activeElement)&&document.activeElement.tagName==='SELECT'){
     document.activeElement.onblur=()=>{if(session===ctx)render(ctx);};
    }else render(ctx);

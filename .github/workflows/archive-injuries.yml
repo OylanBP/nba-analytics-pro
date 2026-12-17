@@ -28,6 +28,10 @@ jobs:
         run: |
           python scripts/live_updates.py
           if ! git diff --quiet data/games.json; then python scripts/update_standings.py; fi
+      - name: 保存最近 72 小時單場數據、出手與復出資訊
+        continue-on-error: true
+        timeout-minutes: 6
+        run: node scripts/game_snapshots.cjs
       - name: Fetch and validate NBA official pregame reports
         continue-on-error: true
         run: python scripts/fetch_official_injuries.py
@@ -40,7 +44,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/model/track.json data/games.json data/standings.json data/injuries/snapshots.json data/model/predictions.json data/model/injury_readiness.json
+          git add data/boxes.json data/model/track.json data/games.json data/standings.json data/injuries/snapshots.json data/model/predictions.json data/model/injury_readiness.json
           if ! git diff --cached --quiet; then
             git commit -m "Archive timestamped official NBA injury reports"
             git push
