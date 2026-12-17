@@ -26,7 +26,16 @@ const Matchup=(()=>{
    const zone=!valid?'未繪製':points===3?(y<=9&&Math.abs(x-25)>=21?'底角三分':'其他三分'):
      Math.hypot(x-25,y)<=4?'籃下':Math.abs(x-25)<=8&&y<=13.75?'禁區其他':'中距離';
    shots.push({team:id(p.team?.id),player:id(p.participants?.[0]?.athlete?.id),quarter:p.period?.number,
-    hit:p.scoreValue>0,valid,x,y,zone});
+    heave:/heave/i.test(p.type?.text||""),hit:p.scoreValue>0,valid,x,y,zone});
+  }
+  // Some missed heaves appear in play-by-play only. Reconcile against both team totals.
+  for(const team of sides){
+   const attempts=shots.filter(s=>s.team===team.key);
+   const excluded=attempts.filter(s=>s.heave&&!s.hit);
+   const made=attempts.filter(s=>s.hit).length;
+   if(excluded.length&&team.total.FG===made+'-'+(attempts.length-excluded.length)){
+    for(const s of excluded){s.valid=false;s.zone='未計入投籃';}
+   }
   }
   return {sides,shots,status:competition.status};
  }

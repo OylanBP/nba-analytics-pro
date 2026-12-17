@@ -72,7 +72,7 @@ const GameRoom=(()=>{
    left.append(canvas,make('p','🟢 命中　✕ 未進　底色由藍至橘代表命中率由低至高。','muted'));
    right.append(make('h3','半場 '+sum(valid)+' / '+valid.length+'　'+rate(valid)));
    table(right,['區域','命中 / 出手','命中率'],zones.map((z,i)=>[z,sum(groups[i])+' / '+groups[i].length,rate(groups[i])]));
-   right.append(make('p','依 ESPN 逐球座標近似分區，不含罰球。另有 '+(all.length-valid.length)+' 次超出半場或座標不完整。實際投籃統計以單場數據為準。','muted'));
+   right.append(make('p','依 ESPN 逐球座標近似分區，不含罰球。另有 '+(all.length-valid.length)+' 次未繪製（超出半場、座標缺漏或統計未列入的壓哨投籃）。實際投籃統計以單場數據為準。','muted'));
    chart.append(left,right);
   }
   plot();

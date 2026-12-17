@@ -18,3 +18,12 @@ test('estimate uses only completed earlier dates, with no post-tip output',()=>{
  assert.equal(forecast(data.slice(0,20),game,now),null);
  assert.deepEqual(forecast([...data,{...game,h:205,a:121,date:'2028-01-01T00:00Z'}],game,now),m);
 });
+test('omit missed heaves only when supported by both official field goal counts',()=>{
+ const competitors=[{homeAway:'away',team:{id:1}},{homeAway:'home',team:{id:2}}];
+ const group={labels:['FG'],totals:['0-0']};
+ const doc={header:{id:'a',competitions:[{competitors}]},boxscore:{players:[{team:{id:1},statistics:[group]}]},
+  plays:[{shootingPlay:true,pointsAttempted:3,type:{text:'Heave Jump Shot'},coordinate:{x:3,y:37},scoreValue:0,team:{id:1}}]};
+ assert.equal(box(doc,game).shots[0].valid,false);
+ group.totals=['0-1'];
+ assert.equal(box(doc,game).shots[0].valid,true);
+});
