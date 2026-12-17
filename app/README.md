@@ -1,4 +1,4 @@
-# 籃球分析 v5.0
+# 籃球分析 v6.0
 
 由 Capacitor 將網站程式與公開資料快照打包，使用系統本機通知。套件識別碼預設為 `io.github.oylanbp.courtinsights`，發行前需在兩家商店確認可用性。收藏僅限本裝置。原生程式只從 GitHub Pages 更新資料，變更程式需重建。
 

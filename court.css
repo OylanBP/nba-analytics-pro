@@ -55,3 +55,36 @@ tbody tr:nth-child(even){background:#f7faff}tbody tr:hover{background:#e7f1ff}
 #club label,#club select{max-width:100%;min-width:0}
 #club-alert{padding:14px;background:#d7ff58;border-radius:10px;margin-top:12px;font-weight:700}
 #club-note:empty{display:none}
+.room-link,#game-room button,#game-room select{border:0;border-radius:10px;padding:9px 12px;background:#e9f1ff;color:#1248ad;font:600 13px system-ui;cursor:pointer}
+.match .room-link{margin-top:12px;width:100%;text-align:left}
+#trained-model-rows .room-link{margin-left:8px}
+#game-room{color:#142d52;background:white;border:none;border-radius:20px;padding:0 22px 20px;width:min(870px,95vw);max-width:95vw;max-height:90vh;max-height:90dvh;box-shadow:0 24px 90px #031a6652;overscroll-behavior:contain}
+#game-room::backdrop{background:#081937a6}
+body:has(#game-room[open]){overflow:hidden}
+.room-head,.room-line,.room-tabs,.room-filter,.room-score{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.room-head{position:sticky;top:0;background:white;padding:16px 0 8px;z-index:3}
+.room-head h2{font-size:20px;margin:0}
+.room-line{font-size:13px;color:#465c7c}
+.room-line button{flex-shrink:0}
+.room-tabs,.room-filter{flex-wrap:wrap;justify-content:start;margin:14px 0}
+#game-room button[aria-pressed=true]{color:white;background:#154fc7}
+#game-room .room-tabs button:last-child{margin-left:auto;background:#ffdfc3;color:#903300}
+#game-room select{max-width:100%}
+.room-scroll{max-width:100%;overflow:auto;border-radius:10px;border:1px solid #deebff}
+#game-room table{width:100%;min-width:0;font-size:14px;border-spacing:0}
+#game-room td,#game-room th{white-space:nowrap;text-align:right;padding:11px 10px}
+#game-room td:first-child,#game-room th:first-child{position:sticky;left:0;background:#f2f7ff;text-align:left;white-space:normal;min-width:90px;max-width:160px}
+#game-room p{line-height:1.65}
+#game-room h3{margin:18px 0 10px;font-size:16px}
+.room-score>div{padding:15px;flex:1;color:white;background:linear-gradient(125deg,#1042ab,#1665de);border-radius:15px;font-weight:600}
+.room-score strong{display:block;font-size:32px;color:#dcff75}
+.shot-map{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+.shot-map>div{min-width:0}
+.shot-map canvas{width:100%;border-radius:12px;display:block}
+@media(max-width:700px){
+#game-room{padding:0 12px 14px}.room-head h2{font-size:16px}.shot-map{display:block}
+#game-room button{font-size:12px;padding:10px 8px}#game-room select{font-size:16px}
+#game-room .room-tabs button:last-child{margin:0}
+.room-score>div{font-size:12px;padding:12px 9px}.room-score strong{font-size:26px}
+#game-room td,#game-room th{font-size:12px;padding:9px 6px}
+}

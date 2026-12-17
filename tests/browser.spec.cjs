@@ -82,7 +82,7 @@ test('v3 labels the role model and shows the player sample behind an adjustment'
         home:{status:'verified',players:[]}}}]
   }}));
   await page.goto(base+'/#forecast',{waitUntil:'domcontentloaded'});
-  await expect(page).toHaveTitle(/v5\.0/);
+  await expect(page).toHaveTitle(/v6\.0/);
   const details=page.locator('#trained-model-rows .injury-detail').first();
   await expect(details).toContainText('近 10 場平均 32 分鐘、21 分');
   await expect(details).toContainText('依球員角色調整');
@@ -235,4 +235,33 @@ test.describe('upcoming fixture',()=>{
   await page.locator('#alert-toggle').click();
   await expect(page.locator('#club-alert')).toBeHidden();
  });
+});
+
+test('on mobile open a game, switch teams, filter shot chart and open a preview',async({page})=>{
+ await page.setViewportSize({width:320,height:744});
+ const date=new Date(Date.now()-1000).toISOString();
+ const sides=[{homeAway:'home',team:{id:'2'},score:'64'},{homeAway:'away',team:{id:'1'},score:'60'}];
+ const competition={status:{type:{state:'in'},period:3,displayClock:'10:15'},competitors:sides};
+ await page.route('**/nba/scoreboard?*',r=>r.fulfill({json:{events:[{id:'888',date,competitions:[competition]}]}}));
+ await page.route('**/nba/summary?*',r=>r.fulfill({json:{
+  header:{id:'888',competitions:[competition]},
+  boxscore:{players:sides.map(s=>({team:s.team,statistics:[{labels:['PTS','MIN'],athletes:[{athlete:{id:s.team.id,displayName:'球員'+s.team.id},stats:['16','21']}]}]}))},
+  plays:[{shootingPlay:true,period:{number:2},team:{id:'2'},participants:[{athlete:{id:'2'}}],scoreValue:2,pointsAttempted:2,coordinate:{x:25,y:1}}]
+ }}));
+ await page.goto(base,{waitUntil:'domcontentloaded'});
+ await expect(page.locator('#score-strip')).toContainText('10:15');
+ await page.locator('.match .room-link').first().click();
+ await expect(page.locator('#room-body')).toContainText('球員1');
+ await page.locator('.room-tabs button').nth(1).click();
+ await expect(page.locator('#room-body')).toContainText('球員2');
+ await page.getByRole('button',{name:'投籃熱區',exact:true}).click();
+ await page.getByLabel('投籃球員').selectOption('2');
+ await page.getByLabel('節次',{exact:true}).selectOption('2');
+ await expect(page.locator('.shot-map canvas')).toBeVisible();
+ await expect(page.locator('.shot-map')).toContainText('100.0%');
+ expect(await page.locator('#game-room').evaluate(n=>n.scrollWidth<=n.clientWidth+1)).toBeTruthy();
+ await page.locator('#room-close').click();
+ await page.locator('#trained-model-rows .room-link').first().click();
+ await expect(page.locator('#room-body')).toContainText('平均絕對誤差');
+ await expect(page.locator('.room-score strong')).toHaveCount(2);
 });
