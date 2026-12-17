@@ -72,7 +72,7 @@ const GameRoom=(()=>{
    left.append(canvas,make('p','🟢 命中　✕ 未進　底色由藍至橘代表命中率由低至高。','muted'));
    right.append(make('h3','半場 '+sum(valid)+' / '+valid.length+'　'+rate(valid)));
    table(right,['區域','命中 / 出手','命中率'],zones.map((z,i)=>[z,sum(groups[i])+' / '+groups[i].length,rate(groups[i])]));
-   right.append(make('p','依 ESPN 逐球座標近似分區，不含罰球。另有 '+(all.length-valid.length)+' 次超出半場或座標不完整。實際投籃統計以單場數據為準。','muted'));
+   right.append(make('p','依 ESPN 逐球座標近似分區，不含罰球。另有 '+(all.length-valid.length)+' 次未繪製（超出半場、座標缺漏或統計未列入的壓哨投籃）。實際投籃統計以單場數據為準。','muted'));
    chart.append(left,right);
   }
   plot();
@@ -126,13 +126,20 @@ const GameRoom=(()=>{
    if(Date.parse(ctx.game.date)>Date.now()&&!ctx.game.live&&ctx.game.h==null){
     ctx.preview=true;content.replaceChildren();await preview(ctx);return;
    }
-   const data=Matchup.box(await ctx.read('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event='+encodeURIComponent(ctx.game.id)),ctx.game);
+   let data;
+   try{
+    data=Matchup.box(await ctx.read('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event='+encodeURIComponent(ctx.game.id)),ctx.game);
+   }catch(error){
+    const copy=(await ctx.read('data/boxes.json')).games[ctx.game.id];
+    if(!copy||copy.sides[0].key!==String(ctx.game.away)||copy.sides[1].key!==String(ctx.game.home))throw error;
+    data={...copy,shots:copy.shots.map(([team,player,quarter,hit,valid,x,y,zone])=>({team,player,quarter,hit,valid,x,y,zone}))};
+   }
    if(session!==ctx)return;
    ctx.data=data;
    const done=data.status?.type?.completed;
    ctx.done=done;
    const state=done?'終場':data.status?.type?.state==='in'?'進行中':'待更新';
-   note.textContent=state+'　'+data.sides.map(t=>t.score).join(' : ')+'　· ESPN '+time(Date.now())+' 讀取'+(done?'':' · 每分鐘更新');
+   note.textContent=state+'　'+data.sides.map(t=>t.score).join(' : ')+'　· ESPN '+(data.stamp?'快照 '+time(data.stamp):time(Date.now())+' 讀取')+(done?'':' · 每分鐘重試更新');
    if(content.contains(document.activeElement)&&document.activeElement.tagName==='SELECT'){
     document.activeElement.onblur=()=>{if(session===ctx)render(ctx);};
    }else render(ctx);

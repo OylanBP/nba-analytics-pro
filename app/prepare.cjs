@@ -4,7 +4,7 @@ const write=fs.writeFileSync,copy=fs.copyFileSync,read=p=>fs.readFileSync(p,'utf
 const cap=(...args)=>execFileSync('node_modules/.bin/cap',args,{stdio:'inherit'});
 fs.mkdirSync('www/data/model',{recursive:true});
 for(const file of ['analytics.js','analytics-ui.js','court.css','courtside.js','matchup.js','game-room.js','biographies.js','install.js','favorites.js','privacy.html','manifest.webmanifest'])copy('../'+file,'www/'+file);
-for(const file of ['standings','games','biographies','rosters','player_stats','player_stories','model/predictions','model/track'])copy('../data/'+file+'.json','www/data/'+file+'.json');
+for(const file of ['standings','games','biographies','rosters','player_stats','player_stories','model/predictions','model/track','boxes'])copy('../data/'+file+'.json','www/data/'+file+'.json');
 fs.cpSync('../icons','www/icons',{recursive:true});
 copy('node_modules/@capacitor/core/dist/capacitor.js','www/core.js');
 copy('native.js','www/native.js');

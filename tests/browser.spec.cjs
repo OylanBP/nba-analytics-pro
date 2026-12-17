@@ -265,3 +265,21 @@ test('on mobile open a game, switch teams, filter shot chart and open a preview'
  await expect(page.locator('#room-body')).toContainText('平均絕對誤差');
  await expect(page.locator('.room-score strong')).toHaveCount(2);
 });
+
+test('recent archived game opens when the summary feed is unavailable',async({page})=>{
+ const games=require('../data/boxes.json').games;
+ const key=Object.keys(games).find(k=>games[k].shots.length);
+ test.skip(!key,'No recent games during break');
+ const [away,home]=games[key].sides;
+ const event={id:key,date:new Date().toISOString(),competitions:[{status:{type:{state:'post',completed:true}},
+ competitors:[{homeAway:'home',team:{id:home.key},score:home.score},{homeAway:'away',team:{id:away.key},score:away.score}]}]};
+ await page.route('**/nba/scoreboard?*',r=>r.fulfill({json:{events:[event]}}));
+ await page.route('**/nba/summary?*',r=>r.abort());
+ await page.goto(base,{waitUntil:'domcontentloaded'});
+ await expect(page.locator('#score-time')).toContainText('每分鐘刷新');
+ await page.locator('.match .room-link').first().click();
+ await expect(page.locator('#room-note')).toContainText('快照');
+ await expect(page.locator('#room-body table')).toBeVisible();
+ await page.locator('.room-tabs button').last().click();
+ await expect(page.locator('.shot-map canvas')).toBeVisible();
+});
