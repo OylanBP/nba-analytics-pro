@@ -1,7 +1,7 @@
 {
   "source": "ESPN public standings endpoint (unofficial)",
   "source_url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?region=us&lang=en&contentorigin=espn",
-  "updated_at_utc": "2026-12-19T14:34:07+00:00",
+  "updated_at_utc": "2026-12-20T02:09:02+00:00",
   "teams": [
     {
       "id": "2",
@@ -124,16 +124,6 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
     },
     {
-      "id": "30",
-      "name": "Charlotte Hornets",
-      "abbreviation": "CHA",
-      "conference": "East",
-      "wins": 9,
-      "losses": 17,
-      "win_pct": 0.3462,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
-    },
-    {
       "id": "17",
       "name": "Brooklyn Nets",
       "abbreviation": "BKN",
@@ -142,6 +132,16 @@
       "losses": 18,
       "win_pct": 0.3333,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+    },
+    {
+      "id": "30",
+      "name": "Charlotte Hornets",
+      "abbreviation": "CHA",
+      "conference": "East",
+      "wins": 9,
+      "losses": 18,
+      "win_pct": 0.3333,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
     },
     {
       "id": "15",
@@ -208,9 +208,9 @@
       "name": "Portland Trail Blazers",
       "abbreviation": "POR",
       "conference": "West",
-      "wins": 16,
+      "wins": 17,
       "losses": 11,
-      "win_pct": 0.5926,
+      "win_pct": 0.6071,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
     },
     {
