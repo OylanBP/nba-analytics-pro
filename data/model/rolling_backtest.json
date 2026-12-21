@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T08:54:04.158655+00:00",
+  "generated_utc": "2026-12-21T16:53:43.076890+00:00",
   "method": "expanding-window out-of-sample, baseline logistic regression",
   "folds": [
     {
@@ -84,18 +84,18 @@
     },
     {
       "train_games": 1560,
-      "test_games": 50,
+      "test_games": 94,
       "test_start": "2026-12-06",
-      "test_end": "2026-12-15",
-      "brier": 0.244249,
-      "log_loss": 0.681307,
-      "accuracy": 0.58,
-      "n": 50
+      "test_end": "2026-12-21",
+      "brier": 0.233775,
+      "log_loss": 0.659393,
+      "accuracy": 0.606383,
+      "n": 94
     }
   ],
-  "evaluated_games": 1010,
-  "brier": 0.221363,
-  "accuracy": 0.674257,
+  "evaluated_games": 1054,
+  "brier": 0.221385,
+  "accuracy": 0.672676,
   "calibration": [
     {
       "probability_bin": "10-20%",
@@ -111,33 +111,33 @@
     },
     {
       "probability_bin": "30-40%",
-      "games": 53,
-      "mean_prediction": 0.3675,
-      "actual_win_rate": 0.1887
+      "games": 56,
+      "mean_prediction": 0.3678,
+      "actual_win_rate": 0.1786
     },
     {
       "probability_bin": "40-50%",
-      "games": 227,
-      "mean_prediction": 0.4601,
-      "actual_win_rate": 0.2907
+      "games": 241,
+      "mean_prediction": 0.4598,
+      "actual_win_rate": 0.2946
     },
     {
       "probability_bin": "50-60%",
-      "games": 403,
-      "mean_prediction": 0.5516,
-      "actual_win_rate": 0.5658
+      "games": 414,
+      "mean_prediction": 0.5518,
+      "actual_win_rate": 0.5628
     },
     {
       "probability_bin": "60-70%",
-      "games": 248,
-      "mean_prediction": 0.642,
-      "actual_win_rate": 0.7621
+      "games": 259,
+      "mean_prediction": 0.6412,
+      "actual_win_rate": 0.7568
     },
     {
       "probability_bin": "70-80%",
-      "games": 53,
-      "mean_prediction": 0.7379,
-      "actual_win_rate": 0.7736
+      "games": 58,
+      "mean_prediction": 0.7368,
+      "actual_win_rate": 0.7759
     },
     {
       "probability_bin": "80-90%",
