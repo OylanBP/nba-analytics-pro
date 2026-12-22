@@ -1,7 +1,7 @@
 {
   "source": "ESPN public standings endpoint (unofficial)",
   "source_url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?region=us&lang=en&contentorigin=espn",
-  "updated_at_utc": "2026-12-22T03:34:37+00:00",
+  "updated_at_utc": "2026-12-22T10:42:49+00:00",
   "teams": [
     {
       "id": "2",
@@ -84,16 +84,6 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
     },
     {
-      "id": "11",
-      "name": "Indiana Pacers",
-      "abbreviation": "IND",
-      "conference": "East",
-      "wins": 12,
-      "losses": 16,
-      "win_pct": 0.4286,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-    },
-    {
       "id": "28",
       "name": "Toronto Raptors",
       "abbreviation": "TOR",
@@ -112,6 +102,16 @@
       "losses": 17,
       "win_pct": 0.4138,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
+    },
+    {
+      "id": "11",
+      "name": "Indiana Pacers",
+      "abbreviation": "IND",
+      "conference": "East",
+      "wins": 12,
+      "losses": 17,
+      "win_pct": 0.4138,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
     },
     {
       "id": "17",
@@ -168,9 +168,9 @@
       "name": "Los Angeles Lakers",
       "abbreviation": "LAL",
       "conference": "West",
-      "wins": 22,
+      "wins": 23,
       "losses": 6,
-      "win_pct": 0.7857,
+      "win_pct": 0.7931,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
     },
     {
@@ -189,8 +189,8 @@
       "abbreviation": "MIN",
       "conference": "West",
       "wins": 20,
-      "losses": 9,
-      "win_pct": 0.6897,
+      "losses": 10,
+      "win_pct": 0.6667,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
     },
     {
@@ -228,9 +228,9 @@
       "name": "Denver Nuggets",
       "abbreviation": "DEN",
       "conference": "West",
-      "wins": 14,
+      "wins": 15,
       "losses": 12,
-      "win_pct": 0.5385,
+      "win_pct": 0.5556,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
     },
     {
@@ -258,9 +258,9 @@
       "name": "Phoenix Suns",
       "abbreviation": "PHX",
       "conference": "West",
-      "wins": 14,
+      "wins": 15,
       "losses": 14,
-      "win_pct": 0.5,
+      "win_pct": 0.5172,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
     },
     {
@@ -289,8 +289,8 @@
       "abbreviation": "LAC",
       "conference": "West",
       "wins": 5,
-      "losses": 22,
-      "win_pct": 0.1852,
+      "losses": 23,
+      "win_pct": 0.1786,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
     },
     {
