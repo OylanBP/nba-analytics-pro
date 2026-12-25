@@ -1,7 +1,7 @@
 {
   "source": "ESPN public standings endpoint (unofficial)",
   "source_url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?region=us&lang=en&contentorigin=espn",
-  "updated_at_utc": "2026-12-25T15:56:35+00:00",
+  "updated_at_utc": "2026-12-25T20:04:48+00:00",
   "teams": [
     {
       "id": "2",
@@ -69,8 +69,8 @@
       "abbreviation": "NY",
       "conference": "East",
       "wins": 15,
-      "losses": 15,
-      "win_pct": 0.5,
+      "losses": 16,
+      "win_pct": 0.4839,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
     },
     {
@@ -158,9 +158,9 @@
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
       "conference": "West",
-      "wins": 26,
+      "wins": 27,
       "losses": 6,
-      "win_pct": 0.8125,
+      "win_pct": 0.8182,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
     },
     {
