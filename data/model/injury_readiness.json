@@ -1,9 +1,9 @@
 {
-  "snapshots": 547,
-  "player_rows": 44093,
-  "historical_completed_games": 1685,
+  "snapshots": 550,
+  "player_rows": 44345,
+  "historical_completed_games": 1687,
   "matched_labeled_games": 1031,
-  "invalid_post_tipoff_rows": 956,
+  "invalid_post_tipoff_rows": 962,
   "minimum_labeled_games": 200,
   "ready_to_train": true,
   "reason": "Paired historical labels from both teams in timestamp-verified official PDFs. Snapshot player_rows refers to the live archive only."
