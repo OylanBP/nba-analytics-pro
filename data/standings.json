@@ -1,7 +1,7 @@
 {
   "source": "ESPN public standings endpoint (unofficial)",
   "source_url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?region=us&lang=en&contentorigin=espn",
-  "updated_at_utc": "2026-12-26T23:50:04+00:00",
+  "updated_at_utc": "2026-12-27T02:54:46+00:00",
   "teams": [
     {
       "id": "2",
@@ -58,9 +58,9 @@
       "name": "Orlando Magic",
       "abbreviation": "ORL",
       "conference": "East",
-      "wins": 15,
+      "wins": 16,
       "losses": 14,
-      "win_pct": 0.5172,
+      "win_pct": 0.5333,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
     },
     {
@@ -84,6 +84,16 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
     },
     {
+      "id": "11",
+      "name": "Indiana Pacers",
+      "abbreviation": "IND",
+      "conference": "East",
+      "wins": 14,
+      "losses": 17,
+      "win_pct": 0.4516,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+    },
+    {
       "id": "4",
       "name": "Chicago Bulls",
       "abbreviation": "CHI",
@@ -92,16 +102,6 @@
       "losses": 17,
       "win_pct": 0.4333,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
-    },
-    {
-      "id": "11",
-      "name": "Indiana Pacers",
-      "abbreviation": "IND",
-      "conference": "East",
-      "wins": 13,
-      "losses": 17,
-      "win_pct": 0.4333,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
     },
     {
       "id": "30",
@@ -114,13 +114,23 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
     },
     {
+      "id": "17",
+      "name": "Brooklyn Nets",
+      "abbreviation": "BKN",
+      "conference": "East",
+      "wins": 12,
+      "losses": 19,
+      "win_pct": 0.3871,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+    },
+    {
       "id": "28",
       "name": "Toronto Raptors",
       "abbreviation": "TOR",
       "conference": "East",
       "wins": 12,
-      "losses": 18,
-      "win_pct": 0.4,
+      "losses": 19,
+      "win_pct": 0.3871,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png"
     },
     {
@@ -132,16 +142,6 @@
       "losses": 20,
       "win_pct": 0.375,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
-    },
-    {
-      "id": "17",
-      "name": "Brooklyn Nets",
-      "abbreviation": "BKN",
-      "conference": "East",
-      "wins": 11,
-      "losses": 19,
-      "win_pct": 0.3667,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
     },
     {
       "id": "15",
@@ -269,8 +269,8 @@
       "abbreviation": "UTAH",
       "conference": "West",
       "wins": 8,
-      "losses": 23,
-      "win_pct": 0.2581,
+      "losses": 24,
+      "win_pct": 0.25,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
     },
     {
@@ -279,8 +279,8 @@
       "abbreviation": "NO",
       "conference": "West",
       "wins": 8,
-      "losses": 24,
-      "win_pct": 0.25,
+      "losses": 25,
+      "win_pct": 0.2424,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
     },
     {
