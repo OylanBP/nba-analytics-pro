@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/chronological.py'
+      - 'scripts/strength.py'
       - 'scripts/rolling_backtest.py'
       - 'scripts/model_lifecycle.py'
       - 'scripts/build_model_history.py'
@@ -30,6 +31,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install -r requirements-model.txt
       - name: Install NBA PDF parser
         run: sudo apt-get install -y poppler-utils
       - name: Fetch official NBA injury snapshots
