@@ -46,8 +46,10 @@ def settle(previous, predictions, games, now):
         tip = datetime.fromisoformat(g['date'].replace('Z','+00:00'))
         if tip > now and tip-now <= timedelta(hours=24) and 'result' not in ledger.get(g['id'], {}):
             candidate = {k:g[k] for k in ('home','away','date','home_win_probability','injuries_in_model','model_name')}
+            if "strength_home" in g and "elo_home" in g:
+                candidate.update(candidate=g.get("candidate"),strength_home=g["strength_home"],elo_home=g["elo_home"])
             existing = ledger.get(g['id'], {})
-            if any(existing.get(k) != v for k,v in candidate.items()):
+            if any(existing.get(k) != v for k,v in candidate.items()) or ("strength_home" in existing and "strength_home" not in candidate):
                 ledger[g['id']] = dict(candidate, recorded_utc=now.isoformat())
     for game in games:
         row = ledger.get(game['id'])

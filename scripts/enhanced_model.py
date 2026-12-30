@@ -41,7 +41,7 @@ def fit(rows, enhanced, steps=900, rate=.12):
 def forecast(weights, row, enhanced):
     return sigmoid(weights[0] + sum(a*b for a,b in zip(weights[1:], vector(row, enhanced))))
 
-def evaluate(rows, initial=600, step=120):
+def evaluate(rows, initial=600, step=120, reference=None):
     rows = sorted(rows, key=lambda r: (r["date"], str(r["id"])))
     ids = [str(r["id"]) for r in rows]
     if len(set(ids)) != len(ids):
@@ -54,6 +54,9 @@ def evaluate(rows, initial=600, step=120):
         outcomes.extend((r["date"], int(r["home_win"]),
                          forecast(baseline, r, False), forecast(enhanced, r, True))
                         for r in testing)
+        if reference is not None:
+            for r in testing:
+                reference[r["id"]] = forecast(enhanced, r, True)
         folds.append({"start": testing[0]["date"], "end": testing[-1]["date"],
                       "train_games": len(training), "test_games": len(testing),
                       "train_end": training[-1]["date"]})

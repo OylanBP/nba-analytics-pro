@@ -6,6 +6,7 @@ import math
 import pathlib
 from zoneinfo import ZoneInfo
 from live_updates import track
+import strength
 from injury_archive import injury_at, load_snapshots
 from player_roles import role_features, role_history, load_boxes
 from availability import MODEL, game_key, difference, adjust
@@ -32,10 +33,19 @@ def main():
     abbrev={str(t["id"]):t["abbreviation"] for t in teams}
     enhanced=load_approved(DATA/"model/enhanced_champion.json", DATA/"model/enhanced_evaluation.json")
     enhanced_rows={}
+    challenger = None
     if enhanced is not None:
-        enhanced_rows={str(row["id"]):row for row in build_enhanced(games,include_upcoming=True) if "home_win" not in row}
+        all_rows = build_enhanced(games,include_upcoming=True)
+        enhanced_rows={str(row["id"]):row for row in all_rows if "home_win" not in row}
+        report=json.loads((DATA/"model/enhanced_evaluation.json").read_text())
+        if strength.valid(report):
+            challenger=report["strength"]
+            ledger=DATA/"model/track.json"
+            challenger["paused"]=strength.degraded(json.loads(ledger.read_text()) if ledger.exists() else {},challenger["winner"])
+            vectors=strength.vectors(games,all_rows)
+            advanced=strength.advanced(games,all_rows,vectors,load_boxes())
     snapshots=[s for s in load_snapshots() if s.get("parser_version")==2
-                 and now-dt.datetime.fromisoformat(s["observed_utc"]) <= dt.timedelta(hours=3)]
+                 and dt.timedelta(0)<=now-dt.datetime.fromisoformat(s["observed_utc"]) <= dt.timedelta(hours=3)]
     effect=json.loads(MODEL.read_text()) if MODEL.exists() else {}
     history=role_history(games,load_boxes())
     results=[]
@@ -74,12 +84,24 @@ def main():
             p=adjust(p,effect["player_role"]["weights"],counts+role_values)
         elif apply:
             p=adjust(p,effect["weights"],counts)
-        results.append(dict(id=g["id"],date=g["date"],home=g["home"],away=g["away"],
+        comparison={}
+        if challenger and model_name=="elo_recent_form":
+            key=str(g["id"])
+            values,_=strength.predict(challenger["weights"],original,vectors[key],advanced[key],challenger["power"])
+            candidate=values[challenger["winner"]]
+            comparison={"candidate":challenger["winner"],"elo_home":round(original,4),"strength_home":round(candidate,4)}
+            # Injury effects were fitted on Elo only. Do not transfer coefficients.
+            if challenger["passed"] and not challenger["paused"] and not (apply or role_applied):
+                original=p=candidate
+                model_name="strength_75"
+        results.append(dict(**comparison,id=g["id"],date=g["date"],home=g["home"],away=g["away"],
                             home_win_probability=round(p,4),away_win_probability=round(1-p,4),
                             baseline_home_probability=round(original,4), injuries=reports,
                             injuries_in_model=apply or role_applied,player_roles_in_model=role_applied,model_name=model_name))
     track(results, games)
-    output={"generated_utc":now.isoformat(),"model_trained_utc":(enhanced or model)["trained_utc"],"source":"approved model and archived ESPN games","predictions":results,"limitations":"Uses Elo and recent form only when the latest whole-date rolling evaluation approves it, otherwise baseline. Availability adjustment requires verified reports for both teams and a successful chronological evaluation."}
+    output={"generated_utc":now.isoformat(),"model_trained_utc":(enhanced or model)["trained_utc"],"source":"approved model and archived ESPN games","predictions":results,"limitations":"Uses a screened model, approved Elo or baseline. Injury effects are applied only to Elo. Availability adjustment requires verified reports for both teams and a successful chronological evaluation."}
+    if challenger:
+        output["strength_evaluation"]={k:v for k,v in challenger.items() if k!="weights"}
     try:
         rolling=json.loads((DATA/"model/enhanced_evaluation.json").read_text())
         if rolling.get("evaluation_version")==EVALUATION_VERSION and rolling.get("status")=="evaluated":
