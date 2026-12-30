@@ -176,6 +176,47 @@ const Courtside = (() => {
     setInterval(()=>{if(!document.hidden)refresh();},60000);
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
   }
+  const modelNames={margin:'分差＋Elo',logistic:'邏輯斯迴歸',xgb:'XGBoost',lgb:'LightGBM',ensemble:'校準集成',old:'原版 Elo'};
+  function quality(q){
+    const root=byId('quality-body');
+    if(!q?.scores || !q.scores[q.winner]){
+      root.textContent='尚無通過檢核的多模型報告，請以下方賽前模型狀態為準。';
+      return;
+    }
+    const pct=x=>(x*100).toFixed(2)+'%';
+    const winner=modelNames[q.winner];
+    const active=q.passed&&!q.paused;
+    const headline=node('div','', 'quality-lead');
+    headline.append(node('strong',pct(q.new.accuracy)),node('span',winner+' · 同批回測命中 '+q.new.correct+' / '+q.new.n+' 場'));
+    const note=node('p',(active?'已啟用 '+winner:q.paused?'近期誤差升高，暫用原版 Elo':'未通過門檻，保留原版 Elo')+'。有傷兵修正的場次另用已驗證的 Elo 模型。');
+    const details=node('details','');
+    details.append(node('summary','逐輪成績與機率校準'));
+    details.open=!!root.querySelector('details[open]');
+    function table(headers,rows){
+      const wrap=node('div','','table-wrap'),t=node('table','');
+      const h=t.createTHead().insertRow();
+      headers.forEach(x=>h.append(node('th',x)));
+      const body=t.createTBody();
+      for(const values of rows){
+        const row=body.insertRow();
+        for(const x of values)row.insertCell().textContent=x;
+      }
+      wrap.append(t);
+      return wrap;
+    }
+    const leaderboard=table(['模型','命中率','命中數','布里爾分數','對數損失'],
+      Object.entries({old:q.old,...q.scores}).sort((a,b)=>b[1].correct-a[1].correct).map(([k,v])=>
+        [modelNames[k],pct(v.accuracy),v.correct,v.brier.toFixed(4),v.log_loss.toFixed(4)]));
+    details.append(table(['測試期間（UTC）','場次',winner,'原版 Elo','當時可選模型'],
+      q.splits.map(s=>[s.start+' ～ '+s.end,s.old.n,pct(s.scores[q.winner].accuracy),pct(s.old.accuracy),modelNames[s.choice||'old']])),
+      node('p',winner+' 的信心分組。比較預測勝方的平均機率與實際勝率，兩者越接近越好。'),
+      table(['信心下限','場次','預測平均','實際勝率'],q.calibration.map(c=>[c.lo+'%',c.n,pct(c.expected),pct(c.correct/c.n)])));
+    root.replaceChildren(headline,note,leaderboard,
+      node('p','以上用同一批比賽比較並選出模型，未含傷兵調整。兩項誤差越低越好。每輪只依過去成績選模的模擬命中率為 '+pct(q.adaptive.accuracy)+'（'+q.adaptive.correct+' / '+q.adaptive.n+'），布里爾分數 '+q.adaptive.brier.toFixed(4)+'，對數損失 '+q.adaptive.log_loss.toFixed(4)+'。實戰成績請看「預測追蹤」。'));
+    const ci=q.uncertainty?.enhanced_minus_baseline?.accuracy;
+    if(ci)root.append(node('p','對原版 Elo 的命中率差距，按週重抽樣估計的 95% 區間為 '+ci.map(x=>(100*x).toFixed(2)).join(' 至 ')+' 個百分點，未校正多模型篩選效應。'));
+    root.append(details);
+  }
   async function track(name){
     const label=byId('track-summary');
     try{
@@ -185,6 +226,15 @@ const Courtside = (() => {
       const correct=done.filter(hit).length;
       const loss=done.reduce((sum,r)=>sum+(r.home_win_probability-r.result)**2,0);
       label.textContent=done.length?'實戰命中 '+correct+' / '+done.length+'（'+(100*correct/done.length).toFixed(1)+'%） · 布里爾分數 '+(loss/done.length).toFixed(3):'已封存 '+rows.length+' 場，等待完賽後計算命中率。';
+      const paired=byId('paired');
+      paired.textContent='等待新版模型與原版 Elo 累積同場賽前紀錄。';
+      for(const [key,title] of Object.entries(modelNames)){
+        const group=done.filter(r=>r.candidate===key&&Number.isFinite(r.strength_home)&&Number.isFinite(r.elo_home)).slice(0,60);
+        if(!group.length)continue;
+        if(paired.textContent.startsWith('等待'))paired.replaceChildren();
+        const stats=k=>group.filter(r=>(r[k]>=.5)===Boolean(r.result)).length+' 勝，布里爾分數 '+(group.reduce((a,r)=>a+(r[k]-r.result)**2,0)/group.length).toFixed(4);
+        paired.append(node('p','近 '+group.length+' 場同場比較（不含傷兵修正）｜'+title+' 命中 '+stats('strength_home')+' · 原版 Elo 命中 '+stats('elo_home')));
+      }
       const table=node('table','');
       const header=table.createTHead().insertRow();
       for(const title of ['客隊 @ 主隊','開賽','封存時間','主勝率','結果'])header.append(node('th',title));
@@ -215,5 +265,5 @@ const Courtside = (() => {
       box.append(node('p',clock(change.time)+'　'+change.name+'　'+(name(change.old)||'新加入')+' → '+(name(change.new)||'離開名單')));
     }
   }
-  return {start,reports,reason,fresh,read};
+  return {quality,modelNames,start,reports,reason,fresh,read};
 })();

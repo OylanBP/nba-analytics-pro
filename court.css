@@ -88,3 +88,10 @@ body:has(#game-room[open]){overflow:hidden}
 .room-score>div{font-size:12px;padding:12px 9px}.room-score strong{font-size:26px}
 #game-room td,#game-room th{font-size:12px;padding:9px 6px}
 }
+
+#quality .quality-lead{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;background:linear-gradient(115deg,#103466,#045892);color:white;border-radius:14px;padding:16px 20px}
+#quality .quality-lead strong{font:800 clamp(28px,5vw,46px)/1.15 system-ui;color:#ffca69;letter-spacing:-.04em}
+#quality p,#paired p{line-height:1.75;font-size:14px}
+#quality summary{cursor:pointer;font-weight:700;padding:12px 0}
+#quality table{min-width:550px;font-variant-numeric:tabular-nums}
+#quality .table-wrap{max-width:100%;overflow-x:auto}

@@ -13,6 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install -r requirements-model.txt
       - name: Run JavaScript regression tests
         run: node --test tests/*.test.js
       - name: Run model unit tests
@@ -62,6 +63,9 @@ jobs:
           approval=json.loads((root/'enhanced_champion.json').read_text())
           import hashlib
           assert enhanced['status']=='evaluated'
+          quality=enhanced['strength']
+          assert quality['old']['n']==quality['new']['n']==enhanced['unique_test_games']
+          assert sum(x['n'] for x in quality['calibration'])==quality['new']['n']
           assert approval['evaluation_sha256']==hashlib.sha256((root/'enhanced_evaluation.json').read_bytes()).hexdigest()
           assert approval['approved']==(enhanced['enhanced_outperformed_baseline'] and enhanced['unique_test_games']>=200)
           b,e=enhanced['models']['baseline'],enhanced['models']['enhanced']
@@ -70,6 +74,7 @@ jobs:
           assert all(f['train_end']<f['start'] for f in e['folds'])
           assert all(a['end']<b['start'] for a,b in zip(e['folds'],e['folds'][1:]))
           prediction=json.loads((root/'predictions.json').read_text())
+          assert bool(prediction.get('strength_evaluation'))==approval['approved']
           assert len(history)>=200
           assert len(champion['weights'])==5
           assert report['holdout_games']>=40

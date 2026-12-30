@@ -5,7 +5,8 @@ import json
 import math
 from pathlib import Path
 from enhanced_model import fit, evaluate, EVALUATION_VERSION
-from enhanced_features import FEATURES
+from enhanced_features import FEATURES, build
+import strength
 
 ROOT = Path(__file__).resolve().parents[1]
 HISTORY = ROOT/"data/model/enhanced_history.json"
@@ -62,7 +63,15 @@ def load_approved(champion_path, report_path):
 def main():
     try:
         rows = json.loads(HISTORY.read_text())
-        result = evaluate(rows)
+        reference = {}
+        result = evaluate(rows, reference=reference)
+        if reference:
+            games = json.loads((ROOT/"data/games.json").read_text())["games"]
+            if build(games) != rows:
+                raise ValueError("History and game snapshot differ")
+            result["strength"] = strength.compare(games, rows, reference)
+            if not strength.valid(result):
+                raise ValueError("Unverified model comparison")
     except (OSError, ValueError, TypeError, KeyError) as exc:
         result = {"generated_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
                   "evaluation_version": EVALUATION_VERSION, "status": "invalid",
