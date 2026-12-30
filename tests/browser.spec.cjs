@@ -82,7 +82,7 @@ test('v3 labels the role model and shows the player sample behind an adjustment'
         home:{status:'verified',players:[]}}}]
   }}));
   await page.goto(base+'/#forecast',{waitUntil:'domcontentloaded'});
-  await expect(page).toHaveTitle(/v6\.0/);
+  await expect(page).toHaveTitle(/v7\.5/);
   const details=page.locator('#trained-model-rows .injury-detail').first();
   await expect(details).toContainText('近 10 場平均 32 分鐘、21 分');
   await expect(details).toContainText('依球員角色調整');
@@ -282,4 +282,22 @@ test('recent archived game opens when the summary feed is unavailable',async({pa
  await expect(page.locator('#room-body table')).toBeVisible();
  await page.locator('.room-tabs button').last().click();
  await expect(page.locator('.shot-map canvas')).toBeVisible();
+});
+
+test('model leaderboard and calibration on narrow screens',async({page})=>{
+  await page.setViewportSize({width:320,height:740});
+  await page.goto(base+'/#quality',{waitUntil:'domcontentloaded'});
+  const body=page.locator('#quality-body');
+  await expect(body).not.toContainText('正在讀取',{timeout:15000});
+  const data=await (await page.request.get(base+'/data/model/predictions.json')).json();
+  if(!data.strength_evaluation){
+    await expect(body).toContainText('尚無通過檢核');
+    return;
+  }
+  await expect(body).toContainText('XGBoost');
+  await expect(body).toContainText('LightGBM');
+  await expect(body).toContainText((100*data.strength_evaluation.new.accuracy).toFixed(2)+'%');
+  await body.locator('summary').click();
+  await expect(body.locator('table')).toHaveCount(3);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)).toBe(true);
 });
