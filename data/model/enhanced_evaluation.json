@@ -1,5 +1,7 @@
 {
-  "generated_utc": "2026-12-28T17:53:47.448010+00:00",
+  "generated_utc": "2026-12-30T14:54:51.028670+00:00",
+  "evaluation_version": 2,
+  "status": "evaluated",
   "features": [
     "home_win_pct_before",
     "away_win_pct_before",
@@ -12,241 +14,339 @@
     "home_last10_margin",
     "away_last10_margin"
   ],
-  "methods": "expanding window, pregame features only",
+  "methods": "expanding window; whole UTC days; each test game once",
   "models": {
     "baseline": {
-      "n": 1000,
-      "brier": 0.221637,
-      "log_loss": 0.635084,
-      "accuracy": 0.675,
+      "n": 1117,
+      "brier": 0.222524,
+      "log_loss": 0.636932,
+      "accuracy": 0.668756,
       "folds": [
         {
-          "start": "2026-01-31",
-          "end": "2026-02-21",
-          "train_games": 714,
-          "test_games": 120
+          "start": "2026-01-16",
+          "end": "2026-01-31",
+          "train_games": 603,
+          "test_games": 121,
+          "train_end": "2026-01-15"
         },
         {
-          "start": "2026-02-22",
-          "end": "2026-03-09",
-          "train_games": 839,
-          "test_games": 120
+          "start": "2026-02-01",
+          "end": "2026-02-22",
+          "train_games": 724,
+          "test_games": 127,
+          "train_end": "2026-01-31"
         },
         {
-          "start": "2026-03-09",
-          "end": "2026-03-24",
-          "train_games": 953,
-          "test_games": 120
+          "start": "2026-02-23",
+          "end": "2026-03-11",
+          "train_games": 851,
+          "test_games": 124,
+          "train_end": "2026-02-22"
         },
         {
-          "start": "2026-03-25",
-          "end": "2026-04-09",
-          "train_games": 1077,
-          "test_games": 120
+          "start": "2026-03-12",
+          "end": "2026-03-27",
+          "train_games": 975,
+          "test_games": 122,
+          "train_end": "2026-03-11"
         },
         {
-          "start": "2026-04-10",
-          "end": "2026-11-01",
-          "train_games": 1198,
-          "test_games": 120
+          "start": "2026-03-28",
+          "end": "2026-04-12",
+          "train_games": 1097,
+          "test_games": 125,
+          "train_end": "2026-03-27"
         },
         {
-          "start": "2026-11-02",
-          "end": "2026-11-18",
-          "train_games": 1320,
-          "test_games": 120
+          "start": "2026-04-13",
+          "end": "2026-11-05",
+          "train_games": 1222,
+          "test_games": 129,
+          "train_end": "2026-04-12"
         },
         {
-          "start": "2026-11-19",
-          "end": "2026-12-06",
-          "train_games": 1440,
-          "test_games": 120
+          "start": "2026-11-06",
+          "end": "2026-11-22",
+          "train_games": 1351,
+          "test_games": 122,
+          "train_end": "2026-11-05"
         },
         {
-          "start": "2026-12-06",
-          "end": "2026-12-24",
-          "train_games": 1557,
-          "test_games": 120
+          "start": "2026-11-23",
+          "end": "2026-12-13",
+          "train_games": 1473,
+          "test_games": 124,
+          "train_end": "2026-11-22"
         },
         {
-          "start": "2026-12-24",
-          "end": "2026-12-28",
-          "train_games": 1667,
-          "test_games": 40
+          "start": "2026-12-14",
+          "end": "2026-12-30",
+          "train_games": 1597,
+          "test_games": 123,
+          "train_end": "2026-12-13"
         }
       ],
       "calibration": [
         {
           "range": "20-30%",
           "n": 13,
-          "predicted": 0.2435,
-          "observed": 0.1538
+          "predicted": 0.2426,
+          "observed": 0.0769
         },
         {
           "range": "30-40%",
-          "n": 59,
-          "predicted": 0.3623,
-          "observed": 0.1864
+          "n": 57,
+          "predicted": 0.3619,
+          "observed": 0.2105
         },
         {
           "range": "40-50%",
-          "n": 231,
-          "predicted": 0.4581,
-          "observed": 0.2857
+          "n": 253,
+          "predicted": 0.46,
+          "observed": 0.2885
         },
         {
           "range": "50-60%",
-          "n": 403,
-          "predicted": 0.5518,
-          "observed": 0.5782
+          "n": 464,
+          "predicted": 0.5527,
+          "observed": 0.5754
         },
         {
           "range": "60-70%",
-          "n": 236,
-          "predicted": 0.6393,
-          "observed": 0.7331
+          "n": 271,
+          "predicted": 0.6407,
+          "observed": 0.7306
         },
         {
           "range": "70-80%",
-          "n": 55,
-          "predicted": 0.7356,
-          "observed": 0.7818
+          "n": 56,
+          "predicted": 0.7358,
+          "observed": 0.7679
         },
         {
           "range": "80-90%",
           "n": 3,
-          "predicted": 0.8514,
+          "predicted": 0.8548,
           "observed": 0.6667
         }
-      ]
+      ],
+      "confidence_intervals_95": {
+        "brier": [
+          0.216319,
+          0.229132
+        ],
+        "log_loss": [
+          0.624173,
+          0.650571
+        ],
+        "accuracy": [
+          0.630162,
+          0.706679
+        ]
+      }
     },
     "enhanced": {
-      "n": 1000,
-      "brier": 0.206048,
-      "log_loss": 0.599091,
-      "accuracy": 0.684,
+      "n": 1117,
+      "brier": 0.207408,
+      "log_loss": 0.602172,
+      "accuracy": 0.677708,
       "folds": [
         {
-          "start": "2026-01-31",
-          "end": "2026-02-21",
-          "train_games": 714,
-          "test_games": 120
+          "start": "2026-01-16",
+          "end": "2026-01-31",
+          "train_games": 603,
+          "test_games": 121,
+          "train_end": "2026-01-15"
         },
         {
-          "start": "2026-02-22",
-          "end": "2026-03-09",
-          "train_games": 839,
-          "test_games": 120
+          "start": "2026-02-01",
+          "end": "2026-02-22",
+          "train_games": 724,
+          "test_games": 127,
+          "train_end": "2026-01-31"
         },
         {
-          "start": "2026-03-09",
-          "end": "2026-03-24",
-          "train_games": 953,
-          "test_games": 120
+          "start": "2026-02-23",
+          "end": "2026-03-11",
+          "train_games": 851,
+          "test_games": 124,
+          "train_end": "2026-02-22"
         },
         {
-          "start": "2026-03-25",
-          "end": "2026-04-09",
-          "train_games": 1077,
-          "test_games": 120
+          "start": "2026-03-12",
+          "end": "2026-03-27",
+          "train_games": 975,
+          "test_games": 122,
+          "train_end": "2026-03-11"
         },
         {
-          "start": "2026-04-10",
-          "end": "2026-11-01",
-          "train_games": 1198,
-          "test_games": 120
+          "start": "2026-03-28",
+          "end": "2026-04-12",
+          "train_games": 1097,
+          "test_games": 125,
+          "train_end": "2026-03-27"
         },
         {
-          "start": "2026-11-02",
-          "end": "2026-11-18",
-          "train_games": 1320,
-          "test_games": 120
+          "start": "2026-04-13",
+          "end": "2026-11-05",
+          "train_games": 1222,
+          "test_games": 129,
+          "train_end": "2026-04-12"
         },
         {
-          "start": "2026-11-19",
-          "end": "2026-12-06",
-          "train_games": 1440,
-          "test_games": 120
+          "start": "2026-11-06",
+          "end": "2026-11-22",
+          "train_games": 1351,
+          "test_games": 122,
+          "train_end": "2026-11-05"
         },
         {
-          "start": "2026-12-06",
-          "end": "2026-12-24",
-          "train_games": 1557,
-          "test_games": 120
+          "start": "2026-11-23",
+          "end": "2026-12-13",
+          "train_games": 1473,
+          "test_games": 124,
+          "train_end": "2026-11-22"
         },
         {
-          "start": "2026-12-24",
-          "end": "2026-12-28",
-          "train_games": 1667,
-          "test_games": 40
+          "start": "2026-12-14",
+          "end": "2026-12-30",
+          "train_games": 1597,
+          "test_games": 123,
+          "train_end": "2026-12-13"
         }
       ],
       "calibration": [
         {
           "range": "0-10%",
           "n": 3,
-          "predicted": 0.0722,
+          "predicted": 0.0725,
           "observed": 0.0
         },
         {
           "range": "10-20%",
-          "n": 32,
+          "n": 31,
           "predicted": 0.1622,
-          "observed": 0.125
+          "observed": 0.129
         },
         {
           "range": "20-30%",
           "n": 76,
-          "predicted": 0.2546,
+          "predicted": 0.255,
           "observed": 0.1579
         },
         {
           "range": "30-40%",
-          "n": 121,
-          "predicted": 0.3505,
-          "observed": 0.3058
+          "n": 129,
+          "predicted": 0.3491,
+          "observed": 0.2868
         },
         {
           "range": "40-50%",
-          "n": 158,
-          "predicted": 0.4525,
-          "observed": 0.4114
+          "n": 184,
+          "predicted": 0.4546,
+          "observed": 0.4239
         },
         {
           "range": "50-60%",
-          "n": 214,
-          "predicted": 0.5522,
-          "observed": 0.5607
+          "n": 252,
+          "predicted": 0.5526,
+          "observed": 0.5635
         },
         {
           "range": "60-70%",
-          "n": 164,
-          "predicted": 0.6491,
-          "observed": 0.6524
+          "n": 193,
+          "predicted": 0.6479,
+          "observed": 0.6477
         },
         {
           "range": "70-80%",
-          "n": 134,
-          "predicted": 0.7488,
-          "observed": 0.7836
+          "n": 148,
+          "predicted": 0.749,
+          "observed": 0.7905
         },
         {
           "range": "80-90%",
-          "n": 90,
-          "predicted": 0.8454,
-          "observed": 0.8
+          "n": 93,
+          "predicted": 0.8455,
+          "observed": 0.7849
         },
         {
           "range": "90-100%",
           "n": 8,
-          "predicted": 0.9155,
+          "predicted": 0.9145,
           "observed": 1.0
         }
+      ],
+      "confidence_intervals_95": {
+        "brier": [
+          0.195299,
+          0.219281
+        ],
+        "log_loss": [
+          0.57576,
+          0.628508
+        ],
+        "accuracy": [
+          0.645498,
+          0.709826
+        ]
+      }
+    }
+  },
+  "uncertainty": {
+    "method": "paired ISO-week block percentile bootstrap",
+    "level": 0.95,
+    "replicates": 1000,
+    "seed": 610,
+    "blocks": 25,
+    "available": true,
+    "models": [
+      {
+        "brier": [
+          0.216319,
+          0.229132
+        ],
+        "log_loss": [
+          0.624173,
+          0.650571
+        ],
+        "accuracy": [
+          0.630162,
+          0.706679
+        ]
+      },
+      {
+        "brier": [
+          0.195299,
+          0.219281
+        ],
+        "log_loss": [
+          0.57576,
+          0.628508
+        ],
+        "accuracy": [
+          0.645498,
+          0.709826
+        ]
+      }
+    ],
+    "enhanced_minus_baseline": {
+      "brier": [
+        -0.022263,
+        -0.008183
+      ],
+      "log_loss": [
+        -0.051219,
+        -0.019145
+      ],
+      "accuracy": [
+        -0.011735,
+        0.028404
       ]
     }
   },
+  "unique_test_games": 1117,
   "enhanced_outperformed_baseline": true,
-  "production_model_changed": false,
   "injuries_included": false,
-  "note": "No verified historical injury coverage yet. Research challenger only."
+  "note": "Elo/form evaluation excludes injuries; separate availability model has its own gate."
 }
