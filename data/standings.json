@@ -1,7 +1,7 @@
 {
   "source": "ESPN public standings endpoint (unofficial)",
   "source_url": "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?region=us&lang=en&contentorigin=espn",
-  "updated_at_utc": "2026-12-30T02:54:32+00:00",
+  "updated_at_utc": "2026-12-30T10:06:06+00:00",
   "teams": [
     {
       "id": "2",
@@ -18,9 +18,9 @@
       "name": "Philadelphia 76ers",
       "abbreviation": "PHI",
       "conference": "East",
-      "wins": 21,
+      "wins": 22,
       "losses": 11,
-      "win_pct": 0.6562,
+      "win_pct": 0.6667,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
     },
     {
@@ -29,8 +29,8 @@
       "abbreviation": "MIA",
       "conference": "East",
       "wins": 20,
-      "losses": 12,
-      "win_pct": 0.625,
+      "losses": 13,
+      "win_pct": 0.6061,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
     },
     {
@@ -129,8 +129,8 @@
       "abbreviation": "BKN",
       "conference": "East",
       "wins": 12,
-      "losses": 20,
-      "win_pct": 0.375,
+      "losses": 21,
+      "win_pct": 0.3636,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
     },
     {
@@ -149,8 +149,8 @@
       "abbreviation": "MIL",
       "conference": "East",
       "wins": 5,
-      "losses": 28,
-      "win_pct": 0.1515,
+      "losses": 29,
+      "win_pct": 0.1471,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
     },
     {
@@ -158,9 +158,9 @@
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
       "conference": "West",
-      "wins": 28,
+      "wins": 29,
       "losses": 6,
-      "win_pct": 0.8235,
+      "win_pct": 0.8286,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
     },
     {
@@ -168,9 +168,9 @@
       "name": "Los Angeles Lakers",
       "abbreviation": "LAL",
       "conference": "West",
-      "wins": 24,
+      "wins": 25,
       "losses": 8,
-      "win_pct": 0.75,
+      "win_pct": 0.7576,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
     },
     {
@@ -179,19 +179,9 @@
       "abbreviation": "HOU",
       "conference": "West",
       "wins": 22,
-      "losses": 9,
-      "win_pct": 0.7097,
+      "losses": 10,
+      "win_pct": 0.6875,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
-    },
-    {
-      "id": "29",
-      "name": "Memphis Grizzlies",
-      "abbreviation": "MEM",
-      "conference": "West",
-      "wins": 22,
-      "losses": 12,
-      "win_pct": 0.6471,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
     },
     {
       "id": "16",
@@ -208,10 +198,20 @@
       "name": "Dallas Mavericks",
       "abbreviation": "DAL",
       "conference": "West",
-      "wins": 19,
+      "wins": 20,
       "losses": 11,
-      "win_pct": 0.6333,
+      "win_pct": 0.6452,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
+    },
+    {
+      "id": "29",
+      "name": "Memphis Grizzlies",
+      "abbreviation": "MEM",
+      "conference": "West",
+      "wins": 22,
+      "losses": 13,
+      "win_pct": 0.6286,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
     },
     {
       "id": "7",
@@ -228,9 +228,9 @@
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
       "conference": "West",
-      "wins": 18,
+      "wins": 19,
       "losses": 14,
-      "win_pct": 0.5625,
+      "win_pct": 0.5758,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
     },
     {
@@ -238,9 +238,9 @@
       "name": "Portland Trail Blazers",
       "abbreviation": "POR",
       "conference": "West",
-      "wins": 17,
+      "wins": 18,
       "losses": 15,
-      "win_pct": 0.5312,
+      "win_pct": 0.5455,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
     },
     {
@@ -299,8 +299,8 @@
       "abbreviation": "SAC",
       "conference": "West",
       "wins": 4,
-      "losses": 26,
-      "win_pct": 0.1333,
+      "losses": 27,
+      "win_pct": 0.129,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
     }
   ]
