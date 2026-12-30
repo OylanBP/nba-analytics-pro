@@ -1,34 +1,43 @@
-# NBA model v3: evidence and rollout gate
+# NBA Model Research — v6.1 maintenance
 
-The enhanced challenger uses historical pregame Elo, recent-ten win rate,
-recent-ten average point differential, win percentage and rest. Its results
-are compared to the four-feature baseline using chronological expanding-window
-folds. The production champion remains unchanged until a validated promotion.
+PR #8 was superseded by PR #11 (research integration) and PR #12 (guarded
+production promotion). The ten-feature Elo/recent-form challenger is compared
+with a four-feature win-rate/rest baseline. Both use the same chronological
+folds and only earlier UTC-date results.
 
-## Injury evidence discovery
+## Evaluation v2 (v6.1)
 
-- NBA official injury reports: https://official.nba.com/nba-injury-report-2026-27-season/
-- Public historical parquet documentation: https://py.sportsdataverse.org/docs/nba/reference/loaders/stats
-  (nba_stats_injury_report includes report_datetime, game_date, matchup, team,
-  player status and reason; timestamps must be converted from US/Eastern).
-- Open-source research on report cutoffs: https://github.com/Professor-Pete/2024-2025-injury_analysis
+- With at least 600 earlier games, build expanding-window folds of approximately
+  120 test games, extending each boundary to the end of its UTC date.
+- Each held-out game is evaluated once per model. Duplicate source game IDs are
+  rejected. The two models share identical train/test partitions.
+- Report Brier score, log loss, accuracy, reliability bins, unique test count,
+  and approximate 95% percentile intervals from 1,000 paired resamples of
+  UTC ISO-week blocks. Also report enhanced-minus-baseline intervals.
+  The block bootstrap accounts for some within-week dependence but not all
+  serial/team correlation; it does not establish future accuracy or significance
+  under repeated model selection. Below eight weeks, omit intervals with a reason.
+- Promote only when both unrounded probability losses improve and at least 200
+  unique held-out games exist. Confidence intervals are diagnostic, not a new
+  promotion threshold. The approval artifact must match the SHA-256 of the
+  latest evaluation report and schema version. If the gate fails or approval
+  is missing, stale, incompatible or invalid, publish baseline predictions.
+  A failed report invalidates any previously approved enhanced model.
+- Prior reports used potentially overlapping date windows and are not directly
+  comparable; do not present their sample count as unique held-out games.
 
-These are **candidate sources**, not proof that the current repo contains
-usable historical injuries. Before ingestion, verify actual asset availability,
-license/redistribution terms, complete season coverage, ESPN-to-NBA game ID
-and team ID mapping, timezone handling, and official report timestamps.
-Only use the last published snapshot **before actual tipoff**, never a
-postgame final status. Do not treat unreported players as confirmed healthy.
+## Injury evidence and separate gate
 
-## Injury-aware promotion requirements
+Official NBA injury reports are now archived, historical pre-tipoff game labels
+are collected, and availability counts and player roles are evaluated separately
+from Elo. See [injury-model-methodology.md](injury-model-methodology.md).
+Use official source URLs/timestamps and matchup-scoped team coverage. Missing or
+not-submitted reports never imply healthy players. Live probability adjustments
+require fresh (within 3 hours), verified reports for both teams and the relevant
+model's own chronological approval. If the enhanced model is disabled, neither
+injury correction is applied to the baseline.
 
-1. Archive real pregame reports with source URLs and timestamps.
-2. Build per-game availability features and report coverage, including
-   separate missing/not-submitted flags.
-3. Estimate player impact only using information available before tipoff.
-4. Evaluate same folds against the baseline, reporting Brier, log loss,
-   calibration, confidence intervals and coverage.
-5. Promote only on verified out-of-sample improvement. If the injury
-   archive is incomplete, continue displaying unknown and baseline odds.
-
-No synthetic injuries, fake gains or claimed injury-adjusted probabilities.
+The Elo evaluation intentionally excludes injury features: approval of Elo does
+not imply availability or player-role approval. Never invent injury labels or
+probabilities. Candidate external archives still require availability, licensing,
+coverage, ID mapping and timestamp checks before use.

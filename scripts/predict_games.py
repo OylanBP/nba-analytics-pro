@@ -10,7 +10,8 @@ from injury_archive import injury_at, load_snapshots
 from player_roles import role_features, role_history, load_boxes
 from availability import MODEL, game_key, difference, adjust
 from enhanced_features import build as build_enhanced
-from enhanced_model import forecast as forecast_enhanced, FEATURES as ENHANCED_FEATURES
+from enhanced_model import forecast as forecast_enhanced
+from promote_enhanced import load_approved, EVALUATION_VERSION
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DATA=ROOT/"data"
 def main():
@@ -29,14 +30,10 @@ def main():
     done=[g for g in games if "h" in g and "a" in g]
     teams=json.loads((DATA/"standings.json").read_text())["teams"]
     abbrev={str(t["id"]):t["abbreviation"] for t in teams}
-    enhanced_path=DATA/"model/enhanced_champion.json"
-    enhanced=None
+    enhanced=load_approved(DATA/"model/enhanced_champion.json", DATA/"model/enhanced_evaluation.json")
     enhanced_rows={}
-    if enhanced_path.exists():
-        candidate=json.loads(enhanced_path.read_text())
-        if candidate.get("features")==list(ENHANCED_FEATURES) and len(candidate.get("weights",[]))==len(ENHANCED_FEATURES)+1:
-            enhanced=candidate
-            enhanced_rows={str(row["id"]):row for row in build_enhanced(games,include_upcoming=True) if "home_win" not in row}
+    if enhanced is not None:
+        enhanced_rows={str(row["id"]):row for row in build_enhanced(games,include_upcoming=True) if "home_win" not in row}
     snapshots=[s for s in load_snapshots() if s.get("parser_version")==2
                  and now-dt.datetime.fromisoformat(s["observed_utc"]) <= dt.timedelta(hours=3)]
     effect=json.loads(MODEL.read_text()) if MODEL.exists() else {}
@@ -82,7 +79,19 @@ def main():
                             baseline_home_probability=round(original,4), injuries=reports,
                             injuries_in_model=apply or role_applied,player_roles_in_model=role_applied,model_name=model_name))
     track(results, games)
-    output={"generated_utc":now.isoformat(),"model_trained_utc":(enhanced or model)["trained_utc"],"source":"approved model and archived ESPN games","predictions":results,"limitations":"Uses rolling-validated Elo and recent form when approved, otherwise baseline. Availability adjustment requires verified reports for both teams and a successful chronological evaluation."}
+    output={"generated_utc":now.isoformat(),"model_trained_utc":(enhanced or model)["trained_utc"],"source":"approved model and archived ESPN games","predictions":results,"limitations":"Uses Elo and recent form only when the latest whole-date rolling evaluation approves it, otherwise baseline. Availability adjustment requires verified reports for both teams and a successful chronological evaluation."}
+    try:
+        rolling=json.loads((DATA/"model/enhanced_evaluation.json").read_text())
+        if rolling.get("evaluation_version")==EVALUATION_VERSION and rolling.get("status")=="evaluated":
+            output["elo_evaluation"]={
+                "approved": enhanced is not None,
+                "unique_test_games": rolling["unique_test_games"],
+                "generated_utc": rolling["generated_utc"],
+                "models": {name: {k: metrics[k] for k in ("accuracy","brier","log_loss","confidence_intervals_95") if k in metrics}
+                           for name,metrics in rolling["models"].items()},
+                "uncertainty": {k:rolling["uncertainty"][k] for k in ("method","level","available","blocks","enhanced_minus_baseline") if k in rolling["uncertainty"]}}
+    except (OSError, ValueError, TypeError, KeyError, AttributeError):
+        pass  # A missing or invalid report must not prevent the safe baseline.
     output["availability_evaluation"]={k:effect[k] for k in ("approved","paired","train","test","test_from","baseline","adjusted","player_role") if k in effect}
     dest=DATA/"model/predictions.json"
     dest.parent.mkdir(parents=True,exist_ok=True)

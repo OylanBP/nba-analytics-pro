@@ -92,6 +92,9 @@ def main():
     games=read_games()
     # Hold out the newest 20% of games. Never shuffle time series.
     split=max(len(games)-max(MIN_TEST,len(games)//5),1)
+    # Move the holdout boundary to the start of a complete UTC date.
+    while split > 0 and games[split-1][0] == games[split][0]:
+        split -= 1
     training,holdout=games[:split],games[split:]
     if len(training)<100 or len(holdout)<MIN_TEST:
         raise ValueError("Not enough chronological train/test games.")
