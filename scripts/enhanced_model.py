@@ -4,6 +4,9 @@ import json
 import math
 from pathlib import Path
 from enhanced_features import FEATURES
+from chronological import folds as chronological_folds, block_intervals, losses
+
+EVALUATION_VERSION = 2
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = FEATURES[:4]
@@ -40,51 +43,51 @@ def forecast(weights, row, enhanced):
 
 def evaluate(rows, initial=600, step=120):
     rows = sorted(rows, key=lambda r: (r["date"], str(r["id"])))
-    if len(rows) < initial+step:
-        raise ValueError("Insufficient games for rolling research")
-    results = {}
-    for label, enhanced in (("baseline", False), ("enhanced", True)):
-        outcomes, folds = [], []
-        for end in range(initial, len(rows), step):
-            # No same-day games from test set are included in training.
-            cutoff = rows[end]["date"]
-            training = [r for r in rows if r["date"] < cutoff]
-            testing = [r for r in rows if r["date"] >= cutoff][:step]
-            if len(training) < initial or not testing:
-                continue
-            weights = fit(training, enhanced)
-            fold = []
-            for row in testing:
-                p = forecast(weights, row, enhanced)
-                fold.append((p, int(row["home_win"])))
-            outcomes.extend(fold)
-            folds.append({"start": testing[0]["date"], "end": testing[-1]["date"],
-                          "train_games": len(training), "test_games": len(fold)})
-        if not outcomes:
-            raise ValueError("No valid chronological folds")
-        brier = sum((p-y)**2 for p,y in outcomes)/len(outcomes)
-        logloss = -sum(y*math.log(max(p,1e-12))+(1-y)*math.log(max(1-p,1e-12))
-                       for p,y in outcomes)/len(outcomes)
+    ids = [str(r["id"]) for r in rows]
+    if len(set(ids)) != len(ids):
+        raise ValueError("Duplicate game IDs in enhanced history")
+    if any(r["home_win"] not in (0, 1) for r in rows):
+        raise ValueError("Invalid game outcome")
+    outcomes, folds = [], []
+    for training, testing in chronological_folds(rows, lambda r: r["date"], initial, step):
+        baseline, enhanced = fit(training, False), fit(training, True)
+        outcomes.extend((r["date"], int(r["home_win"]),
+                         forecast(baseline, r, False), forecast(enhanced, r, True))
+                        for r in testing)
+        folds.append({"start": testing[0]["date"], "end": testing[-1]["date"],
+                      "train_games": len(training), "test_games": len(testing),
+                      "train_end": training[-1]["date"]})
+    if not outcomes:
+        raise ValueError("No valid chronological folds")
+    results, raw = {}, {}
+    uncertainty = block_intervals(outcomes)
+    for j, label in enumerate(("baseline", "enhanced")):
+        points = [(r[2+j], r[1]) for r in outcomes]
+        metrics = [sum(values)/len(points) for values in zip(*(losses(p, y) for p,y in points))]
+        raw[label] = metrics
         calibration = []
         for bucket in range(10):
-            points = [(p,y) for p,y in outcomes if bucket/10 <= p < (bucket+1)/10 or (bucket==9 and p==1)]
-            if points:
+            subset = [(p,y) for p,y in points if bucket/10 <= p < (bucket+1)/10 or (bucket==9 and p==1)]
+            if subset:
                 calibration.append({"range": f"{bucket*10}-{(bucket+1)*10}%",
-                                    "n": len(points),
-                                    "predicted": round(sum(p for p,_ in points)/len(points), 4),
-                                    "observed": round(sum(y for _,y in points)/len(points), 4)})
-        results[label] = {"n": len(outcomes), "brier": round(brier, 6),
-                          "log_loss": round(logloss, 6),
-                          "accuracy": round(sum((p>=.5)==bool(y) for p,y in outcomes)/len(outcomes), 6),
+                                    "n": len(subset),
+                                    "predicted": round(sum(p for p,_ in subset)/len(subset), 4),
+                                    "observed": round(sum(y for _,y in subset)/len(subset), 4)})
+        results[label] = {"n": len(points), "brier": round(metrics[0], 6),
+                          "log_loss": round(metrics[1], 6), "accuracy": round(metrics[2], 6),
                           "folds": folds, "calibration": calibration}
-    b, e = results["baseline"], results["enhanced"]
+        if uncertainty["available"]:
+            results[label]["confidence_intervals_95"] = uncertainty["models"][j]
+    b, e = raw["baseline"], raw["enhanced"]
+    # Both probability losses must improve; use unrounded values.
     return {"generated_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
-            "features": list(FEATURES), "methods": "expanding window, pregame features only",
-            "models": results,
-            "enhanced_outperformed_baseline": e["brier"] < b["brier"] and e["log_loss"] <= b["log_loss"],
-            "production_model_changed": False,
+            "evaluation_version": EVALUATION_VERSION, "status": "evaluated",
+            "features": list(FEATURES), "methods": "expanding window; whole UTC days; each test game once",
+            "models": results, "uncertainty": uncertainty,
+            "unique_test_games": len(outcomes),
+            "enhanced_outperformed_baseline": e[0] < b[0] and e[1] < b[1],
             "injuries_included": False,
-            "note": "No verified historical injury coverage yet. Research challenger only."}
+            "note": "Elo/form evaluation excludes injuries; separate availability model has its own gate."}
 
 if __name__ == "__main__":
     rows = json.loads((ROOT/"data/model/enhanced_history.json").read_text())

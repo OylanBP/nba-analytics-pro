@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/chronological.py'
+      - 'scripts/rolling_backtest.py'
       - 'scripts/model_lifecycle.py'
       - 'scripts/build_model_history.py'
       - 'scripts/predict_games.py'
@@ -31,6 +33,7 @@ jobs:
       - name: Install NBA PDF parser
         run: sudo apt-get install -y poppler-utils
       - name: Fetch official NBA injury snapshots
+        continue-on-error: true
         run: python scripts/fetch_official_injuries.py
       - name: Build real pregame training history
         run: python scripts/build_model_history.py
@@ -46,8 +49,6 @@ jobs:
         run: python scripts/rolling_backtest.py
       - name: Build enhanced pregame Elo and recent form
         run: python scripts/enhanced_features.py
-      - name: Evaluate enhanced challenger
-        run: python scripts/enhanced_model.py
       - name: Promote enhanced Elo model only if rolling scores improve
         run: python scripts/promote_enhanced.py
       - name: Export approved predictions

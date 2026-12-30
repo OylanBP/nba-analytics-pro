@@ -29,8 +29,6 @@ jobs:
         run: python scripts/fetch_official_injuries.py
       - name: Build enhanced pregame Elo and recent form
         run: python scripts/enhanced_features.py
-      - name: Evaluate enhanced challenger
-        run: python scripts/enhanced_model.py
       - name: Test guarded Elo promotion
         run: python scripts/promote_enhanced.py
       - name: Audit real historical injury labels
@@ -60,11 +58,24 @@ jobs:
           history=json.loads((root/'games_history.json').read_text())
           champion=json.loads((root/'champion.json').read_text())
           report=json.loads((root/'evaluation.json').read_text())
+          enhanced=json.loads((root/'enhanced_evaluation.json').read_text())
+          approval=json.loads((root/'enhanced_champion.json').read_text())
+          import hashlib
+          assert enhanced['status']=='evaluated'
+          assert approval['evaluation_sha256']==hashlib.sha256((root/'enhanced_evaluation.json').read_bytes()).hexdigest()
+          assert approval['approved']==(enhanced['enhanced_outperformed_baseline'] and enhanced['unique_test_games']>=200)
+          b,e=enhanced['models']['baseline'],enhanced['models']['enhanced']
+          assert b['folds']==e['folds']
+          assert b['n']==e['n']==enhanced['unique_test_games']==sum(f['test_games'] for f in e['folds'])
+          assert all(f['train_end']<f['start'] for f in e['folds'])
+          assert all(a['end']<b['start'] for a,b in zip(e['folds'],e['folds'][1:]))
           prediction=json.loads((root/'predictions.json').read_text())
           assert len(history)>=200
           assert len(champion['weights'])==5
           assert report['holdout_games']>=40
           for g in prediction['predictions']:
+              if not approval['approved']:
+                  assert g['model_name']=='baseline' and not g['injuries_in_model']
               assert abs(g['home_win_probability']+g['away_win_probability']-1)<0.0002
           print('Verified history:',len(history),'future predictions:',len(prediction['predictions']))
           PY
