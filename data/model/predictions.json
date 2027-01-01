@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T15:28:45.865989+00:00",
+  "generated_utc": "2027-01-01T16:55:11.233516+00:00",
   "model_trained_utc": "2026-12-30T15:46:02.516817+00:00",
   "source": "approved model and archived ESPN games",
   "predictions": [
@@ -16,98 +16,14 @@
       "baseline_home_probability": 0.2411,
       "injuries": {
         "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2027-01-01",
-              "matchup": "SAS@WAS",
-              "team_id": "27",
-              "name": "Champagnie, Justin",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Foot Surgery",
-              "role": {
-                "games": 4,
-                "minutes": 18.5,
-                "points": 7.2
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "SAS@WAS",
-              "team_id": "27",
-              "name": "Davis, Anthony",
-              "status": "Out",
-              "reason": "Not With Team",
-              "role": {
-                "games": 10,
-                "minutes": 35.3,
-                "points": 21.9
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "SAS@WAS",
-              "team_id": "27",
-              "name": "George, Kyshawn",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Groin Strain",
-              "role": {
-                "games": 10,
-                "minutes": 33.6,
-                "points": 17.5
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "SAS@WAS",
-              "team_id": "27",
-              "name": "Riley, Will",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Migraine",
-              "role": {
-                "games": 10,
-                "minutes": 24.7,
-                "points": 9.4
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "SAS@WAS",
-              "team_id": "27",
-              "name": "Sarr, Alex",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Right Thumb Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 28.6,
-                "points": 13.9
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "SAS@WAS",
-              "team_id": "27",
-              "name": "Vukcevic, Tristan",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Hip Impingement"
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "SAS@WAS",
-              "team_id": "27",
-              "name": "Watkins, Jamir",
-              "status": "Out",
-              "reason": ""
-            }
-          ],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -127,77 +43,14 @@
       "baseline_home_probability": 0.544,
       "injuries": {
         "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2027-01-01",
-              "matchup": "ORL@DET",
-              "team_id": "8",
-              "name": "Collins, John",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Ankle Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 24.6,
-                "points": 13.1
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "ORL@DET",
-              "team_id": "8",
-              "name": "Cunningham, Cade",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Knee",
-              "role": {
-                "games": 10,
-                "minutes": 35.1,
-                "points": 25.0
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "ORL@DET",
-              "team_id": "8",
-              "name": "Harkless, Elijah",
-              "status": "Questionable",
-              "reason": "G League - Two-Way",
-              "role": {
-                "games": 10,
-                "minutes": 12.9,
-                "points": 4.0
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "ORL@DET",
-              "team_id": "8",
-              "name": "Onyenso, Ugonna",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "ORL@DET",
-              "team_id": "8",
-              "name": "Prince, Taurean",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 3,
-                "minutes": 7.0,
-                "points": 2.0
-              }
-            }
-          ],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -217,77 +70,14 @@
       "baseline_home_probability": 0.7285,
       "injuries": {
         "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2027-01-01",
-              "matchup": "LAC@TOR",
-              "team_id": "28",
-              "name": "Barnes, Scottie",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Knee Strain",
-              "role": {
-                "games": 10,
-                "minutes": 36.2,
-                "points": 32.3
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "LAC@TOR",
-              "team_id": "28",
-              "name": "Jackson-Davis, Trayce",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Ankle Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 9.3,
-                "points": 3.1
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "LAC@TOR",
-              "team_id": "28",
-              "name": "Leonard, Kawhi",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Knee Surgery"
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "LAC@TOR",
-              "team_id": "28",
-              "name": "Poeltl, Jakob",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Right Rib Contusion",
-              "role": {
-                "games": 10,
-                "minutes": 27.8,
-                "points": 14.4
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "LAC@TOR",
-              "team_id": "28",
-              "name": "Quickley, Immanuel",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Right Finger Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 31.6,
-                "points": 19.4
-              }
-            }
-          ],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -309,49 +99,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2027-01-01",
-              "matchup": "PHI@MIL",
-              "team_id": "20",
-              "name": "Caldwell-Pope, Kentavious",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Left Toe Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 20.9,
-                "points": 5.1
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "PHI@MIL",
-              "team_id": "20",
-              "name": "Edgecombe, VJ",
-              "status": "Questionable",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 33.4,
-                "points": 11.4
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "PHI@MIL",
-              "team_id": "20",
-              "name": "Hukporti, Ariel",
-              "status": "Out",
-              "reason": ""
-            }
-          ],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -366,148 +119,24 @@
       "date": "2027-01-02T01:30Z",
       "home": "10",
       "away": "6",
-      "home_win_probability": 0.7088,
-      "away_win_probability": 0.2912,
-      "baseline_home_probability": 0.4794,
+      "home_win_probability": 0.6207,
+      "away_win_probability": 0.3793,
+      "baseline_home_probability": 0.6207,
       "injuries": {
         "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "10",
-              "name": "Eason, Tari",
-              "status": "Questionable",
-              "reason": "Injury/Illness - Left IT Band Strain",
-              "role": {
-                "games": 10,
-                "minutes": 25.5,
-                "points": 12.4
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "10",
-              "name": "Phillips, Julian",
-              "status": "Out",
-              "reason": "G League - Two-Way"
-            }
-          ],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
         },
         "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "6",
-              "name": "Flagg, Cooper",
-              "status": "Doubtful",
-              "reason": "Injury/Illness - Right Arm Contusion",
-              "role": {
-                "games": 10,
-                "minutes": 38.1,
-                "points": 34.8
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "6",
-              "name": "Gafford, Daniel",
-              "status": "Doubtful",
-              "reason": "Injury/Illness - Left Knee Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 30.3,
-                "points": 14.4
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "6",
-              "name": "Howard, Jett",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Knee Sprain",
-              "role": {
-                "games": 8,
-                "minutes": 3.8,
-                "points": 1.9
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "6",
-              "name": "Irving, Kyrie",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 31.3,
-                "points": 17.2
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "6",
-              "name": "Lawal, Tobi",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 8,
-                "minutes": 4.6,
-                "points": 1.4
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "6",
-              "name": "Lively II, Dereck",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Foot Surgery"
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "6",
-              "name": "Martin, Caleb",
-              "status": "Doubtful",
-              "reason": "Injury/Illness - Left Ankle Contusion",
-              "role": {
-                "games": 10,
-                "minutes": 25.7,
-                "points": 9.4
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "DAL@HOU",
-              "team_id": "6",
-              "name": "Washington, P.J.",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 28.5,
-                "points": 13.7
-              }
-            }
-          ],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
         }
       },
-      "injuries_in_model": true,
+      "injuries_in_model": false,
       "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
+      "model_name": "strength_75"
     },
     {
       "candidate": "xgb",
@@ -517,156 +146,24 @@
       "date": "2027-01-02T02:30Z",
       "home": "26",
       "away": "2",
-      "home_win_probability": 0.0908,
-      "away_win_probability": 0.9092,
-      "baseline_home_probability": 0.1574,
+      "home_win_probability": 0.2252,
+      "away_win_probability": 0.7748,
+      "baseline_home_probability": 0.2252,
       "injuries": {
         "home": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "26",
-              "name": "Aidoo, Jonas",
-              "status": "Questionable",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "26",
-              "name": "Bailey, Ace",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 30.9,
-                "points": 16.1
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "26",
-              "name": "Green, Josh",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Ankle Sprain",
-              "role": {
-                "games": 10,
-                "minutes": 19.7,
-                "points": 5.2
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "26",
-              "name": "Hayes, Jaxson",
-              "status": "Out",
-              "reason": "Injury/Illness - Left Knee Tendinitis",
-              "role": {
-                "games": 10,
-                "minutes": 22.7,
-                "points": 11.3
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "26",
-              "name": "Hepburn, Chucky",
-              "status": "Questionable",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "26",
-              "name": "Ingram, Harrison",
-              "status": "Questionable",
-              "reason": "G League - Two-Way"
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "26",
-              "name": "Nurkic, Jusuf",
-              "status": "Out",
-              "reason": "",
-              "role": {
-                "games": 10,
-                "minutes": 21.4,
-                "points": 7.0
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "26",
-              "name": "Peterson, Darryn",
-              "status": "Out",
-              "reason": "Injury/Illness - Right Adductor Strain",
-              "role": {
-                "games": 10,
-                "minutes": 30.6,
-                "points": 13.8
-              }
-            }
-          ],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
         },
         "away": {
-          "status": "verified",
-          "players": [
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "2",
-              "name": "Carter, Devin",
-              "status": "Doubtful",
-              "reason": "Injury/Illness - Right Wrist Sprain",
-              "role": {
-                "games": 4,
-                "minutes": 6.5,
-                "points": 0.0
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "2",
-              "name": "Robinson, Mitchell",
-              "status": "Questionable",
-              "reason": "Rest",
-              "role": {
-                "games": 10,
-                "minutes": 21.2,
-                "points": 5.9
-              }
-            },
-            {
-              "game_date": "2027-01-01",
-              "matchup": "BOS@UTA",
-              "team_id": "2",
-              "name": "Tatum, Jayson",
-              "status": "Questionable",
-              "reason": "Rest",
-              "role": {
-                "games": 10,
-                "minutes": 35.8,
-                "points": 30.4
-              }
-            }
-          ],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "status": "unknown",
+          "players": [],
+          "observed_utc": null
         }
       },
-      "injuries_in_model": true,
+      "injuries_in_model": false,
       "player_roles_in_model": false,
-      "model_name": "elo_recent_form"
+      "model_name": "strength_75"
     },
     {
       "candidate": "xgb",
@@ -683,14 +180,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -712,14 +207,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -741,14 +234,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -770,14 +261,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -799,14 +288,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -828,14 +315,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -857,14 +342,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -886,14 +369,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -915,14 +396,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
@@ -944,14 +423,12 @@
         "home": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         },
         "away": {
           "status": "unknown",
           "players": [],
-          "observed_utc": "2027-01-01T13:15:00+00:00",
-          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_08_15AM.pdf"
+          "observed_utc": null
         }
       },
       "injuries_in_model": false,
