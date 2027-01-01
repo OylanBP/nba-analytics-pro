@@ -1,6 +1,6 @@
 {
   "source": "ESPN public API (unofficial)",
-  "updated_at_utc": "2026-12-31T16:41:43+00:00",
+  "updated_at_utc": "2027-01-01T15:28:20+00:00",
   "teams": [
     {
       "id": "2",
@@ -357,6 +357,195 @@
           "weight": "240 lbs",
           "age": 24,
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432446.png"
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "name": "Atlanta Hawks",
+      "abbreviation": "ATL",
+      "conference": "East",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "players": [
+        {
+          "id": "4278039",
+          "name": "Nickeil Alexander-Walker",
+          "number": "7",
+          "position": "G",
+          "height": "6' 5\"",
+          "weight": "205 lbs",
+          "age": 28,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png"
+        },
+        {
+          "id": "4684443",
+          "name": "Rafael Castro",
+          "number": "30",
+          "position": "F",
+          "height": "6' 9\"",
+          "weight": "224 lbs",
+          "age": 23,
+          "headshot": ""
+        },
+        {
+          "id": "4869342",
+          "name": "Dyson Daniels",
+          "number": "5",
+          "position": "G",
+          "height": "6' 7\"",
+          "weight": "199 lbs",
+          "age": 23,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png"
+        },
+        {
+          "id": "4431941",
+          "name": "RayJ Dennis",
+          "number": "10",
+          "position": "G",
+          "height": "6' 2\"",
+          "weight": "180 lbs",
+          "age": 25,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431941.png"
+        },
+        {
+          "id": "4397020",
+          "name": "Luguentz Dort",
+          "number": "0",
+          "position": "G",
+          "height": "6' 4\"",
+          "weight": "220 lbs",
+          "age": 27,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png"
+        },
+        {
+          "id": "5106262",
+          "name": "Zuby Ejiofor",
+          "number": "20",
+          "position": "F",
+          "height": "6' 8\"",
+          "weight": "245 lbs",
+          "age": 22,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106262.png"
+        },
+        {
+          "id": "2578185",
+          "name": "Dorian Finney-Smith",
+          "number": "8",
+          "position": "F",
+          "height": "6' 7\"",
+          "weight": "220 lbs",
+          "age": 33,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2578185.png"
+        },
+        {
+          "id": "5149077",
+          "name": "Kingston Flemings",
+          "number": "4",
+          "position": "G",
+          "height": "6' 3\"",
+          "weight": "183 lbs",
+          "age": 19,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149077.png"
+        },
+        {
+          "id": "4712863",
+          "name": "Mouhamed Gueye",
+          "number": "18",
+          "position": "F",
+          "height": "6' 11\"",
+          "weight": "210 lbs",
+          "age": 24,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712863.png"
+        },
+        {
+          "id": "4701230",
+          "name": "Jalen Johnson",
+          "number": "1",
+          "position": "F",
+          "height": "6' 8\"",
+          "weight": "219 lbs",
+          "age": 25,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png"
+        },
+        {
+          "id": "4280151",
+          "name": "Corey Kispert",
+          "number": "24",
+          "position": "F",
+          "height": "6' 6\"",
+          "weight": "224 lbs",
+          "age": 27,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png"
+        },
+        {
+          "id": "3146557",
+          "name": "Jock Landale",
+          "number": "31",
+          "position": "C",
+          "height": "6' 11\"",
+          "weight": "255 lbs",
+          "age": 31,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png"
+        },
+        {
+          "id": "2490149",
+          "name": "CJ McCollum",
+          "number": "3",
+          "position": "G",
+          "height": "6' 3\"",
+          "weight": "190 lbs",
+          "age": 35,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2490149.png"
+        },
+        {
+          "id": "4873201",
+          "name": "Asa Newell",
+          "number": "14",
+          "position": "F",
+          "height": "6' 11\"",
+          "weight": "224 lbs",
+          "age": 21,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873201.png"
+        },
+        {
+          "id": "4431680",
+          "name": "Onyeka Okongwu",
+          "number": "17",
+          "position": "F",
+          "height": "6' 10\"",
+          "weight": "240 lbs",
+          "age": 26,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png"
+        },
+        {
+          "id": "5105571",
+          "name": "Henri Veesaar",
+          "number": "13",
+          "position": "C",
+          "height": "7' 0\"",
+          "weight": "227 lbs",
+          "age": 22,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105571.png"
+        },
+        {
+          "id": "4397183",
+          "name": "Aaron Wiggins",
+          "number": "2",
+          "position": "G",
+          "height": "6' 5\"",
+          "weight": "190 lbs",
+          "age": 27,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397183.png"
+        },
+        {
+          "id": "4431714",
+          "name": "Jalen Wilson",
+          "number": "22",
+          "position": "F",
+          "height": "6' 6\"",
+          "weight": "220 lbs",
+          "age": 26,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431714.png"
         }
       ]
     },
@@ -725,195 +914,6 @@
           "weight": "210 lbs",
           "age": 31,
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059319.png"
-        }
-      ]
-    },
-    {
-      "id": "1",
-      "name": "Atlanta Hawks",
-      "abbreviation": "ATL",
-      "conference": "East",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-      "players": [
-        {
-          "id": "4278039",
-          "name": "Nickeil Alexander-Walker",
-          "number": "7",
-          "position": "G",
-          "height": "6' 5\"",
-          "weight": "205 lbs",
-          "age": 28,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png"
-        },
-        {
-          "id": "4684443",
-          "name": "Rafael Castro",
-          "number": "30",
-          "position": "F",
-          "height": "6' 9\"",
-          "weight": "224 lbs",
-          "age": 23,
-          "headshot": ""
-        },
-        {
-          "id": "4869342",
-          "name": "Dyson Daniels",
-          "number": "5",
-          "position": "G",
-          "height": "6' 7\"",
-          "weight": "199 lbs",
-          "age": 23,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png"
-        },
-        {
-          "id": "4431941",
-          "name": "RayJ Dennis",
-          "number": "10",
-          "position": "G",
-          "height": "6' 2\"",
-          "weight": "180 lbs",
-          "age": 25,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431941.png"
-        },
-        {
-          "id": "4397020",
-          "name": "Luguentz Dort",
-          "number": "0",
-          "position": "G",
-          "height": "6' 4\"",
-          "weight": "220 lbs",
-          "age": 27,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png"
-        },
-        {
-          "id": "5106262",
-          "name": "Zuby Ejiofor",
-          "number": "20",
-          "position": "F",
-          "height": "6' 8\"",
-          "weight": "245 lbs",
-          "age": 22,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106262.png"
-        },
-        {
-          "id": "2578185",
-          "name": "Dorian Finney-Smith",
-          "number": "8",
-          "position": "F",
-          "height": "6' 7\"",
-          "weight": "220 lbs",
-          "age": 33,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2578185.png"
-        },
-        {
-          "id": "5149077",
-          "name": "Kingston Flemings",
-          "number": "4",
-          "position": "G",
-          "height": "6' 3\"",
-          "weight": "183 lbs",
-          "age": 19,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149077.png"
-        },
-        {
-          "id": "4712863",
-          "name": "Mouhamed Gueye",
-          "number": "18",
-          "position": "F",
-          "height": "6' 11\"",
-          "weight": "210 lbs",
-          "age": 24,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712863.png"
-        },
-        {
-          "id": "4701230",
-          "name": "Jalen Johnson",
-          "number": "1",
-          "position": "F",
-          "height": "6' 8\"",
-          "weight": "219 lbs",
-          "age": 25,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png"
-        },
-        {
-          "id": "4280151",
-          "name": "Corey Kispert",
-          "number": "24",
-          "position": "F",
-          "height": "6' 6\"",
-          "weight": "224 lbs",
-          "age": 27,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png"
-        },
-        {
-          "id": "3146557",
-          "name": "Jock Landale",
-          "number": "31",
-          "position": "C",
-          "height": "6' 11\"",
-          "weight": "255 lbs",
-          "age": 31,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png"
-        },
-        {
-          "id": "2490149",
-          "name": "CJ McCollum",
-          "number": "3",
-          "position": "G",
-          "height": "6' 3\"",
-          "weight": "190 lbs",
-          "age": 35,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2490149.png"
-        },
-        {
-          "id": "4873201",
-          "name": "Asa Newell",
-          "number": "14",
-          "position": "F",
-          "height": "6' 11\"",
-          "weight": "224 lbs",
-          "age": 21,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873201.png"
-        },
-        {
-          "id": "4431680",
-          "name": "Onyeka Okongwu",
-          "number": "17",
-          "position": "F",
-          "height": "6' 10\"",
-          "weight": "240 lbs",
-          "age": 26,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png"
-        },
-        {
-          "id": "5105571",
-          "name": "Henri Veesaar",
-          "number": "13",
-          "position": "C",
-          "height": "7' 0\"",
-          "weight": "227 lbs",
-          "age": 22,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105571.png"
-        },
-        {
-          "id": "4397183",
-          "name": "Aaron Wiggins",
-          "number": "2",
-          "position": "G",
-          "height": "6' 5\"",
-          "weight": "190 lbs",
-          "age": 27,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397183.png"
-        },
-        {
-          "id": "4431714",
-          "name": "Jalen Wilson",
-          "number": "22",
-          "position": "F",
-          "height": "6' 6\"",
-          "weight": "220 lbs",
-          "age": 26,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431714.png"
         }
       ]
     },
@@ -1478,7 +1478,7 @@
           "position": "G",
           "height": "6' 7\"",
           "weight": "250 lbs",
-          "age": 26,
+          "age": 27,
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431752.png"
         },
         {
@@ -2479,7 +2479,7 @@
         {
           "id": "6589",
           "name": "Draymond Green",
-          "number": "23",
+          "number": "",
           "position": "PF",
           "height": "6' 6\"",
           "weight": "230 lbs",
@@ -2519,7 +2519,7 @@
         {
           "id": "4432171",
           "name": "Moses Moody",
-          "number": "4",
+          "number": "",
           "position": "G",
           "height": "6' 5\"",
           "weight": "211 lbs",
@@ -3345,185 +3345,6 @@
       ]
     },
     {
-      "id": "16",
-      "name": "Minnesota Timberwolves",
-      "abbreviation": "MIN",
-      "conference": "West",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "players": [
-        {
-          "id": "4432816",
-          "name": "LaMelo Ball",
-          "number": "1",
-          "position": "G",
-          "height": "6' 7\"",
-          "weight": "180 lbs",
-          "age": 25,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png"
-        },
-        {
-          "id": "5279133",
-          "name": "Joan Beringer",
-          "number": "19",
-          "position": "F",
-          "height": "6' 11\"",
-          "weight": "230 lbs",
-          "age": 20,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5279133.png"
-        },
-        {
-          "id": "4433569",
-          "name": "Johni Broome",
-          "number": "12",
-          "position": "F",
-          "height": "6' 10\"",
-          "weight": "235 lbs",
-          "age": 24,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433569.png"
-        },
-        {
-          "id": "4432247",
-          "name": "Jaylen Clark",
-          "number": "7",
-          "position": "G",
-          "height": "6' 5\"",
-          "weight": "205 lbs",
-          "age": 25,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png"
-        },
-        {
-          "id": "3934673",
-          "name": "Donte DiVincenzo",
-          "number": "0",
-          "position": "G",
-          "height": "6' 4\"",
-          "weight": "203 lbs",
-          "age": 29,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934673.png"
-        },
-        {
-          "id": "4397002",
-          "name": "Ayo Dosunmu",
-          "number": "13",
-          "position": "G",
-          "height": "6' 4\"",
-          "weight": "200 lbs",
-          "age": 26,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png"
-        },
-        {
-          "id": "4594268",
-          "name": "Anthony Edwards",
-          "number": "5",
-          "position": "G",
-          "height": "6' 4\"",
-          "weight": "225 lbs",
-          "age": 25,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png"
-        },
-        {
-          "id": "5061585",
-          "name": "Isaiah Evans",
-          "number": "33",
-          "position": "F",
-          "height": "6' 6\"",
-          "weight": "186 lbs",
-          "age": 21,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061585.png"
-        },
-        {
-          "id": "3032976",
-          "name": "Rudy Gobert",
-          "number": "27",
-          "position": "C",
-          "height": "7' 1\"",
-          "weight": "258 lbs",
-          "age": 34,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png"
-        },
-        {
-          "id": "4592492",
-          "name": "Bones Hyland",
-          "number": "8",
-          "position": "G",
-          "height": "6' 2\"",
-          "weight": "169 lbs",
-          "age": 26,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png"
-        },
-        {
-          "id": "4433247",
-          "name": "Jonathan Kuminga",
-          "number": "24",
-          "position": "F",
-          "height": "6' 7\"",
-          "weight": "225 lbs",
-          "age": 24,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433247.png"
-        },
-        {
-          "id": "3136196",
-          "name": "Trey Lyles",
-          "number": "41",
-          "position": "F",
-          "height": "6' 9\"",
-          "weight": "234 lbs",
-          "age": 31,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136196.png"
-        },
-        {
-          "id": "4431671",
-          "name": "Jaden McDaniels",
-          "number": "3",
-          "position": "F",
-          "height": "6' 9\"",
-          "weight": "185 lbs",
-          "age": 26,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png"
-        },
-        {
-          "id": "4592979",
-          "name": "Zyon Pullin",
-          "number": "15",
-          "position": "G",
-          "height": "6' 4\"",
-          "weight": "206 lbs",
-          "age": 25,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592979.png"
-        },
-        {
-          "id": "4432847",
-          "name": "Terrence Shannon Jr.",
-          "number": "4",
-          "position": "G",
-          "height": "6' 6\"",
-          "weight": "215 lbs",
-          "age": 26,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png"
-        },
-        {
-          "id": "4895758",
-          "name": "Cody Williams",
-          "number": "9",
-          "position": "F",
-          "height": "6' 8\"",
-          "weight": "190 lbs",
-          "age": 22,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4895758.png"
-        },
-        {
-          "id": "5157587",
-          "name": "Rocco Zikarsky",
-          "number": "44",
-          "position": "C",
-          "height": "7' 3\"",
-          "weight": "254 lbs",
-          "age": 20,
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png"
-        }
-      ]
-    },
-    {
       "id": "6",
       "name": "Dallas Mavericks",
       "abbreviation": "DAL",
@@ -3908,6 +3729,185 @@
           "weight": "206 lbs",
           "age": 23,
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Minnesota Timberwolves",
+      "abbreviation": "MIN",
+      "conference": "West",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+      "players": [
+        {
+          "id": "4432816",
+          "name": "LaMelo Ball",
+          "number": "1",
+          "position": "G",
+          "height": "6' 7\"",
+          "weight": "180 lbs",
+          "age": 25,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png"
+        },
+        {
+          "id": "5279133",
+          "name": "Joan Beringer",
+          "number": "19",
+          "position": "F",
+          "height": "6' 11\"",
+          "weight": "230 lbs",
+          "age": 20,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5279133.png"
+        },
+        {
+          "id": "4433569",
+          "name": "Johni Broome",
+          "number": "12",
+          "position": "F",
+          "height": "6' 10\"",
+          "weight": "235 lbs",
+          "age": 24,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433569.png"
+        },
+        {
+          "id": "4432247",
+          "name": "Jaylen Clark",
+          "number": "7",
+          "position": "G",
+          "height": "6' 5\"",
+          "weight": "205 lbs",
+          "age": 25,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png"
+        },
+        {
+          "id": "3934673",
+          "name": "Donte DiVincenzo",
+          "number": "0",
+          "position": "G",
+          "height": "6' 4\"",
+          "weight": "203 lbs",
+          "age": 29,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934673.png"
+        },
+        {
+          "id": "4397002",
+          "name": "Ayo Dosunmu",
+          "number": "13",
+          "position": "G",
+          "height": "6' 4\"",
+          "weight": "200 lbs",
+          "age": 26,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png"
+        },
+        {
+          "id": "4594268",
+          "name": "Anthony Edwards",
+          "number": "5",
+          "position": "G",
+          "height": "6' 4\"",
+          "weight": "225 lbs",
+          "age": 25,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png"
+        },
+        {
+          "id": "5061585",
+          "name": "Isaiah Evans",
+          "number": "33",
+          "position": "F",
+          "height": "6' 6\"",
+          "weight": "186 lbs",
+          "age": 21,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061585.png"
+        },
+        {
+          "id": "3032976",
+          "name": "Rudy Gobert",
+          "number": "27",
+          "position": "C",
+          "height": "7' 1\"",
+          "weight": "258 lbs",
+          "age": 34,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png"
+        },
+        {
+          "id": "4592492",
+          "name": "Bones Hyland",
+          "number": "8",
+          "position": "G",
+          "height": "6' 2\"",
+          "weight": "169 lbs",
+          "age": 26,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png"
+        },
+        {
+          "id": "4433247",
+          "name": "Jonathan Kuminga",
+          "number": "24",
+          "position": "F",
+          "height": "6' 7\"",
+          "weight": "225 lbs",
+          "age": 24,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433247.png"
+        },
+        {
+          "id": "3136196",
+          "name": "Trey Lyles",
+          "number": "41",
+          "position": "F",
+          "height": "6' 9\"",
+          "weight": "234 lbs",
+          "age": 31,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136196.png"
+        },
+        {
+          "id": "4431671",
+          "name": "Jaden McDaniels",
+          "number": "3",
+          "position": "F",
+          "height": "6' 9\"",
+          "weight": "185 lbs",
+          "age": 26,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png"
+        },
+        {
+          "id": "4592979",
+          "name": "Zyon Pullin",
+          "number": "15",
+          "position": "G",
+          "height": "6' 4\"",
+          "weight": "206 lbs",
+          "age": 25,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592979.png"
+        },
+        {
+          "id": "4432847",
+          "name": "Terrence Shannon Jr.",
+          "number": "4",
+          "position": "G",
+          "height": "6' 6\"",
+          "weight": "215 lbs",
+          "age": 26,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png"
+        },
+        {
+          "id": "4895758",
+          "name": "Cody Williams",
+          "number": "9",
+          "position": "F",
+          "height": "6' 8\"",
+          "weight": "190 lbs",
+          "age": 22,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4895758.png"
+        },
+        {
+          "id": "5157587",
+          "name": "Rocco Zikarsky",
+          "number": "44",
+          "position": "C",
+          "height": "7' 3\"",
+          "weight": "254 lbs",
+          "age": 20,
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png"
         }
       ]
     },
@@ -5324,7 +5324,7 @@
         {
           "id": "4431690",
           "name": "Zeke Nnaji",
-          "number": "22",
+          "number": "20",
           "position": "F",
           "height": "6' 10\"",
           "weight": "240 lbs",
